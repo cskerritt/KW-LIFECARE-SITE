@@ -1,3 +1,214 @@
+import { usePageMeta } from "@/hooks/use-page-meta";
+import { Phone, Mail, MapPin, Clock } from "lucide-react";
+
 export default function Contact() {
-  return <div className="p-8"><h1 className="font-serif text-4xl text-navy">Contact</h1></div>;
+  usePageMeta({
+    title: "Contact Us | KWVRS",
+    description:
+      "Contact KWVRS to discuss vocational expert services, life care planning, forensic economics, or expert witness testimony for your case. Offices in NJ and VA.",
+    canonical: "https://kwvrs.com/contact",
+  });
+
+  return (
+    <>
+      {/* Hero */}
+      <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl">
+            <p className="text-teal-light text-sm font-semibold uppercase tracking-wider mb-4">
+              Get in Touch
+            </p>
+            <h1 className="font-serif text-4xl md:text-5xl font-bold leading-tight mb-6">
+              Contact KWVRS
+            </h1>
+            <p className="text-lg text-neutral-300 leading-relaxed">
+              Ready to discuss your case? Our team responds quickly to inquiries from attorneys,
+              insurers, and claimants seeking vocational and rehabilitation expert services.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Two-column layout */}
+      <section className="py-16 md:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-start">
+
+            {/* Left: Office Info */}
+            <div>
+              <h2 className="font-serif text-2xl font-bold text-navy mb-8">Our Offices</h2>
+
+              {/* NJ Office */}
+              <div className="bg-white rounded-xl border border-neutral-200 p-6 mb-6">
+                <h3 className="font-serif text-lg font-bold text-navy mb-4">
+                  New Jersey — Headquarters
+                </h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-3 text-neutral-700">
+                    <MapPin className="w-5 h-5 text-teal shrink-0 mt-0.5" />
+                    <span>Hackensack, New Jersey</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-neutral-700">
+                    <Phone className="w-5 h-5 text-teal shrink-0" />
+                    <a href="tel:+12013430700" className="hover:text-teal transition-colors font-medium">
+                      (201) 343-0700
+                    </a>
+                  </li>
+                  <li className="flex items-center gap-3 text-neutral-700">
+                    <Mail className="w-5 h-5 text-teal shrink-0" />
+                    <a href="mailto:info@kwvrs.com" className="hover:text-teal transition-colors">
+                      info@kwvrs.com
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              {/* VA Office */}
+              <div className="bg-white rounded-xl border border-neutral-200 p-6 mb-6">
+                <h3 className="font-serif text-lg font-bold text-navy mb-4">
+                  Virginia — Richmond Office
+                </h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-3 text-neutral-700">
+                    <MapPin className="w-5 h-5 text-teal shrink-0 mt-0.5" />
+                    <span>Richmond, Virginia</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-neutral-700">
+                    <Phone className="w-5 h-5 text-teal shrink-0" />
+                    <a href="tel:+18042824199" className="hover:text-teal transition-colors font-medium">
+                      (804) 282-4199
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              {/* Hours */}
+              <div className="bg-white rounded-xl border border-neutral-200 p-6">
+                <div className="flex items-center gap-2 mb-4">
+                  <Clock className="w-5 h-5 text-teal" />
+                  <h3 className="font-serif text-lg font-bold text-navy">Office Hours</h3>
+                </div>
+                <ul className="space-y-2 text-sm text-neutral-700">
+                  <li className="flex justify-between">
+                    <span>Monday – Friday</span>
+                    <span className="font-medium">9:00 AM – 5:00 PM ET</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>Saturday – Sunday</span>
+                    <span className="font-medium text-neutral-500">Closed</span>
+                  </li>
+                </ul>
+                <p className="text-xs text-neutral-500 mt-4">
+                  After-hours inquiries are accepted via email and will be responded to the next business day.
+                </p>
+              </div>
+            </div>
+
+            {/* Right: Contact Form */}
+            <div className="mt-10 lg:mt-0">
+              <h2 className="font-serif text-2xl font-bold text-navy mb-8">Request a Consultation</h2>
+              <form className="bg-white rounded-xl border border-neutral-200 p-6 lg:p-8 space-y-5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label htmlFor="first-name" className="block text-sm font-medium text-neutral-700 mb-1.5">
+                      First Name <span className="text-amber">*</span>
+                    </label>
+                    <input
+                      id="first-name"
+                      type="text"
+                      autoComplete="given-name"
+                      className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
+                      placeholder="Jane"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="last-name" className="block text-sm font-medium text-neutral-700 mb-1.5">
+                      Last Name <span className="text-amber">*</span>
+                    </label>
+                    <input
+                      id="last-name"
+                      type="text"
+                      autoComplete="family-name"
+                      className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
+                      placeholder="Smith"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label htmlFor="email" className="block text-sm font-medium text-neutral-700 mb-1.5">
+                    Email Address <span className="text-amber">*</span>
+                  </label>
+                  <input
+                    id="email"
+                    type="email"
+                    autoComplete="email"
+                    className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
+                    placeholder="jane@lawfirm.com"
+                  />
+                </div>
+
+                <div>
+                  <label htmlFor="phone" className="block text-sm font-medium text-neutral-700 mb-1.5">
+                    Phone Number
+                  </label>
+                  <input
+                    id="phone"
+                    type="tel"
+                    autoComplete="tel"
+                    className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
+                    placeholder="(201) 555-0100"
+                  />
+                </div>
+
+                <div>
+                  <label htmlFor="case-type" className="block text-sm font-medium text-neutral-700 mb-1.5">
+                    Case Type <span className="text-amber">*</span>
+                  </label>
+                  <select
+                    id="case-type"
+                    className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
+                    defaultValue=""
+                  >
+                    <option value="" disabled>Select a case type</option>
+                    <option>Personal Injury</option>
+                    <option>Workers' Compensation</option>
+                    <option>Medical Malpractice</option>
+                    <option>Wrongful Death</option>
+                    <option>Wrongful Termination</option>
+                    <option>Matrimonial / Family Law</option>
+                    <option>Long Term Disability</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label htmlFor="message" className="block text-sm font-medium text-neutral-700 mb-1.5">
+                    Message
+                  </label>
+                  <textarea
+                    id="message"
+                    rows={5}
+                    className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent resize-none"
+                    placeholder="Briefly describe the matter and the services you need..."
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="w-full bg-amber hover:bg-amber-dark text-white font-semibold px-6 py-3 rounded-lg transition-colors"
+                >
+                  Send Request
+                </button>
+
+                <p className="text-xs text-neutral-500 text-center">
+                  Submissions are typically reviewed within one business day.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
+  );
 }
