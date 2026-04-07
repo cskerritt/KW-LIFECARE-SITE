@@ -103,6 +103,16 @@ export const team: TeamMember[] = [
 
   // ── Expert Team ────────────────────────────────────────────────
   {
+    slug: "zachary-sperling",
+    name: "Zachary Sperling",
+    title: "Economics Associate / Expert Liaison",
+    credentials: [],
+    role: "expert",
+    bio: "Zachary Sperling serves as Economics Associate and Expert Liaison, supporting forensic economic analyses and coordinating between the economics team and retaining counsel.",
+    specialties: ["Forensic Economics", "Expert Liaison", "Economic Analysis"],
+    statesServed: ["NJ", "NY"],
+  },
+  {
     slug: "lauren-skerritt",
     name: "Lauren Skerritt, M.S., OTR/L",
     title: "Life Care Planner / Occupational Therapist",
