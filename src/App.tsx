@@ -1,5 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import { lazy, Suspense } from "react";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 const Home = lazy(() => import("@/pages/Home"));
 const About = lazy(() => import("@/pages/About"));
@@ -25,8 +27,11 @@ function Loading() {
 
 export default function App() {
   return (
-    <Suspense fallback={<Loading />}>
-      <Routes>
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <main className="flex-1">
+        <Suspense fallback={<Loading />}>
+          <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/team" element={<Team />} />
@@ -40,7 +45,10 @@ export default function App() {
         <Route path="/locations/:stateSlug/:citySlug" element={<CityPage />} />
         <Route path="/resources/faq" element={<FAQ />} />
         <Route path="*" element={<NotFound />} />
-      </Routes>
-    </Suspense>
+          </Routes>
+        </Suspense>
+      </main>
+      <Footer />
+    </div>
   );
 }
