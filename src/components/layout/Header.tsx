@@ -56,7 +56,8 @@ function Dropdown({
   };
 
   const handleMouseLeave = () => {
-    timeoutRef.current = setTimeout(() => setOpen(false), 150);
+    // Longer delay so diagonal mouse movement doesn't kill the dropdown
+    timeoutRef.current = setTimeout(() => setOpen(false), 300);
   };
 
   return (
@@ -68,25 +69,29 @@ function Dropdown({
     >
       <button
         onClick={() => setOpen((prev) => !prev)}
-        className="text-sm hover:text-amber transition-colors flex items-center gap-1"
+        className="text-sm hover:text-amber transition-colors flex items-center gap-1 py-4"
+        aria-expanded={open}
+        aria-haspopup="true"
       >
         {label} <ChevronDown className={`w-3 h-3 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="absolute top-full left-0 pt-2">
-          <div className="w-64 bg-white rounded-lg shadow-xl border border-neutral-200 py-2">
+        <>
+          {/* Invisible bridge between button and dropdown - prevents close on diagonal mouse */}
+          <div className="absolute top-full left-0 w-64 h-3" />
+          <div className="absolute top-full left-0 mt-3 w-64 bg-white rounded-lg shadow-xl border border-neutral-200 py-2 z-50">
             {links.map((link) => (
               <Link
                 key={link.href}
                 to={link.href}
                 onClick={() => setOpen(false)}
-                className="block px-4 py-2 text-sm text-neutral-700 hover:bg-neutral-50 hover:text-teal transition-colors"
+                className="block px-4 py-2.5 text-sm text-neutral-700 hover:bg-neutral-50 hover:text-teal transition-colors"
               >
                 {link.name}
               </Link>
             ))}
           </div>
-        </div>
+        </>
       )}
     </div>
   );
