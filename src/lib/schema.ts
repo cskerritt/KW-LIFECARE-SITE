@@ -1,7 +1,6 @@
 const ORG_NAME = "Kincaid Wolstein Vocational and Rehabilitation Services";
 const ORG_URL = "https://kwvrs.com";
 const ORG_PHONE = "+1-201-343-0700";
-const ORG_STREET = "Hackensack";
 const ORG_CITY = "Hackensack";
 const ORG_STATE = "NJ";
 const ORG_COUNTRY = "US";

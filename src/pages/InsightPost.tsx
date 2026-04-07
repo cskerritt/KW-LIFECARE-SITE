@@ -31,7 +31,7 @@ export default function InsightPost() {
           description: post.excerpt,
           canonical: `https://kwvrs.com/insights/${post.slug}`,
         }
-      : { title: "Insights | KWVRS" }
+      : { title: "Insights | KWVRS", description: "Insights and articles from KWVRS", canonical: "https://kwvrs.com/insights" }
   );
 
   if (!post) {

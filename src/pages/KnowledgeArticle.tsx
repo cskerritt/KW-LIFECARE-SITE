@@ -15,7 +15,7 @@ export default function KnowledgeArticle() {
           description: guide.description,
           canonical: `https://kwvrs.com/knowledge/${guide.slug}`,
         }
-      : { title: "Knowledge Center | KWVRS" }
+      : { title: "Knowledge Center | KWVRS", description: "Educational resources from KWVRS", canonical: "https://kwvrs.com/knowledge" }
   );
 
   if (!guide) {
