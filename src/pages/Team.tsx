@@ -110,6 +110,7 @@ export default function Team() {
 
   const leadership = getTeamByRole("leadership");
   const experts = getTeamByRole("expert");
+  const bizdev = getTeamByRole("business-development");
   const support = getTeamByRole("support");
   const interns = getTeamByRole("intern");
 
@@ -150,6 +151,13 @@ export default function Team() {
             title="Expert Team"
             description="Our credentialed vocational evaluators, life care planners, occupational therapists, and specialists who conduct evaluations and provide expert testimony."
             members={experts}
+            columns="lg:grid-cols-4"
+          />
+
+          <TeamSection
+            title="Marketing & Business Development"
+            description="Expanding KWVRS's reach and building relationships with law firms nationwide."
+            members={bizdev}
             columns="lg:grid-cols-4"
           />
 
