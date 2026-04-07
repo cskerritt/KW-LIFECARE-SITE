@@ -172,7 +172,7 @@ export const team: TeamMember[] = [
   {
     slug: "scott-wolstein",
     name: "Scott Wolstein",
-    title: "Business Development Specialist",
+    title: "Director of Marketing",
     credentials: [],
     role: "business-development",
     bio: "Scott Wolstein drives business development at KWVRS, building relationships with law firms and expanding the firm's referral network nationwide.",
