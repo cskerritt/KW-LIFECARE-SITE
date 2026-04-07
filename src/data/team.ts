@@ -174,7 +174,7 @@ export const team: TeamMember[] = [
     name: "Scott Wolstein",
     title: "Business Development Specialist",
     credentials: [],
-    role: "expert",
+    role: "support",
     bio: "Scott Wolstein drives business development at KWVRS, building relationships with law firms and expanding the firm's referral network nationwide.",
     specialties: ["Business Development", "Client Relations"],
     statesServed: ["NJ", "NY"],
