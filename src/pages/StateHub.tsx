@@ -5,7 +5,6 @@ import { getCitiesByState } from "@/data/cities";
 import { getLaborByState } from "@/data/labor/state-labor";
 import { getCourtsByState } from "@/data/courts/state-courts";
 import { getRegulationsByState } from "@/data/regulations/state-regs";
-import { getTeamByState } from "@/data/team";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import BreadcrumbNav from "@/components/layout/BreadcrumbNav";
 import ServiceCard from "@/components/ServiceCard";
@@ -37,7 +36,7 @@ export default function StateHub() {
   const laborData = getLaborByState(state.slug);
   const courts = getCourtsByState(state.slug);
   const regulations = getRegulationsByState(state.slug);
-  const teamMembers = getTeamByState(state.abbreviation);
+
 
   return (
     <>
@@ -114,8 +113,7 @@ export default function StateHub() {
                       key={city.slug}
                       name={city.name}
                       href={`/locations/${state.slug}/${city.slug}`}
-                      subtitle={city.county ? `${city.county} County` : undefined}
-                      stat={city.population ? { label: "Population", value: city.population.toLocaleString() } : undefined}
+                      subtitle={city.county}
                     />
                   ))}
                 </div>
@@ -216,33 +214,6 @@ export default function StateHub() {
               <CourtInfoPanel courts={courts} stateName={state.name} />
             )}
 
-            {/* Team Members in State */}
-            {teamMembers.length > 0 && (
-              <div className="bg-white rounded-xl border border-neutral-200 p-6">
-                <h3 className="font-serif text-lg font-semibold text-navy mb-4">
-                  Our Experts in {state.name}
-                </h3>
-                <ul className="space-y-4">
-                  {teamMembers.map((member) => (
-                    <li key={member.slug} className="flex items-start gap-3">
-                      <div className="w-10 h-10 rounded-full bg-navy/10 flex items-center justify-center shrink-0 text-navy font-bold text-sm">
-                        {member.name.charAt(0)}
-                      </div>
-                      <div>
-                        <p className="text-sm font-semibold text-navy leading-tight">{member.name}</p>
-                        <p className="text-xs text-neutral-500 mt-0.5">{member.title}</p>
-                        {member.credentials.length > 0 && (
-                          <p className="text-xs text-teal mt-1 font-medium">
-                            {member.credentials.slice(0, 4).join(" \u00b7 ")}
-                          </p>
-                        )}
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-
             {/* State Quick Facts */}
             <div className="bg-neutral-50 rounded-xl border border-neutral-200 p-6">
               <h3 className="font-serif text-lg font-semibold text-navy mb-4">{state.name} Quick Facts</h3>
@@ -258,10 +229,6 @@ export default function StateHub() {
                 <div className="flex justify-between">
                   <dt className="text-neutral-500">Largest City</dt>
                   <dd className="font-medium text-navy">{state.largestCity}</dd>
-                </div>
-                <div className="flex justify-between">
-                  <dt className="text-neutral-500">Population</dt>
-                  <dd className="font-medium text-navy font-mono">{state.population.toLocaleString()}</dd>
                 </div>
               </dl>
             </div>

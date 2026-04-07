@@ -171,12 +171,7 @@ export default function ServiceState() {
                       key={city.slug}
                       name={city.name}
                       href={`/locations/${state.slug}/${city.slug}`}
-                      subtitle={`${city.county} County`}
-                      stat={
-                        city.population > 0
-                          ? { label: "Population", value: city.population.toLocaleString() }
-                          : undefined
-                      }
+                      subtitle={city.county}
                     />
                   ))}
                 </div>

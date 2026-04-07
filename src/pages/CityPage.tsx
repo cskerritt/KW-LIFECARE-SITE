@@ -100,20 +100,14 @@ export default function CityPage() {
               <h2 className="font-serif text-2xl font-bold text-navy mb-6">
                 About {city.name}
               </h2>
-              <dl className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <dl className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <dt className="text-xs text-neutral-500 uppercase tracking-wider mb-1">County</dt>
                   <dd className="font-semibold text-navy">{city.county}</dd>
                 </div>
-                <div>
-                  <dt className="text-xs text-neutral-500 uppercase tracking-wider mb-1">Population</dt>
-                  <dd className="font-semibold text-navy font-mono">
-                    {city.population.toLocaleString()}
-                  </dd>
-                </div>
                 {city.msaName && (
                   <div>
-                    <dt className="text-xs text-neutral-500 uppercase tracking-wider mb-1">MSA</dt>
+                    <dt className="text-xs text-neutral-500 uppercase tracking-wider mb-1">Metropolitan Area</dt>
                     <dd className="font-semibold text-navy text-sm">{city.msaName}</dd>
                   </div>
                 )}

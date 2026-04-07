@@ -85,15 +85,7 @@ export default function LocationsHub() {
                     key={state.slug}
                     name={state.name}
                     href={`/locations/${state.slug}`}
-                    subtitle={`${state.abbreviation} · Capital: ${state.capital}`}
-                    stat={
-                      state.population > 0
-                        ? {
-                            label: "Population",
-                            value: (state.population / 1_000_000).toFixed(1) + "M",
-                          }
-                        : undefined
-                    }
+                    subtitle={`${state.abbreviation} - Capital: ${state.capital}`}
                   />
                 ))}
               </div>
