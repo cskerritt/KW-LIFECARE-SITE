@@ -7,7 +7,7 @@ export default function ServicesHub() {
   usePageMeta({
     title: "Expert Services | KWVRS - Vocational & Rehabilitation Experts",
     description:
-      "KWVRS offers 8 expert services including vocational evaluation, life care planning, forensic economics, occupational therapy, and expert witness testimony — serving all 50 states.",
+      "KWVRS offers expert services including vocational evaluation, life care planning, forensic economics, occupational therapy, and expert witness testimony - serving all states.",
     canonical: "https://kwvrs.com/services",
   });
 
@@ -56,26 +56,6 @@ export default function ServicesHub() {
                 href={`/services/${service.slug}`}
               />
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Why KWVRS callout */}
-      <section className="py-12 bg-neutral-50 border-y border-neutral-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="font-mono text-3xl font-bold text-amber mb-1">25+</div>
-              <div className="text-sm text-neutral-600">Years of combined experience</div>
-            </div>
-            <div>
-              <div className="font-mono text-3xl font-bold text-amber mb-1">3,000+</div>
-              <div className="text-sm text-neutral-600">Cases completed nationwide</div>
-            </div>
-            <div>
-              <div className="font-mono text-3xl font-bold text-amber mb-1">50</div>
-              <div className="text-sm text-neutral-600">States served</div>
-            </div>
           </div>
         </div>
       </section>

@@ -79,7 +79,7 @@ export default function ServicePillar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="lg:grid lg:grid-cols-3 lg:gap-10">
 
-          {/* Main content — 2/3 */}
+          {/* Main content - 2/3 */}
           <main className="lg:col-span-2 space-y-10">
 
             {/* Case Types */}
@@ -133,7 +133,7 @@ export default function ServicePillar() {
             <ContactCTA context={service.shortName} />
           </main>
 
-          {/* Sidebar — 1/3 */}
+          {/* Sidebar - 1/3 */}
           <aside className="mt-10 lg:mt-0 space-y-8">
 
             {/* Relevant Credentials */}

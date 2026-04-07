@@ -41,7 +41,7 @@ export default function Contact() {
               {/* NJ Office */}
               <div className="bg-white rounded-xl border border-neutral-200 p-6 mb-6">
                 <h3 className="font-serif text-lg font-bold text-navy mb-4">
-                  New Jersey — Headquarters
+                  New Jersey - Headquarters
                 </h3>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3 text-neutral-700">
@@ -66,7 +66,7 @@ export default function Contact() {
               {/* VA Office */}
               <div className="bg-white rounded-xl border border-neutral-200 p-6 mb-6">
                 <h3 className="font-serif text-lg font-bold text-navy mb-4">
-                  Virginia — Richmond Office
+                  Virginia - Richmond Office
                 </h3>
                 <ul className="space-y-3">
                   <li className="flex items-start gap-3 text-neutral-700">

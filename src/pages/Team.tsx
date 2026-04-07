@@ -6,7 +6,7 @@ export default function Team() {
   usePageMeta({
     title: "Our Team | KWVRS",
     description:
-      "Meet the KWVRS expert team — doctoral-level vocational evaluators, certified life care planners, forensic economists, occupational therapists, and board-certified physicians.",
+      "Meet the KWVRS expert team - doctoral-level vocational evaluators, certified life care planners, forensic economists, occupational therapists, and board-certified physicians.",
     canonical: "https://kwvrs.com/team",
   });
 

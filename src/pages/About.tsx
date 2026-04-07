@@ -1,7 +1,5 @@
 import { Link } from "react-router-dom";
 import { usePageMeta } from "@/hooks/use-page-meta";
-import StatBar from "@/components/StatBar";
-import TrustBar from "@/components/TrustBar";
 import ContactCTA from "@/components/ContactCTA";
 
 export default function About() {
@@ -27,23 +25,12 @@ export default function About() {
             <p className="text-lg text-neutral-300 leading-relaxed">
               KWVRS is a vocational and rehabilitation expert firm built for the demands of modern
               litigation. We combine doctoral-level expertise, rigorous methodology, and efficient
-              technology to deliver analysis attorneys can rely on — in every jurisdiction, for every
+              technology to deliver analysis attorneys can rely on - in every jurisdiction, for every
               case type.
             </p>
           </div>
         </div>
       </section>
-
-      <StatBar
-        stats={[
-          { label: "Years of Experience", value: "25+" },
-          { label: "Credentialed Experts", value: "24+" },
-          { label: "States Served", value: "50" },
-          { label: "Cases Completed", value: "3,000+" },
-        ]}
-      />
-
-      <TrustBar />
 
       {/* Company Overview */}
       <section className="py-16 md:py-24">
@@ -55,7 +42,7 @@ export default function About() {
               </h2>
               <div className="space-y-4 text-neutral-700 leading-relaxed">
                 <p>
-                  Kessler, Wolstein & Associates (KWVRS) was founded on a simple premise: attorneys
+                  Kincaid Wolstein Vocational and Rehabilitation Services (KWVRS) was founded on a simple premise: attorneys
                   deserve vocational and rehabilitation experts who combine academic rigor with
                   practical litigation experience. That means reports that withstand deposition, experts
                   who testify clearly, and analysis grounded in real labor market data.
@@ -63,7 +50,7 @@ export default function About() {
                 <p>
                   Today, KWVRS fields a multidisciplinary team of vocational evaluators, certified life
                   care planners, forensic economists, occupational therapists, and board-certified
-                  physicians. We accept plaintiff and defense work equally — our opinion follows the
+                  physicians. We accept plaintiff and defense work equally - our opinion follows the
                   evidence, not the retaining party.
                 </p>
                 <p>
@@ -78,7 +65,7 @@ export default function About() {
                 <h3 className="font-serif text-xl font-bold mb-3">Our Mission</h3>
                 <p className="text-neutral-300 leading-relaxed">
                   To provide objective, evidence-based vocational and rehabilitation analysis that helps
-                  courts and clients reach fair, well-informed outcomes — delivered with the professionalism
+                  courts and clients reach fair, well-informed outcomes - delivered with the professionalism
                   and precision that complex litigation demands.
                 </p>
               </div>

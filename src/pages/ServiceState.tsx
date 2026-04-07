@@ -92,7 +92,7 @@ export default function ServiceState() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="lg:grid lg:grid-cols-3 lg:gap-10">
 
-          {/* Main content — 2/3 */}
+          {/* Main content - 2/3 */}
           <main className="lg:col-span-2 space-y-10">
 
             {/* Service description + state-specific regulation context */}
@@ -223,7 +223,7 @@ export default function ServiceState() {
             <ContactCTA context={`${service.shortName} in ${state.name}`} />
           </main>
 
-          {/* Sidebar — 1/3 */}
+          {/* Sidebar - 1/3 */}
           <aside className="mt-10 lg:mt-0 space-y-6">
 
             {/* Labor Data Widget */}

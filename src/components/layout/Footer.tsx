@@ -28,7 +28,7 @@ const companyLinks = [
   { name: "Team", href: "/team", external: false },
   { name: "FAQ", href: "/resources/faq", external: false },
   { name: "Contact", href: "/contact", external: false },
-  { name: "KW Economics", href: "https://kweconomics.com", external: true },
+  { name: "Kincaid Wolstein Economics", href: "https://kweconomics.com", external: true },
 ];
 
 export default function Footer() {
@@ -44,7 +44,7 @@ export default function Footer() {
               KWVRS
             </Link>
             <p className="mt-3 text-sm text-neutral-400 leading-relaxed">
-              Kessler Wood Vocational Rehabilitation Services — providing expert forensic vocational and economic analysis since 1979.
+              Kincaid Wolstein Vocational and Rehabilitation Services - providing expert forensic vocational and economic analysis since 1979.
             </p>
             <div className="mt-5 space-y-2">
               <div className="flex items-center gap-2 text-sm text-neutral-400">
@@ -131,7 +131,7 @@ export default function Footer() {
         <div className="mt-10 pt-8 border-t border-white/10">
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
             <p className="text-xs text-neutral-500">
-              &copy; {currentYear} Kessler Wood Vocational Rehabilitation Services. All rights reserved.
+              &copy; {currentYear} Kincaid Wolstein Vocational and Rehabilitation Services. All rights reserved.
             </p>
             <p className="text-xs text-neutral-600">
               CRC &middot; CLCP &middot; ABVE &middot; FNASWC &middot; CVE &middot; CDMS &middot; OTR/L

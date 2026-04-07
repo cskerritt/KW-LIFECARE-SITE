@@ -36,7 +36,7 @@ export const services: Service[] = [
     slug: "loss-of-household-services",
     name: "Loss of Household Services",
     shortName: "Household Services",
-    description: "Evaluation and quantification of lost household services — the unpaid domestic work an injured person can no longer perform. Assessments cover childcare, home maintenance, meal preparation, and other household production activities.",
+    description: "Evaluation and quantification of lost household services - the unpaid domestic work an injured person can no longer perform. Assessments cover childcare, home maintenance, meal preparation, and other household production activities.",
     icon: "Home",
     keywords: ["loss of household services", "household production", "domestic services valuation", "unpaid work"],
     caseTypes: ["Personal Injury", "Wrongful Death", "Motor Vehicle Accident"],

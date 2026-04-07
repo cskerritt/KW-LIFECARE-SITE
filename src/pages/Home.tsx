@@ -4,14 +4,12 @@ import { services } from "@/data/services";
 import { states } from "@/data/states";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ServiceCard from "@/components/ServiceCard";
-import StatBar from "@/components/StatBar";
-import TrustBar from "@/components/TrustBar";
 import ContactCTA from "@/components/ContactCTA";
 
 export default function Home() {
   usePageMeta({
     title: "KWVRS - Vocational & Rehabilitation Experts | Nationwide Services",
-    description: "KWVRS provides vocational expert services, life care planning, forensic economics, and expert witness testimony nationwide. Serving all 50 states with 24+ credentialed experts.",
+    description: "KWVRS provides vocational expert services, life care planning, forensic economics, and expert witness testimony nationwide. Serving all states with credentialed experts.",
     canonical: "https://kwvrs.com/",
   });
 
@@ -39,15 +37,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <StatBar stats={[
-        { label: "Years of Experience", value: "25+" },
-        { label: "Credentialed Experts", value: "24+" },
-        { label: "States Served", value: "50" },
-        { label: "Cases Completed", value: "3,000+" },
-      ]} />
-
-      <TrustBar />
 
       {/* Services Grid */}
       <section className="py-16 md:py-24">
@@ -97,7 +86,7 @@ export default function Home() {
             {[
               { icon: Shield, title: "Objective Analysis", text: "We serve both plaintiff and defense. Our evaluations are evidence-based and withstand cross-examination." },
               { icon: Award, title: "Credentialed Experts", text: "Ph.D.-level leadership with CRC, CLCP, CVE, ABVE/D, and IPEC certifications across the team." },
-              { icon: Users, title: "24+ Expert Team", text: "Vocational evaluators, life care planners, occupational therapists, economists, and physicians." },
+              { icon: Users, title: "Expert Team", text: "Vocational evaluators, life care planners, occupational therapists, economists, and physicians." },
               { icon: MapPin, title: "Nationwide Reach", text: "We accept cases in all 50 states and territories with expertise in jurisdiction-specific requirements." },
             ].map((item) => (
               <div key={item.title} className="text-center">

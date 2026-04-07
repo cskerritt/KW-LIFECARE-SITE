@@ -22,12 +22,12 @@ const FAQS = [
   {
     question: "What is forensic economic analysis?",
     answer:
-      "Forensic economic analysis quantifies the economic damages resulting from injury or death. This includes lost earnings, lost earning capacity, lost household services, and fringe benefits — all calculated in present value. KWVRS's affiliated forensic economists at kweconomics.com provide these analyses for personal injury, wrongful death, and wrongful termination cases.",
+      "Forensic economic analysis quantifies the economic damages resulting from injury or death. This includes lost earnings, lost earning capacity, lost household services, and fringe benefits - all calculated in present value. KWVRS's affiliated forensic economists at kweconomics.com provide these analyses for personal injury, wrongful death, and wrongful termination cases.",
   },
   {
     question: "How is an earning capacity evaluation different from a wage loss calculation?",
     answer:
-      "Wage loss is a forensic economic calculation — the difference between what someone earned pre-injury and what they now earn or are expected to earn. Earning capacity evaluation is a vocational determination — it establishes what an injured person is vocationally capable of earning, given their transferable skills, labor market conditions, and medical restrictions. Both are typically needed in catastrophic injury cases.",
+      "Wage loss is a forensic economic calculation - the difference between what someone earned pre-injury and what they now earn or are expected to earn. Earning capacity evaluation is a vocational determination - it establishes what an injured person is vocationally capable of earning, given their transferable skills, labor market conditions, and medical restrictions. Both are typically needed in catastrophic injury cases.",
   },
   {
     question: "Are KWVRS experts qualified to testify in federal court?",
@@ -42,7 +42,7 @@ const FAQS = [
   {
     question: "How long does it take to receive a vocational evaluation report?",
     answer:
-      "Report turnaround time depends on the complexity of the case, availability of medical records, and whether an in-person evaluation is required. In most cases, we can deliver an initial evaluation report within 30–45 days of receiving complete case materials. Rush timelines may be available — contact us to discuss your deadline.",
+      "Report turnaround time depends on the complexity of the case, availability of medical records, and whether an in-person evaluation is required. In most cases, we can deliver an initial evaluation report within 30–45 days of receiving complete case materials. Rush timelines may be available - contact us to discuss your deadline.",
   },
   {
     question: "What credentials should I look for in a vocational expert?",
@@ -57,7 +57,7 @@ const FAQS = [
   {
     question: "What is the difference between a vocational expert and an occupational therapist?",
     answer:
-      "A vocational expert evaluates labor market factors — what jobs someone can perform, what those jobs pay, and whether the person is competitively employable. An occupational therapist (OT) evaluates functional capacity — what physical and cognitive tasks a person can actually perform. In complex injury cases, both are often needed: the OT establishes functional limits, and the vocational expert translates those limits into labor market consequences.",
+      "A vocational expert evaluates labor market factors - what jobs someone can perform, what those jobs pay, and whether the person is competitively employable. An occupational therapist (OT) evaluates functional capacity - what physical and cognitive tasks a person can actually perform. In complex injury cases, both are often needed: the OT establishes functional limits, and the vocational expert translates those limits into labor market consequences.",
   },
   {
     question: "How do I retain KWVRS for a case?",
