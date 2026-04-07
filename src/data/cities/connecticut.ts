@@ -150,7 +150,7 @@ export const connecticutCities: City[] = [
     stateSlug: "connecticut",
     stateAbbreviation: "CT",
     county: "New Haven County",
-    population: 56,090,
+    population: 56090,
     latitude: 41.2223,
     longitude: -73.0573,
     isStateCapital: false,

@@ -137,7 +137,7 @@ export const arkansasCities: City[] = [
     stateSlug: "arkansas",
     stateAbbreviation: "AR",
     county: "Jefferson County",
-    population: 39,000,
+    population: 39000,
     latitude: 34.2284,
     longitude: -92.0032,
     isStateCapital: false,

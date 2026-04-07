@@ -10,8 +10,8 @@ interface ServiceCardProps {
   href: string;
 }
 
-export default function ServiceCard({ name, shortName, description, icon, href }: ServiceCardProps) {
-  const IconComponent = (Icons as Record<string, React.ComponentType<{ className?: string }>>)[icon] ?? Icons.Briefcase;
+export default function ServiceCard({ shortName, description, icon, href }: ServiceCardProps) {
+  const IconComponent = (Icons as unknown as Record<string, React.ComponentType<{ className?: string }>>)[icon] ?? Icons.Briefcase;
   return (
     <Link to={href} className="group block bg-white rounded-xl border border-neutral-200 p-6 hover:border-teal hover:shadow-lg transition-all">
       <div className="flex items-start gap-4">
