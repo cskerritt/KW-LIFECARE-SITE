@@ -15,6 +15,14 @@ const CityPage = lazy(() => import("@/pages/CityPage"));
 const ServiceState = lazy(() => import("@/pages/ServiceState"));
 const ServiceStateCity = lazy(() => import("@/pages/ServiceStateCity"));
 const FAQ = lazy(() => import("@/pages/FAQ"));
+const KnowledgeHub = lazy(() => import("@/pages/KnowledgeHub"));
+const KnowledgeArticle = lazy(() => import("@/pages/KnowledgeArticle"));
+const InsightsHub = lazy(() => import("@/pages/InsightsHub"));
+const InsightPost = lazy(() => import("@/pages/InsightPost"));
+const CaseStudies = lazy(() => import("@/pages/CaseStudies"));
+const ScheduleConsultation = lazy(() => import("@/pages/ScheduleConsultation"));
+const Privacy = lazy(() => import("@/pages/Privacy"));
+const Terms = lazy(() => import("@/pages/Terms"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
 function Loading() {
@@ -44,6 +52,14 @@ export default function App() {
         <Route path="/locations/:stateSlug" element={<StateHub />} />
         <Route path="/locations/:stateSlug/:citySlug" element={<CityPage />} />
         <Route path="/resources/faq" element={<FAQ />} />
+        <Route path="/knowledge" element={<KnowledgeHub />} />
+        <Route path="/knowledge/:slug" element={<KnowledgeArticle />} />
+        <Route path="/insights" element={<InsightsHub />} />
+        <Route path="/insights/:slug" element={<InsightPost />} />
+        <Route path="/case-studies" element={<CaseStudies />} />
+        <Route path="/schedule-consultation" element={<ScheduleConsultation />} />
+        <Route path="/privacy" element={<Privacy />} />
+        <Route path="/terms" element={<Terms />} />
         <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

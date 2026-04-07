@@ -14,9 +14,17 @@ const serviceLinks = [
   { name: "Expert Testimony", href: "/services/expert-witness-testimony" },
 ];
 
+const resourceLinks = [
+  { name: "Knowledge Center", href: "/knowledge" },
+  { name: "Insights", href: "/insights" },
+  { name: "Case Studies", href: "/case-studies" },
+  { name: "FAQ", href: "/resources/faq" },
+];
+
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [resourcesOpen, setResourcesOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 bg-navy text-white">
@@ -44,7 +52,20 @@ export default function Header() {
             </div>
             <Link to="/locations" className="text-sm hover:text-amber transition-colors">Locations</Link>
             <Link to="/team" className="text-sm hover:text-amber transition-colors">Team</Link>
-            <Link to="/resources/faq" className="text-sm hover:text-amber transition-colors">Resources</Link>
+            <div className="relative" onMouseEnter={() => setResourcesOpen(true)} onMouseLeave={() => setResourcesOpen(false)}>
+              <button className="text-sm hover:text-amber transition-colors flex items-center gap-1">
+                Resources <ChevronDown className="w-3 h-3" />
+              </button>
+              {resourcesOpen && (
+                <div className="absolute top-full left-0 mt-1 w-52 bg-white rounded-lg shadow-xl border border-neutral-200 py-2">
+                  {resourceLinks.map((link) => (
+                    <Link key={link.href} to={link.href} className="block px-4 py-2 text-sm text-neutral-700 hover:bg-neutral-50 hover:text-teal">
+                      {link.name}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
             <Link to="/contact" className="text-sm hover:text-amber transition-colors">Contact</Link>
           </nav>
 
@@ -52,8 +73,8 @@ export default function Header() {
             <a href="tel:+12013430700" className="flex items-center gap-2 text-sm text-neutral-300 hover:text-white">
               <Phone className="w-4 h-4" />(201) 343-0700
             </a>
-            <Link to="/contact" className="bg-amber hover:bg-amber-dark text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors">
-              Get Started
+            <Link to="/schedule-consultation" className="bg-amber hover:bg-amber-dark text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors">
+              Schedule Consultation
             </Link>
           </div>
 
@@ -62,7 +83,7 @@ export default function Header() {
           </button>
         </div>
       </div>
-      {mobileOpen && <MobileNav serviceLinks={serviceLinks} onClose={() => setMobileOpen(false)} />}
+      {mobileOpen && <MobileNav serviceLinks={serviceLinks} resourceLinks={resourceLinks} onClose={() => setMobileOpen(false)} />}
     </header>
   );
 }

@@ -23,10 +23,17 @@ const locationLinks = [
   { name: "Virginia", href: "/locations/virginia" },
 ];
 
+const resourceLinks = [
+  { name: "Knowledge Center", href: "/knowledge", external: false },
+  { name: "Insights", href: "/insights", external: false },
+  { name: "Case Studies", href: "/case-studies", external: false },
+  { name: "FAQ", href: "/resources/faq", external: false },
+];
+
 const companyLinks = [
   { name: "About", href: "/about", external: false },
   { name: "Team", href: "/team", external: false },
-  { name: "FAQ", href: "/resources/faq", external: false },
+  { name: "Schedule Consultation", href: "/schedule-consultation", external: false },
   { name: "Contact", href: "/contact", external: false },
   { name: "Kincaid Wolstein Economics", href: "https://kweconomics.com", external: true },
 ];
@@ -37,7 +44,7 @@ export default function Footer() {
   return (
     <footer className="bg-navy-dark text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Column 1: Company Info */}
           <div>
             <Link to="/" className="font-serif text-xl font-bold tracking-tight">
@@ -99,7 +106,21 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 4: Company */}
+          {/* Column 4: Resources */}
+          <div>
+            <h3 className="text-sm font-semibold text-white uppercase tracking-wider">Resources</h3>
+            <ul className="mt-4 space-y-2">
+              {resourceLinks.map((link) => (
+                <li key={link.href}>
+                  <Link to={link.href} className="text-sm text-neutral-400 hover:text-white transition-colors">
+                    {link.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Column 5: Company */}
           <div>
             <h3 className="text-sm font-semibold text-white uppercase tracking-wider">Company</h3>
             <ul className="mt-4 space-y-2">
@@ -133,9 +154,17 @@ export default function Footer() {
             <p className="text-xs text-neutral-500">
               &copy; {currentYear} Kincaid Wolstein Vocational and Rehabilitation Services. All rights reserved.
             </p>
-            <p className="text-xs text-neutral-600">
-              CRC &middot; CLCP &middot; ABVE &middot; FNASWC &middot; CVE &middot; CDMS &middot; OTR/L
-            </p>
+            <div className="flex flex-wrap items-center gap-4">
+              <Link to="/privacy" className="text-xs text-neutral-500 hover:text-neutral-300 transition-colors">
+                Privacy Policy
+              </Link>
+              <Link to="/terms" className="text-xs text-neutral-500 hover:text-neutral-300 transition-colors">
+                Terms of Service
+              </Link>
+              <p className="text-xs text-neutral-600">
+                CRC &middot; CLCP &middot; ABVE &middot; FNASWC &middot; CVE &middot; CDMS &middot; OTR/L
+              </p>
+            </div>
           </div>
         </div>
       </div>
