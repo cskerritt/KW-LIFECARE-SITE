@@ -33,6 +33,18 @@ export default function ServicesHub() {
         </div>
       </section>
 
+      {/* Team image break */}
+      <section className="py-12 md:py-16 bg-neutral-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <img
+            src="/images/legal-team-discussion.webp"
+            alt="KWVRS legal team reviewing case strategy"
+            className="rounded-2xl shadow-xl w-full object-cover max-h-80"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
       {/* Services Grid */}
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

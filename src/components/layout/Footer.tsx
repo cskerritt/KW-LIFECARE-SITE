@@ -47,8 +47,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Column 1: Company Info */}
           <div>
-            <Link to="/" className="font-serif text-xl font-bold tracking-tight">
-              KWVRS
+            <Link to="/">
+              <img src="/images/logo.svg" alt="Kincaid Wolstein" className="h-8 brightness-0 invert" />
             </Link>
             <p className="mt-3 text-sm text-neutral-400 leading-relaxed">
               Kincaid Wolstein Vocational and Rehabilitation Services - providing expert forensic vocational and economic analysis since 1979.

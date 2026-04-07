@@ -26,17 +26,22 @@ export default function Home() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="text-teal-light text-sm font-semibold uppercase tracking-wider mb-4">Vocational &amp; Rehabilitation Experts</p>
-            <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Expert Vocational Analysis for Every Jurisdiction</h1>
-            <p className="text-lg md:text-xl text-neutral-300 mb-8 leading-relaxed">KWVRS delivers rigorous, objective vocational evaluations, life care plans, and forensic economic analyses. Trusted by plaintiff and defense attorneys in all 50 states.</p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link to="/contact" className="inline-flex items-center justify-center gap-2 bg-amber hover:bg-amber-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
-                Request a Consultation <ArrowRight className="w-5 h-5" />
-              </Link>
-              <Link to="/services" className="inline-flex items-center justify-center gap-2 border border-white/30 hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
-                Our Services
-              </Link>
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <p className="text-teal-light text-sm font-semibold uppercase tracking-wider mb-4">Vocational &amp; Rehabilitation Experts</p>
+              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Expert Vocational Analysis for Every Jurisdiction</h1>
+              <p className="text-lg md:text-xl text-neutral-300 mb-8 leading-relaxed">KWVRS delivers rigorous, objective vocational evaluations, life care plans, and forensic economic analyses. Trusted by plaintiff and defense attorneys in all 50 states.</p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Link to="/contact" className="inline-flex items-center justify-center gap-2 bg-amber hover:bg-amber-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
+                  Request a Consultation <ArrowRight className="w-5 h-5" />
+                </Link>
+                <Link to="/services" className="inline-flex items-center justify-center gap-2 border border-white/30 hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
+                  Our Services
+                </Link>
+              </div>
+            </div>
+            <div className="hidden lg:block">
+              <img src="/images/hero-office-meeting.webp" alt="KWVRS team consultation" className="rounded-2xl shadow-2xl w-full object-cover" />
             </div>
           </div>
         </div>

@@ -60,6 +60,13 @@ export default function About() {
               </div>
             </div>
             <div className="mt-10 lg:mt-0 space-y-6">
+              {/* Photo */}
+              <img
+                src="/images/mentor-trainee.webp"
+                alt="KWVRS professional mentorship and expert guidance"
+                className="rounded-xl shadow-lg w-full object-cover"
+                loading="lazy"
+              />
               {/* Mission */}
               <div className="bg-navy-dark text-white rounded-xl p-8">
                 <h3 className="font-serif text-xl font-bold mb-3">Our Mission</h3>

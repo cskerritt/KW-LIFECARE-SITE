@@ -84,6 +84,18 @@ export default function ScheduleConsultation() {
         </div>
       </section>
 
+      {/* Visual break */}
+      <section className="py-10 md:py-14 bg-neutral-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <img
+            src="/images/mentor-trainee.webp"
+            alt="Expert guiding a client through the consultation process"
+            className="rounded-2xl shadow-xl w-full object-cover max-h-72"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
       {/* Two-column content */}
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
