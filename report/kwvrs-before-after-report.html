@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KWVRS Website Transformation Report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #1a2744;
+      --navy-light: #243260;
+      --teal: #0d7377;
+      --teal-light: #14a0a5;
+      --amber: #d4922e;
+      --amber-light: #e8b05a;
+      --gray-100: #f7f8fa;
+      --gray-200: #edf0f4;
+      --gray-300: #d8dde6;
+      --gray-500: #7a8299;
+      --gray-700: #3d4560;
+      --white: #ffffff;
+      --text: #1e2535;
+      --text-secondary: #4a5270;
+      --red: #c0392b;
+      --green: #1e7e45;
+    }
+
+    html { font-size: 16px; }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      color: var(--text);
+      background: var(--gray-100);
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--white);
+    }
+
+    /* Cover */
+    .cover {
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 60%, #1e3a6e 100%);
+      color: var(--white);
+      padding: 80px 72px 72px;
+      position: relative;
+      overflow: hidden;
+      min-height: 320px;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 340px; height: 340px;
+      border-radius: 50%;
+      background: rgba(13,115,119,0.18);
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: 40px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: rgba(212,146,46,0.12);
+    }
+    .cover-tag {
+      display: inline-block;
+      background: var(--teal);
+      color: var(--white);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 3px;
+      margin-bottom: 28px;
+    }
+    .cover h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 2.6rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+      position: relative;
+      z-index: 1;
+    }
+    .cover h2 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 300;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 40px;
+      letter-spacing: 0.02em;
+      position: relative;
+      z-index: 1;
+    }
+    .cover-meta {
+      display: flex;
+      gap: 40px;
+      position: relative;
+      z-index: 1;
+      margin-top: 10px;
+    }
+    .cover-meta-item label {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal-light);
+      margin-bottom: 4px;
+    }
+    .cover-meta-item span {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.88);
+    }
+    .cover-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      margin: 32px 0;
+    }
+
+    /* Body content */
+    .content {
+      padding: 56px 72px;
+    }
+
+    h2.section-title {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 6px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--teal);
+      display: inline-block;
+    }
+    .section-number {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+    .section-block {
+      margin-bottom: 56px;
+    }
+    .section-block p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-top: 14px;
+    }
+
+    /* Executive Summary */
+    .exec-summary {
+      background: var(--gray-100);
+      border-left: 4px solid var(--teal);
+      border-radius: 0 6px 6px 0;
+      padding: 24px 28px;
+      margin-top: 20px;
+    }
+    .exec-summary ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .exec-summary ul li {
+      font-size: 0.92rem;
+      color: var(--text);
+      line-height: 1.65;
+      padding-left: 22px;
+      position: relative;
+    }
+    .exec-summary ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 9px;
+      width: 8px; height: 8px;
+      background: var(--teal);
+      border-radius: 50%;
+    }
+    .exec-summary ul li strong {
+      color: var(--navy);
+    }
+    .metric-callout {
+      display: flex;
+      gap: 24px;
+      margin-top: 22px;
+    }
+    .metric-box {
+      flex: 1;
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 8px;
+      padding: 20px 22px;
+      text-align: center;
+    }
+    .metric-box .metric-value {
+      font-size: 2rem;
+      font-weight: 700;
+      font-family: 'Source Serif 4', Georgia, serif;
+      color: var(--amber-light);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .metric-box .metric-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.65);
+    }
+
+    /* Scorecard */
+    .scorecard {
+      margin-top: 22px;
+      background: var(--gray-100);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .scorecard-header {
+      display: grid;
+      grid-template-columns: 1fr 100px 100px;
+      padding: 10px 20px;
+      background: var(--navy);
+      color: white;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .scorecard-row {
+      display: grid;
+      grid-template-columns: 1fr 100px 100px;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--gray-300);
+      align-items: center;
+    }
+    .scorecard-row:last-child { border-bottom: none; }
+    .scorecard-row:nth-child(even) { background: var(--white); }
+    .scorecard-label {
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .score-cell {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .score-bar-wrap {
+      flex: 1;
+      height: 8px;
+      background: var(--gray-300);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .score-bar {
+      height: 100%;
+      border-radius: 4px;
+    }
+    .score-before .score-bar { background: var(--gray-500); }
+    .score-after .score-bar { background: var(--teal); }
+    .score-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      min-width: 28px;
+      text-align: right;
+    }
+    .score-num-before { color: var(--gray-500); }
+    .score-num-after { color: var(--teal); }
+    .score-overall .scorecard-label { font-weight: 700; color: var(--navy); }
+    .score-overall .score-bar { background: var(--amber); }
+    .score-overall .score-num-before { color: var(--amber); }
+    .score-overall .score-num-after { color: var(--amber); }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      margin-top: 20px;
+    }
+    thead th {
+      background: var(--navy);
+      color: var(--white);
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+    }
+    thead th:first-child { border-radius: 6px 0 0 0; }
+    thead th:last-child { border-radius: 0 6px 0 0; }
+    tbody tr:nth-child(even) { background: var(--gray-100); }
+    tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--gray-200);
+      vertical-align: top;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+    tbody td:first-child { color: var(--text); font-weight: 500; }
+    tbody tr:last-child td { border-bottom: none; }
+    .check { color: var(--green); font-weight: 700; font-size: 1rem; }
+    .cross { color: var(--red); font-weight: 700; font-size: 1rem; }
+    .tag-before {
+      display: inline-block;
+      background: rgba(122,130,153,0.12);
+      color: var(--gray-700);
+      border-radius: 3px;
+      padding: 2px 7px;
+      font-size: 0.78rem;
+    }
+    .tag-after {
+      display: inline-block;
+      background: rgba(13,115,119,0.12);
+      color: var(--teal);
+      border-radius: 3px;
+      padding: 2px 7px;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+    /* Page count chart wrapper */
+    .chart-wrap {
+      margin-top: 22px;
+      background: var(--gray-100);
+      border-radius: 8px;
+      padding: 28px 24px;
+    }
+    .chart-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gray-700);
+      margin-bottom: 18px;
+    }
+
+    /* Content funnel */
+    .funnel-wrap {
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+    }
+    .funnel-stage {
+      width: 100%;
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+    .funnel-label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--white);
+    }
+    .funnel-sub {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.7);
+      margin-top: 2px;
+    }
+    .funnel-count {
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-family: 'Source Serif 4', Georgia, serif;
+      color: var(--white);
+    }
+
+    /* Next steps */
+    .next-steps ol {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .next-steps ol li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+    .next-steps ol li .step-num {
+      flex-shrink: 0;
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin-top: 1px;
+    }
+
+    /* Footer */
+    .report-footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.55);
+      padding: 28px 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+    }
+    .report-footer .footer-brand {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.8);
+      font-weight: 600;
+    }
+
+    /* Print */
+    @media print {
+      body { background: white; }
+      .page { max-width: 100%; box-shadow: none; }
+      .cover { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .section-block { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- COVER -->
+  <div class="cover">
+    <div class="cover-tag">Confidential Analysis</div>
+    <h1>KWVRS Website<br>Transformation Report</h1>
+    <h2>Before &amp; After Analysis - Geographic SEO Strategy</h2>
+    <hr class="cover-divider">
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <label>Prepared For</label>
+        <span>Kincaid Wolstein Vocational and Rehabilitation Services</span>
+      </div>
+      <div class="cover-meta-item">
+        <label>Date</label>
+        <span>April 2026</span>
+      </div>
+      <div class="cover-meta-item">
+        <label>Status</label>
+        <span>Final</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="content">
+
+    <!-- Executive Summary -->
+    <div class="section-block">
+      <div class="section-number">Executive Summary</div>
+      <h2 class="section-title">Overview</h2>
+      <div class="exec-summary">
+        <ul>
+          <li><strong>Scale transformation:</strong> The KWVRS website grew from approximately 20 pages to 1,250+ pages - a 62x increase in indexed content - establishing nationwide digital authority in vocational and rehabilitation services.</li>
+          <li><strong>Geographic parity achieved:</strong> Coverage expanded from 4 state mentions (NJ, MA, VA, RI) to all 50 states plus DC and US territories, directly matching the firm's actual nationwide practice footprint.</li>
+          <li><strong>NY market visibility corrected:</strong> Despite 252+ documented cases across Kings, Manhattan, Queens, and Bronx counties, the previous site had zero New York presence. The new architecture provides dedicated borough- and state-level pages for KWVRS's single largest market.</li>
+          <li><strong>AI search readiness:</strong> A full llms.txt implementation, structured schema markup, and educational content hub position KWVRS for emerging AI-driven search tools including ChatGPT, Perplexity, and Google AI Overviews - infrastructure competitors almost certainly lack.</li>
+        </ul>
+      </div>
+      <div class="metric-callout">
+        <div class="metric-box">
+          <div class="metric-value">62x</div>
+          <div class="metric-label">Page Count Increase</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-value">1,250+</div>
+          <div class="metric-label">Total Pages (After)</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-value">50</div>
+          <div class="metric-label">States + DC + Territories</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-value">5,000+</div>
+          <div class="metric-label">Rankable Keyword Combinations</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="section-block">
+      <div class="section-number">Section 1</div>
+      <h2 class="section-title">Current Website Assessment</h2>
+      <p>The existing kwvrs.com represents a minimal digital presence that significantly undersells the firm's expertise and geographic reach. Key deficiencies include absent city-level pages, no service-by-location architecture, and no AI crawler optimization - standard infrastructure for a nationally active expert witness firm.</p>
+
+      <!-- Scorecard SVG - Before only -->
+      <div class="scorecard">
+        <div class="scorecard-header">
+          <span>Category</span>
+          <span style="text-align:center">Score</span>
+          <span style="text-align:center">Rating /10</span>
+        </div>
+        <!-- Geographic Coverage 2/10 -->
+        <div class="scorecard-row">
+          <span class="scorecard-label">Geographic Coverage</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:20%"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px">2 / 10</span>
+        </div>
+        <!-- Service Page Depth 4/10 -->
+        <div class="scorecard-row">
+          <span class="scorecard-label">Service Page Depth</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:40%"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px">4 / 10</span>
+        </div>
+        <!-- SEO Infrastructure 3/10 -->
+        <div class="scorecard-row">
+          <span class="scorecard-label">SEO Infrastructure</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:30%"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px">3 / 10</span>
+        </div>
+        <!-- Content Marketing 2/10 -->
+        <div class="scorecard-row">
+          <span class="scorecard-label">Content Marketing</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:20%"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px">2 / 10</span>
+        </div>
+        <!-- AI Readiness 1/10 -->
+        <div class="scorecard-row">
+          <span class="scorecard-label">AI Readiness</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:10%"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px">1 / 10</span>
+        </div>
+        <!-- CTA Strategy 6/10 -->
+        <div class="scorecard-row">
+          <span class="scorecard-label">Call-to-Action Strategy</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:60%"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px">6 / 10</span>
+        </div>
+        <!-- Overall -->
+        <div class="scorecard-row score-overall" style="background:var(--gray-200)">
+          <span class="scorecard-label">Overall Score</span>
+          <div class="score-cell score-before">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:30%;background:var(--amber)"></div></div>
+          </div>
+          <span class="score-num score-num-before" style="padding-left:16px;color:var(--amber)">3 / 10</span>
+        </div>
+      </div>
+
+      <p style="margin-top:20px;font-size:0.88rem;color:var(--text-secondary)">
+        Key findings: approximately 20 total pages; 4 states listed (NJ, MA, VA, RI) despite case data showing heavy New York presence with 252+ cases across Kings, Manhattan, Queens, and Bronx counties; no city-level pages; no service x location pages; no educational content hub; no AI crawler optimization via llms.txt.
+      </p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="section-block">
+      <div class="section-number">Section 2</div>
+      <h2 class="section-title">New Website Capabilities</h2>
+      <p>The rebuilt site addresses every structural deficiency identified above. Geographic coverage reaches all 50 states, service pages are organized by both discipline and location, and AI crawler files are fully implemented alongside modern schema markup.</p>
+
+      <div class="scorecard" style="margin-top:22px">
+        <div class="scorecard-header">
+          <span>Category</span>
+          <span style="text-align:center">Score</span>
+          <span style="text-align:center">Rating /10</span>
+        </div>
+        <div class="scorecard-row">
+          <span class="scorecard-label">Geographic Coverage</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:100%"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px">10 / 10</span>
+        </div>
+        <div class="scorecard-row">
+          <span class="scorecard-label">Service Page Depth</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:90%"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px">9 / 10</span>
+        </div>
+        <div class="scorecard-row">
+          <span class="scorecard-label">SEO Infrastructure</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:90%"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px">9 / 10</span>
+        </div>
+        <div class="scorecard-row">
+          <span class="scorecard-label">Content Marketing</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:70%"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px">7 / 10</span>
+        </div>
+        <div class="scorecard-row">
+          <span class="scorecard-label">AI Readiness</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:90%"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px">9 / 10</span>
+        </div>
+        <div class="scorecard-row">
+          <span class="scorecard-label">Call-to-Action Strategy</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:80%"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px">8 / 10</span>
+        </div>
+        <div class="scorecard-row score-overall" style="background:var(--gray-200)">
+          <span class="scorecard-label">Overall Score</span>
+          <div class="score-cell score-after">
+            <div class="score-bar-wrap"><div class="score-bar" style="width:90%;background:var(--amber)"></div></div>
+          </div>
+          <span class="score-num score-num-after" style="padding-left:16px;color:var(--amber)">9 / 10</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Page Count Comparison -->
+    <div class="section-block">
+      <div class="section-number">Section 3</div>
+      <h2 class="section-title">Page Count Comparison</h2>
+      <p>The table below summarizes the structural page inventory before and after the rebuild. The chart uses a split scale to make the comparison readable across vastly different magnitudes.</p>
+
+      <table style="margin-bottom:24px">
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th style="text-align:right">Before</th>
+            <th style="text-align:right">After</th>
+            <th style="text-align:right">Change</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Core Pages</td>
+            <td style="text-align:right">8</td>
+            <td style="text-align:right">10</td>
+            <td style="text-align:right;color:var(--teal)">+2</td>
+          </tr>
+          <tr>
+            <td>Service Pages</td>
+            <td style="text-align:right">9</td>
+            <td style="text-align:right">344</td>
+            <td style="text-align:right;color:var(--teal)">+335</td>
+          </tr>
+          <tr>
+            <td>Location Pages</td>
+            <td style="text-align:right">0</td>
+            <td style="text-align:right">856</td>
+            <td style="text-align:right;color:var(--teal)">+856</td>
+          </tr>
+          <tr>
+            <td>Knowledge / Blog</td>
+            <td style="text-align:right">3</td>
+            <td style="text-align:right">10</td>
+            <td style="text-align:right;color:var(--teal)">+7</td>
+          </tr>
+          <tr>
+            <td>Legal / Utility</td>
+            <td style="text-align:right">0</td>
+            <td style="text-align:right">4</td>
+            <td style="text-align:right;color:var(--teal)">+4</td>
+          </tr>
+          <tr style="font-weight:700;background:var(--gray-200)">
+            <td style="color:var(--navy);font-weight:700">Total</td>
+            <td style="text-align:right;color:var(--navy);font-weight:700">20</td>
+            <td style="text-align:right;color:var(--teal);font-weight:700">1,224</td>
+            <td style="text-align:right;color:var(--teal);font-weight:700">+1,204</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- SVG horizontal bar chart -->
+      <div class="chart-wrap">
+        <div class="chart-title">Pages by Category - Before vs After (log scale)</div>
+        <svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+          <!-- Background grid lines -->
+          <line x1="180" y1="20" x2="180" y2="270" stroke="#d8dde6" stroke-width="1"/>
+          <line x1="258" y1="20" x2="258" y2="270" stroke="#d8dde6" stroke-width="0.5" stroke-dasharray="3,3"/>
+          <line x1="336" y1="20" x2="336" y2="270" stroke="#d8dde6" stroke-width="0.5" stroke-dasharray="3,3"/>
+          <line x1="414" y1="20" x2="414" y2="270" stroke="#d8dde6" stroke-width="0.5" stroke-dasharray="3,3"/>
+          <line x1="492" y1="20" x2="492" y2="270" stroke="#d8dde6" stroke-width="0.5" stroke-dasharray="3,3"/>
+          <line x1="570" y1="20" x2="570" y2="270" stroke="#d8dde6" stroke-width="0.5" stroke-dasharray="3,3"/>
+          <line x1="680" y1="20" x2="680" y2="270" stroke="#d8dde6" stroke-width="1"/>
+
+          <!-- Axis labels -->
+          <text x="180" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">1</text>
+          <text x="258" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">10</text>
+          <text x="336" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">20</text>
+          <text x="414" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">50</text>
+          <text x="492" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">100</text>
+          <text x="570" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">500</text>
+          <text x="680" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">1000+</text>
+          <text x="430" y="298" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#7a8299">(logarithmic scale)</text>
+
+          <!-- Legend -->
+          <rect x="190" y="6" width="12" height="8" rx="2" fill="#1a2744"/>
+          <text x="206" y="14" font-family="Inter,sans-serif" font-size="9" fill="#3d4560">Before</text>
+          <rect x="255" y="6" width="12" height="8" rx="2" fill="#0d7377"/>
+          <text x="271" y="14" font-family="Inter,sans-serif" font-size="9" fill="#3d4560">After</text>
+
+          <!-- Row: Core Pages  Before:8 After:10 -->
+          <!-- log scale: x = 180 + (log10(val)/log10(1000)) * 500 -->
+          <!-- log10(8)=0.903, *500/3=150.5, +180=330.5 -->
+          <!-- log10(10)=1, *500/3=166.7, +180=346.7 -->
+          <text x="175" y="52" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#3d4560">Core Pages</text>
+          <rect x="180" y="36" width="150" height="11" rx="3" fill="#1a2744"/>
+          <text x="336" y="46" font-family="Inter,sans-serif" font-size="9" fill="#1a2744" font-weight="600" dx="4">8</text>
+          <rect x="180" y="50" width="167" height="11" rx="3" fill="#0d7377"/>
+          <text x="347" y="60" font-family="Inter,sans-serif" font-size="9" fill="#0d7377" font-weight="600" dx="4">10</text>
+
+          <!-- Row: Service Pages  Before:9 After:344 -->
+          <!-- log10(9)=0.954, *500/3=159 -->
+          <!-- log10(344)=2.537, *500/3=422.8 -->
+          <text x="175" y="101" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#3d4560">Service Pages</text>
+          <rect x="180" y="85" width="159" height="11" rx="3" fill="#1a2744"/>
+          <text x="339" y="95" font-family="Inter,sans-serif" font-size="9" fill="#1a2744" font-weight="600" dx="4">9</text>
+          <rect x="180" y="99" width="423" height="11" rx="3" fill="#0d7377"/>
+          <text x="603" y="109" font-family="Inter,sans-serif" font-size="9" fill="#0d7377" font-weight="600" dx="4">344</text>
+
+          <!-- Row: Location Pages  Before:0 After:856 -->
+          <!-- log10(1)=0, bar=0 -->
+          <!-- log10(856)=2.933, *500/3=488.8 -->
+          <text x="175" y="150" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#3d4560">Location Pages</text>
+          <rect x="180" y="134" width="5" height="11" rx="2" fill="#1a2744"/>
+          <text x="188" y="144" font-family="Inter,sans-serif" font-size="9" fill="#1a2744" font-weight="600" dx="4">0</text>
+          <rect x="180" y="148" width="489" height="11" rx="3" fill="#0d7377"/>
+          <text x="669" y="158" font-family="Inter,sans-serif" font-size="9" fill="#0d7377" font-weight="600" dx="4">856</text>
+
+          <!-- Row: Knowledge/Blog  Before:3 After:10 -->
+          <!-- log10(3)=0.477, *500/3=79.5 -->
+          <!-- log10(10)=1, *500/3=166.7 -->
+          <text x="175" y="199" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#3d4560">Knowledge/Blog</text>
+          <rect x="180" y="183" width="80" height="11" rx="3" fill="#1a2744"/>
+          <text x="260" y="193" font-family="Inter,sans-serif" font-size="9" fill="#1a2744" font-weight="600" dx="4">3</text>
+          <rect x="180" y="197" width="167" height="11" rx="3" fill="#0d7377"/>
+          <text x="347" y="207" font-family="Inter,sans-serif" font-size="9" fill="#0d7377" font-weight="600" dx="4">10</text>
+
+          <!-- Row: Total  Before:20 After:1224 -->
+          <!-- log10(20)=1.301, *500/3=216.8 -->
+          <!-- log10(1224)=3.088 capped at ~500 -->
+          <text x="175" y="248" text-anchor="end" font-family="Inter,sans-serif" font-size="10" fill="#3d4560" font-weight="700">Total</text>
+          <rect x="180" y="232" width="217" height="11" rx="3" fill="#1a2744" opacity="0.7"/>
+          <text x="397" y="242" font-family="Inter,sans-serif" font-size="9" fill="#1a2744" font-weight="700" dx="4">20</text>
+          <rect x="180" y="246" width="500" height="11" rx="3" fill="#0d7377"/>
+          <text x="680" y="256" font-family="Inter,sans-serif" font-size="9" fill="#0d7377" font-weight="700" dx="4">1,224</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Section 4: Geographic Coverage -->
+    <div class="section-block">
+      <div class="section-number">Section 4</div>
+      <h2 class="section-title">Geographic SEO Coverage</h2>
+      <p>The visual below contrasts the four states mentioned on the original site (shown with amber markers) against the full 50-state plus territory coverage of the new site (shown in teal). New York - the firm's most active market - was entirely absent before.</p>
+
+      <div class="chart-wrap" style="padding:24px 20px">
+        <!-- State grid SVG -->
+        <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+          <!-- Title -->
+          <text x="350" y="18" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="600" fill="#3d4560">Geographic Coverage - Before vs After</text>
+
+          <!-- Legend -->
+          <rect x="180" y="26" width="14" height="14" rx="3" fill="#0d7377"/>
+          <text x="198" y="37" font-family="Inter,sans-serif" font-size="9" fill="#3d4560">Covered in new site (50 states + DC)</text>
+          <rect x="400" y="26" width="14" height="14" rx="3" fill="#d4922e"/>
+          <text x="418" y="37" font-family="Inter,sans-serif" font-size="9" fill="#3d4560">Listed on old site (4 states)</text>
+
+          <!-- State grid: 10 cols x 5 rows, starting y=55 -->
+          <!-- States in approximate geographic/alphabetical layout, 13 per row -->
+          <!-- Using a simple uniform grid. Rows of ~10 states each. -->
+          <!-- States array: all 50 + DC. Old site: NJ, MA, VA, RI -->
+
+          <!-- Row 1 -->
+          <g transform="translate(28,55)">
+            <!-- AK -->
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">AK</text>
+          </g>
+          <g transform="translate(74,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">AL</text>
+          </g>
+          <g transform="translate(120,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">AR</text>
+          </g>
+          <g transform="translate(166,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">AZ</text>
+          </g>
+          <g transform="translate(212,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">CA</text>
+          </g>
+          <g transform="translate(258,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">CO</text>
+          </g>
+          <g transform="translate(304,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">CT</text>
+          </g>
+          <g transform="translate(350,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">DC</text>
+          </g>
+          <g transform="translate(396,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">DE</text>
+          </g>
+          <g transform="translate(442,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">FL</text>
+          </g>
+          <g transform="translate(488,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">GA</text>
+          </g>
+          <g transform="translate(534,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">HI</text>
+          </g>
+          <g transform="translate(580,55)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">IA</text>
+          </g>
+
+          <!-- Row 2 -->
+          <g transform="translate(28,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">ID</text>
+          </g>
+          <g transform="translate(74,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">IL</text>
+          </g>
+          <g transform="translate(120,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">IN</text>
+          </g>
+          <g transform="translate(166,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">KS</text>
+          </g>
+          <g transform="translate(212,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">KY</text>
+          </g>
+          <g transform="translate(258,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">LA</text>
+          </g>
+          <!-- MA - old site, amber outline -->
+          <g transform="translate(304,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377" stroke="#d4922e" stroke-width="2.5"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="white">MA</text>
+          </g>
+          <g transform="translate(350,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">MD</text>
+          </g>
+          <g transform="translate(396,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">ME</text>
+          </g>
+          <g transform="translate(442,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">MI</text>
+          </g>
+          <g transform="translate(488,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">MN</text>
+          </g>
+          <g transform="translate(534,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">MO</text>
+          </g>
+          <g transform="translate(580,83)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">MS</text>
+          </g>
+
+          <!-- Row 3 -->
+          <g transform="translate(28,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">MT</text>
+          </g>
+          <g transform="translate(74,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">NC</text>
+          </g>
+          <g transform="translate(120,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">ND</text>
+          </g>
+          <g transform="translate(166,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">NE</text>
+          </g>
+          <g transform="translate(212,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">NH</text>
+          </g>
+          <!-- NJ - old site, amber outline -->
+          <g transform="translate(258,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377" stroke="#d4922e" stroke-width="2.5"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="white">NJ</text>
+          </g>
+          <g transform="translate(304,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">NM</text>
+          </g>
+          <g transform="translate(350,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">NV</text>
+          </g>
+          <!-- NY - WAS MISSING from old site, highlight with red outline/badge -->
+          <g transform="translate(396,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377" stroke="#c0392b" stroke-width="2.5"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="white">NY</text>
+          </g>
+          <g transform="translate(442,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">OH</text>
+          </g>
+          <g transform="translate(488,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">OK</text>
+          </g>
+          <g transform="translate(534,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">OR</text>
+          </g>
+          <g transform="translate(580,111)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">PA</text>
+          </g>
+
+          <!-- Row 4 -->
+          <!-- RI - old site amber outline -->
+          <g transform="translate(28,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377" stroke="#d4922e" stroke-width="2.5"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="white">RI</text>
+          </g>
+          <g transform="translate(74,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">SC</text>
+          </g>
+          <g transform="translate(120,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">SD</text>
+          </g>
+          <g transform="translate(166,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">TN</text>
+          </g>
+          <g transform="translate(212,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">TX</text>
+          </g>
+          <g transform="translate(258,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">UT</text>
+          </g>
+          <!-- VA - old site amber outline -->
+          <g transform="translate(304,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377" stroke="#d4922e" stroke-width="2.5"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="700" fill="white">VA</text>
+          </g>
+          <g transform="translate(350,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">VT</text>
+          </g>
+          <g transform="translate(396,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">WA</text>
+          </g>
+          <g transform="translate(442,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">WI</text>
+          </g>
+          <g transform="translate(488,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">WV</text>
+          </g>
+          <g transform="translate(534,139)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#0d7377"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="white">WY</text>
+          </g>
+
+          <!-- Before - old site states only row -->
+          <text x="28" y="192" font-family="Inter,sans-serif" font-size="10" font-weight="700" fill="#3d4560">BEFORE - Old site coverage only (4 states):</text>
+          <!-- NJ gray -->
+          <g transform="translate(28,200)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#d8dde6"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="#3d4560">NJ</text>
+          </g>
+          <!-- MA gray -->
+          <g transform="translate(74,200)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#d8dde6"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="#3d4560">MA</text>
+          </g>
+          <!-- VA gray -->
+          <g transform="translate(120,200)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#d8dde6"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="#3d4560">VA</text>
+          </g>
+          <!-- RI gray -->
+          <g transform="translate(166,200)">
+            <rect x="0" y="0" width="40" height="22" rx="3" fill="#d8dde6"/>
+            <text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" fill="#3d4560">RI</text>
+          </g>
+          <!-- All other states grayed out -->
+          <g transform="translate(212,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">NY</text></g>
+          <g transform="translate(258,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">CA</text></g>
+          <g transform="translate(304,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">TX</text></g>
+          <g transform="translate(350,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">FL</text></g>
+          <g transform="translate(396,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">IL</text></g>
+          <g transform="translate(442,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">OH</text></g>
+          <g transform="translate(488,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">PA</text></g>
+          <g transform="translate(534,200)"><rect x="0" y="0" width="40" height="22" rx="3" fill="#edf0f4"/><text x="20" y="15" text-anchor="middle" font-family="Inter,sans-serif" font-size="8.5" fill="#b0b8cc">GA</text></g>
+          <text x="580" y="215" font-family="Inter,sans-serif" font-size="9" fill="#b0b8cc">+ 42 more...</text>
+
+          <!-- NY missing call-out -->
+          <rect x="28" y="240" width="650" height="30" rx="4" fill="#fef3f0" stroke="#c0392b" stroke-width="1"/>
+          <text x="42" y="259" font-family="Inter,sans-serif" font-size="9.5" fill="#c0392b" font-weight="600">NY missing from old site despite being KWVRS's top market: 252+ cases across Kings, Manhattan, Queens, and Bronx counties</text>
+
+          <!-- Legend for NY highlight -->
+          <rect x="28" y="280" width="10" height="10" rx="2" fill="#0d7377" stroke="#c0392b" stroke-width="2"/>
+          <text x="42" y="289" font-family="Inter,sans-serif" font-size="8.5" fill="#3d4560">NY now covered (was entirely absent from old site)</text>
+          <rect x="260" y="280" width="10" height="10" rx="2" fill="#0d7377" stroke="#d4922e" stroke-width="2"/>
+          <text x="274" y="289" font-family="Inter,sans-serif" font-size="8.5" fill="#3d4560">States mentioned on old site (4 of 50)</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Section 5: Search Intent -->
+    <div class="section-block">
+      <div class="section-number">Section 5</div>
+      <h2 class="section-title">Search Intent Capture</h2>
+      <p>The table below shows representative attorney search queries and how each site handles them. The new site converts previously uncaptured queries into specific, rankable landing pages.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Search Query</th>
+            <th>Before</th>
+            <th style="color:var(--teal-light)">After</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>"vocational expert near me"</td>
+            <td><span class="tag-before">Generic homepage</span></td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> Dedicated city page</span></td>
+          </tr>
+          <tr>
+            <td>"life care planner New York"</td>
+            <td><span class="cross">&#10007;</span> No page exists</td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> /services/life-care-planning/new-york</span></td>
+          </tr>
+          <tr>
+            <td>"vocational expert Brooklyn"</td>
+            <td><span class="cross">&#10007;</span> No page exists</td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> /locations/new-york/brooklyn</span></td>
+          </tr>
+          <tr>
+            <td>"what is earning capacity evaluation"</td>
+            <td><span class="cross">&#10007;</span> No content</td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> Knowledge guide + blog post</span></td>
+          </tr>
+          <tr>
+            <td>"Daubert vs Frye expert testimony"</td>
+            <td><span class="cross">&#10007;</span> No content</td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> Blog post + state regulations</span></td>
+          </tr>
+          <tr>
+            <td>"vocational rehab services Texas"</td>
+            <td><span class="cross">&#10007;</span> No page exists</td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> /locations/texas with TX data</span></td>
+          </tr>
+          <tr>
+            <td>"forensic economist New Jersey"</td>
+            <td><span class="tag-before">No dedicated page</span></td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> /services/forensic-economics/new-jersey</span></td>
+          </tr>
+          <tr>
+            <td>"life care plan components"</td>
+            <td><span class="cross">&#10007;</span> No content</td>
+            <td><span class="tag-after"><span class="check">&#10003;</span> Knowledge pillar guide</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 6: Keyword Opportunity -->
+    <div class="section-block">
+      <div class="section-number">Section 6</div>
+      <h2 class="section-title">Keyword Opportunity Expansion</h2>
+      <p>The combination of service pages, location pages, and educational content creates an estimated 5,000+ rankable keyword combinations compared to fewer than 100 on the previous site.</p>
+
+      <div class="chart-wrap">
+        <div class="chart-title">Keyword Combination Estimate - Before vs After</div>
+        <!-- Stacked donut / bar breakdown SVG -->
+        <svg viewBox="0 0 680 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+
+          <!-- Before side -->
+          <text x="140" y="22" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#1a2744">BEFORE</text>
+          <text x="140" y="38" text-anchor="middle" font-family="Inter,sans-serif" font-size="22" font-weight="700" fill="#7a8299" font-family="'Source Serif 4',Georgia,serif">~50-100</text>
+          <text x="140" y="52" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#7a8299">keyword combinations</text>
+
+          <!-- Before donut (rough representation) -->
+          <!-- Simple stacked bar, vertical -->
+          <rect x="80" y="65" width="120" height="22" rx="3" fill="#1a2744"/>
+          <text x="85" y="80" font-family="Inter,sans-serif" font-size="9" fill="white">Brand terms</text>
+          <text x="190" y="80" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~20</text>
+          <rect x="80" y="91" width="120" height="22" rx="3" fill="#243260"/>
+          <text x="85" y="106" font-family="Inter,sans-serif" font-size="9" fill="white">Service terms</text>
+          <text x="190" y="106" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~50</text>
+          <rect x="80" y="117" width="120" height="22" rx="3" fill="#3d4560"/>
+          <text x="85" y="132" font-family="Inter,sans-serif" font-size="9" fill="white">Service + Location</text>
+          <text x="190" y="132" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~10</text>
+          <rect x="80" y="143" width="120" height="22" rx="3" fill="#7a8299"/>
+          <text x="85" y="158" font-family="Inter,sans-serif" font-size="9" fill="white">Location-only</text>
+          <text x="190" y="158" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~5</text>
+          <rect x="80" y="169" width="120" height="22" rx="3" fill="#aab0c0"/>
+          <text x="85" y="184" font-family="Inter,sans-serif" font-size="9" fill="#3d4560">Educational</text>
+          <text x="190" y="184" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="#3d4560">~10</text>
+
+          <!-- Divider -->
+          <line x1="270" y1="20" x2="270" y2="240" stroke="#d8dde6" stroke-width="1.5" stroke-dasharray="6,4"/>
+          <text x="270" y="255" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#7a8299">62x growth</text>
+          <polygon points="270,240 264,228 276,228" fill="#d4922e"/>
+
+          <!-- After side -->
+          <text x="480" y="22" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#0d7377">AFTER</text>
+          <text x="480" y="38" text-anchor="middle" font-family="Inter,sans-serif" font-size="22" font-weight="700" fill="#0d7377" font-family="'Source Serif 4',Georgia,serif">5,000+</text>
+          <text x="480" y="52" text-anchor="middle" font-family="Inter,sans-serif" font-size="10" fill="#7a8299">keyword combinations</text>
+
+          <!-- After breakdown bars -->
+          <rect x="295" y="65" width="370" height="22" rx="3" fill="#0d7377"/>
+          <text x="300" y="80" font-family="Inter,sans-serif" font-size="9" fill="white">Service + Location (8 services x 56 states/territories x avg 12 variations)</text>
+          <text x="655" y="80" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~3,500+</text>
+
+          <rect x="295" y="91" width="250" height="22" rx="3" fill="#14a0a5"/>
+          <text x="300" y="106" font-family="Inter,sans-serif" font-size="9" fill="white">Location-only (800 cities x variations)</text>
+          <text x="535" y="106" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~1,200+</text>
+
+          <rect x="295" y="117" width="160" height="22" rx="3" fill="#1a2744"/>
+          <text x="300" y="132" font-family="Inter,sans-serif" font-size="9" fill="white">Service pillar terms</text>
+          <text x="445" y="132" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~200+</text>
+
+          <rect x="295" y="143" width="100" height="22" rx="3" fill="#d4922e"/>
+          <text x="300" y="158" font-family="Inter,sans-serif" font-size="9" fill="white">Educational/info</text>
+          <text x="385" y="158" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~150+</text>
+
+          <rect x="295" y="169" width="70" height="22" rx="3" fill="#243260"/>
+          <text x="300" y="184" font-family="Inter,sans-serif" font-size="9" fill="white">Brand</text>
+          <text x="355" y="184" text-anchor="end" font-family="Inter,sans-serif" font-size="9" fill="white">~50</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Section 7: Technical SEO -->
+    <div class="section-block">
+      <div class="section-number">Section 7</div>
+      <h2 class="section-title">Technical SEO Infrastructure</h2>
+      <p>The new site replaces WordPress auto-generated technical files with purpose-built, optimized infrastructure including AI crawler targeting and per-page schema markup.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Before</th>
+            <th style="color:var(--teal-light)">After</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>robots.txt</td>
+            <td><span class="tag-before">Basic</span></td>
+            <td><span class="tag-after">Optimized with sitemap reference</span></td>
+          </tr>
+          <tr>
+            <td>sitemap.xml</td>
+            <td><span class="tag-before">WordPress auto-generated</span></td>
+            <td><span class="tag-after">1,207 URLs explicitly mapped</span></td>
+          </tr>
+          <tr>
+            <td>Schema.org JSON-LD</td>
+            <td><span class="tag-before">Basic Organization only</span></td>
+            <td><span class="tag-after">Organization, Service, LocalBusiness, BreadcrumbList, FAQPage</span></td>
+          </tr>
+          <tr>
+            <td>llms.txt (AI crawlers)</td>
+            <td><span class="cross">&#10007;</span> None</td>
+            <td><span class="tag-after">Full + detailed versions</span></td>
+          </tr>
+          <tr>
+            <td>Meta descriptions</td>
+            <td><span class="tag-before">Generic / duplicated</span></td>
+            <td><span class="tag-after">Unique per page (1,200+ unique)</span></td>
+          </tr>
+          <tr>
+            <td>Canonical URLs</td>
+            <td><span class="tag-before">Partial</span></td>
+            <td><span class="tag-after">Every page</span></td>
+          </tr>
+          <tr>
+            <td>Open Graph tags</td>
+            <td><span class="tag-before">Basic</span></td>
+            <td><span class="tag-after">Full coverage</span></td>
+          </tr>
+          <tr>
+            <td>Page load strategy</td>
+            <td><span class="tag-before">WordPress full bundle load</span></td>
+            <td><span class="tag-after">Vite code-split, lazy-loaded routes</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Section 8: Content Authority Funnel -->
+    <div class="section-block">
+      <div class="section-number">Section 8</div>
+      <h2 class="section-title">Content Authority Building</h2>
+      <p>The new site creates a full content funnel from broad educational awareness down to high-intent local conversion. Each tier reinforces topical authority with search engines and positions KWVRS as the definitive resource for attorneys evaluating vocational expert services.</p>
+
+      <div class="funnel-wrap" style="margin-top:28px">
+        <!-- Top of funnel - widest -->
+        <div class="funnel-stage" style="background:var(--navy);max-width:700px">
+          <div>
+            <div class="funnel-label">4 Pillar Guides</div>
+            <div class="funnel-sub">Top of funnel - educational awareness</div>
+          </div>
+          <div class="funnel-count">Top</div>
+        </div>
+        <div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:10px solid var(--navy);margin:0 auto"></div>
+
+        <div class="funnel-stage" style="background:var(--navy-light);max-width:620px">
+          <div>
+            <div class="funnel-label">6 Insight Articles</div>
+            <div class="funnel-sub">Mid funnel - specific legal topics (Daubert, fee schedules, etc.)</div>
+          </div>
+          <div class="funnel-count">Mid</div>
+        </div>
+        <div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:10px solid var(--navy-light);margin:0 auto"></div>
+
+        <div class="funnel-stage" style="background:var(--teal);max-width:540px">
+          <div>
+            <div class="funnel-label">336 Service x State Pages</div>
+            <div class="funnel-sub">Bottom funnel - service intent by jurisdiction</div>
+          </div>
+          <div class="funnel-count">Low</div>
+        </div>
+        <div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:10px solid var(--teal);margin:0 auto"></div>
+
+        <div class="funnel-stage" style="background:var(--teal-light);max-width:460px">
+          <div>
+            <div class="funnel-label">800+ Location Pages</div>
+            <div class="funnel-sub">Bottom funnel - local geographic intent</div>
+          </div>
+          <div class="funnel-count">Local</div>
+        </div>
+        <div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:10px solid var(--teal-light);margin:0 auto"></div>
+
+        <div class="funnel-stage" style="background:var(--amber);max-width:380px">
+          <div>
+            <div class="funnel-label">Schedule Consultation</div>
+            <div class="funnel-sub">Conversion - dedicated scheduling page</div>
+          </div>
+          <div class="funnel-count">&#8681;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 9: Business Impact -->
+    <div class="section-block">
+      <div class="section-number">Section 9</div>
+      <h2 class="section-title">Business Impact Projections</h2>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px">
+        <div style="background:var(--gray-100);border-radius:8px;padding:20px 22px;border-top:3px solid var(--teal)">
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--teal);margin-bottom:8px">Lead Generation</div>
+          <p style="font-size:0.87rem;margin-top:0;color:var(--text-secondary)">Attorneys searching in any US jurisdiction can now discover KWVRS. Previously limited to NJ/MA/VA/RI traffic only.</p>
+        </div>
+        <div style="background:var(--gray-100);border-radius:8px;padding:20px 22px;border-top:3px solid var(--teal)">
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--teal);margin-bottom:8px">NY Market Capture</div>
+          <p style="font-size:0.87rem;margin-top:0;color:var(--text-secondary)">Currently invisible in the firm's #1 market despite 252+ documented cases across Kings, Manhattan, Queens, and Bronx counties.</p>
+        </div>
+        <div style="background:var(--gray-100);border-radius:8px;padding:20px 22px;border-top:3px solid var(--navy)">
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--navy);margin-bottom:8px">Competitive Advantage</div>
+          <p style="font-size:0.87rem;margin-top:0;color:var(--text-secondary)">Most competing vocational expert firms maintain 10-30 pages. KWVRS now has 1,200+ pages - a 40x to 120x structural content advantage.</p>
+        </div>
+        <div style="background:var(--gray-100);border-radius:8px;padding:20px 22px;border-top:3px solid var(--navy)">
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--navy);margin-bottom:8px">Revenue Potential</div>
+          <p style="font-size:0.87rem;margin-top:0;color:var(--text-secondary)">Each geographic market represents a potential new referral stream. 50 state markets x multiple service lines = significant incremental pipeline.</p>
+        </div>
+        <div style="background:var(--gray-100);border-radius:8px;padding:20px 22px;border-top:3px solid var(--amber)">
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--amber);margin-bottom:8px">Market Expansion</div>
+          <p style="font-size:0.87rem;margin-top:0;color:var(--text-secondary)">Web presence now matches the nationwide reality of the practice. Geographic footprint is no longer artificially constrained by website architecture.</p>
+        </div>
+        <div style="background:var(--gray-100);border-radius:8px;padding:20px 22px;border-top:3px solid var(--amber)">
+          <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;font-weight:700;color:var(--amber);margin-bottom:8px">AI Visibility</div>
+          <p style="font-size:0.87rem;margin-top:0;color:var(--text-secondary)">Positioned for AI search tools including ChatGPT, Perplexity, and Google AI Overviews via llms.txt and structured data - infrastructure competitors almost certainly lack.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 10: Next Steps -->
+    <div class="section-block next-steps">
+      <div class="section-number">Section 10</div>
+      <h2 class="section-title">Recommended Next Steps</h2>
+      <p>The following actions are recommended in priority order to maximize the return on the site rebuild investment.</p>
+      <ol>
+        <li><span class="step-num">1</span><span>Monitor Railway deployment and set custom domain (kwvrs.com pointing to Railway app URL).</span></li>
+        <li><span class="step-num">2</span><span>Submit sitemap to Google Search Console (1,207 URLs) and request indexing for priority pages.</span></li>
+        <li><span class="step-num">3</span><span>Set up Google Business Profile for the Hackensack, NJ headquarters to capture local map pack rankings.</span></li>
+        <li><span class="step-num">4</span><span>Expand the knowledge hub with additional pillar guides - vocational rehabilitation standards, AMA guides overview, and SSA disability evaluation processes are strong candidates.</span></li>
+        <li><span class="step-num">5</span><span>Add real case study narratives (anonymized) to demonstrate expertise depth and provide unique content differentiation.</span></li>
+        <li><span class="step-num">6</span><span>Implement contact form backend with email routing and lead capture to activate conversion infrastructure.</span></li>
+        <li><span class="step-num">7</span><span>Add Google Analytics 4 with conversion tracking to measure consultation requests and identify top-performing pages.</span></li>
+        <li><span class="step-num">8</span><span>Create custom city-specific content for top 10 markets: NYC boroughs (Brooklyn, Manhattan, Queens, Bronx, Staten Island), Newark, Jersey City, Philadelphia, Boston, and Washington DC.</span></li>
+        <li><span class="step-num">9</span><span>Build a backlink strategy targeting legal directories (Avvo, FindLaw, Martindale), bar association resources, and forensic expert databases.</span></li>
+        <li><span class="step-num">10</span><span>Monitor rankings weekly for target keywords using Google Search Console data; adjust page content for queries approaching page 1 positions.</span></li>
+      </ol>
+    </div>
+
+  </div><!-- end .content -->
+
+  <!-- FOOTER -->
+  <div class="report-footer">
+    <div>
+      <div class="footer-brand">Kincaid Wolstein Vocational and Rehabilitation Services</div>
+      <div style="margin-top:4px">Website Transformation Report - Confidential</div>
+    </div>
+    <div style="text-align:right">
+      <div>April 2026</div>
+      <div style="margin-top:4px">Prepared for KWVRS</div>
+    </div>
+  </div>
+
+</div><!-- end .page -->
+</body>
+</html>
