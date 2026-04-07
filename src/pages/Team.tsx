@@ -1,4 +1,4 @@
-import { team, getTeamByRole } from "@/data/team";
+import { getTeamByRole } from "@/data/team";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ContactCTA from "@/components/ContactCTA";
 import type { TeamMember } from "@/types";
