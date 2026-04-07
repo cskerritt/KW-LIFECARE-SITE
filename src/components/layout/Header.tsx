@@ -1,9 +1,10 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useState, useRef, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
 import MobileNav from "./MobileNav";
 
 const serviceLinks = [
+  { name: "All Services", href: "/services" },
   { name: "Vocational Expert", href: "/services/vocational-expert" },
   { name: "Life Care Planning", href: "/services/life-care-planning" },
   { name: "Forensic Economics", href: "/services/forensic-economics" },
@@ -21,10 +22,84 @@ const resourceLinks = [
   { name: "FAQ", href: "/resources/faq" },
 ];
 
+function Dropdown({
+  label,
+  links,
+}: {
+  label: string;
+  links: { name: string; href: string }[];
+}) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  const timeoutRef = useRef<ReturnType<typeof setTimeout>>();
+  const location = useLocation();
+
+  // Close on route change
+  useEffect(() => {
+    setOpen(false);
+  }, [location.pathname]);
+
+  // Close on click outside
+  useEffect(() => {
+    function handleClickOutside(e: MouseEvent) {
+      if (ref.current && !ref.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  const handleMouseEnter = () => {
+    clearTimeout(timeoutRef.current);
+    setOpen(true);
+  };
+
+  const handleMouseLeave = () => {
+    timeoutRef.current = setTimeout(() => setOpen(false), 150);
+  };
+
+  return (
+    <div
+      ref={ref}
+      className="relative"
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
+    >
+      <button
+        onClick={() => setOpen((prev) => !prev)}
+        className="text-sm hover:text-amber transition-colors flex items-center gap-1"
+      >
+        {label} <ChevronDown className={`w-3 h-3 transition-transform ${open ? "rotate-180" : ""}`} />
+      </button>
+      {open && (
+        <div className="absolute top-full left-0 pt-2">
+          <div className="w-64 bg-white rounded-lg shadow-xl border border-neutral-200 py-2">
+            {links.map((link) => (
+              <Link
+                key={link.href}
+                to={link.href}
+                onClick={() => setOpen(false)}
+                className="block px-4 py-2 text-sm text-neutral-700 hover:bg-neutral-50 hover:text-teal transition-colors"
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
-  const [resourcesOpen, setResourcesOpen] = useState(false);
+  const location = useLocation();
+
+  // Close mobile nav on route change
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [location.pathname]);
 
   return (
     <header className="sticky top-0 z-50 bg-navy text-white">
@@ -35,55 +110,54 @@ export default function Header() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-6">
-            <Link to="/about" className="text-sm hover:text-amber transition-colors">About</Link>
-            <div className="relative" onMouseEnter={() => setServicesOpen(true)} onMouseLeave={() => setServicesOpen(false)}>
-              <Link to="/services" className="text-sm hover:text-amber transition-colors flex items-center gap-1">
-                Services <ChevronDown className="w-3 h-3" />
-              </Link>
-              {servicesOpen && (
-                <div className="absolute top-full left-0 mt-1 w-64 bg-white rounded-lg shadow-xl border border-neutral-200 py-2">
-                  {serviceLinks.map((link) => (
-                    <Link key={link.href} to={link.href} className="block px-4 py-2 text-sm text-neutral-700 hover:bg-neutral-50 hover:text-teal">
-                      {link.name}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-            <Link to="/locations" className="text-sm hover:text-amber transition-colors">Locations</Link>
-            <Link to="/team" className="text-sm hover:text-amber transition-colors">Team</Link>
-            <div className="relative" onMouseEnter={() => setResourcesOpen(true)} onMouseLeave={() => setResourcesOpen(false)}>
-              <button className="text-sm hover:text-amber transition-colors flex items-center gap-1">
-                Resources <ChevronDown className="w-3 h-3" />
-              </button>
-              {resourcesOpen && (
-                <div className="absolute top-full left-0 mt-1 w-52 bg-white rounded-lg shadow-xl border border-neutral-200 py-2">
-                  {resourceLinks.map((link) => (
-                    <Link key={link.href} to={link.href} className="block px-4 py-2 text-sm text-neutral-700 hover:bg-neutral-50 hover:text-teal">
-                      {link.name}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-            <Link to="/contact" className="text-sm hover:text-amber transition-colors">Contact</Link>
+            <Link to="/about" className="text-sm hover:text-amber transition-colors">
+              About
+            </Link>
+            <Dropdown label="Services" links={serviceLinks} />
+            <Link to="/locations" className="text-sm hover:text-amber transition-colors">
+              Locations
+            </Link>
+            <Link to="/team" className="text-sm hover:text-amber transition-colors">
+              Team
+            </Link>
+            <Dropdown label="Resources" links={resourceLinks} />
+            <Link to="/contact" className="text-sm hover:text-amber transition-colors">
+              Contact
+            </Link>
           </nav>
 
           <div className="hidden lg:flex items-center gap-4">
-            <a href="tel:+12013430700" className="flex items-center gap-2 text-sm text-neutral-300 hover:text-white">
-              <Phone className="w-4 h-4" />(201) 343-0700
+            <a
+              href="tel:+12013430700"
+              className="flex items-center gap-2 text-sm text-neutral-300 hover:text-white"
+            >
+              <Phone className="w-4 h-4" />
+              (201) 343-0700
             </a>
-            <Link to="/schedule-consultation" className="bg-amber hover:bg-amber-dark text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors">
+            <Link
+              to="/schedule-consultation"
+              className="bg-amber hover:bg-amber-dark text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors"
+            >
               Schedule Consultation
             </Link>
           </div>
 
-          <button className="lg:hidden p-2" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle menu">
+          <button
+            className="lg:hidden p-2"
+            onClick={() => setMobileOpen(!mobileOpen)}
+            aria-label="Toggle menu"
+          >
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
-      {mobileOpen && <MobileNav serviceLinks={serviceLinks} resourceLinks={resourceLinks} onClose={() => setMobileOpen(false)} />}
+      {mobileOpen && (
+        <MobileNav
+          serviceLinks={serviceLinks}
+          resourceLinks={resourceLinks}
+          onClose={() => setMobileOpen(false)}
+        />
+      )}
     </header>
   );
 }
