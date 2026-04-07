@@ -1,4 +1,6 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import SchemaOrg from "@/components/SchemaOrg";
+import { serviceSchema, breadcrumbSchema } from "@/lib/schema";
 import { getServiceBySlug } from "@/data/services";
 import { states } from "@/data/states";
 import { usePageMeta } from "@/hooks/use-page-meta";
@@ -34,6 +36,12 @@ export default function ServicePillar() {
 
   return (
     <div className="min-h-screen bg-neutral-50">
+      <SchemaOrg data={serviceSchema(service.name, service.description)} />
+      <SchemaOrg data={breadcrumbSchema([
+        { name: "Home", url: "https://kwvrs.com/" },
+        { name: "Services", url: "https://kwvrs.com/services" },
+        { name: service.name, url: `https://kwvrs.com/services/${service.slug}` },
+      ])} />
       {/* Breadcrumb */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <BreadcrumbNav

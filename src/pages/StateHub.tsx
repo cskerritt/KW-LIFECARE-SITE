@@ -1,4 +1,6 @@
 import { useParams, Navigate } from "react-router-dom";
+import SchemaOrg from "@/components/SchemaOrg";
+import { localBusinessSchema, breadcrumbSchema } from "@/lib/schema";
 import { getStateBySlug } from "@/data/states";
 import { services } from "@/data/services";
 import { getCitiesByState } from "@/data/cities";
@@ -40,6 +42,12 @@ export default function StateHub() {
 
   return (
     <>
+      <SchemaOrg data={localBusinessSchema(undefined, state.name)} />
+      <SchemaOrg data={breadcrumbSchema([
+        { name: "Home", url: "https://kwvrs.com/" },
+        { name: "Locations", url: "https://kwvrs.com/locations" },
+        { name: state.name, url: `https://kwvrs.com/locations/${state.slug}` },
+      ])} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

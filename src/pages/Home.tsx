@@ -5,6 +5,8 @@ import { states } from "@/data/states";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ServiceCard from "@/components/ServiceCard";
 import ContactCTA from "@/components/ContactCTA";
+import SchemaOrg from "@/components/SchemaOrg";
+import { organizationSchema, breadcrumbSchema } from "@/lib/schema";
 
 export default function Home() {
   usePageMeta({
@@ -19,6 +21,8 @@ export default function Home() {
 
   return (
     <>
+      <SchemaOrg data={organizationSchema()} />
+      <SchemaOrg data={breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }])} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-20 md:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -1,4 +1,6 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import SchemaOrg from "@/components/SchemaOrg";
+import { localBusinessSchema, breadcrumbSchema } from "@/lib/schema";
 import { getStateBySlug } from "@/data/states";
 import { getCityBySlug, getCitiesByState } from "@/data/cities";
 import { services } from "@/data/services";
@@ -37,6 +39,13 @@ export default function CityPage() {
 
   return (
     <div className="min-h-screen bg-neutral-50">
+      <SchemaOrg data={localBusinessSchema(city.name, state.name)} />
+      <SchemaOrg data={breadcrumbSchema([
+        { name: "Home", url: "https://kwvrs.com/" },
+        { name: "Locations", url: "https://kwvrs.com/locations" },
+        { name: state.name, url: `https://kwvrs.com/locations/${state.slug}` },
+        { name: city.name, url: `https://kwvrs.com/locations/${state.slug}/${city.slug}` },
+      ])} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <BreadcrumbNav
           items={[
