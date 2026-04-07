@@ -44,6 +44,7 @@ export const team: TeamMember[] = [
     bio: "Dr. Bourgeois leads all life care planning services at KWVRS. With doctoral-level training and multiple certifications, he develops comprehensive, evidence-based life care plans for individuals with catastrophic injuries and chronic conditions.",
     specialties: ["Life Care Planning", "Vocational Evaluation", "Rehabilitation Counseling"],
     statesServed: ["NJ", "NY"],
+    imageUrl: "/team/paul-bourgeois.png",
   },
   {
     slug: "jesse-wolstein",
