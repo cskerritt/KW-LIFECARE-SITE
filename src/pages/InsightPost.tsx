@@ -3,6 +3,8 @@ import { ChevronRight, ArrowRight } from "lucide-react";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { getPostBySlug, getRelatedPosts } from "@/data/insights";
 import ContactCTA from "@/components/ContactCTA";
+import SchemaOrg from "@/components/SchemaOrg";
+import { blogPostingSchema } from "@/lib/schema";
 
 function formatDate(dateStr: string) {
   return new Date(dateStr).toLocaleDateString("en-US", {
@@ -40,6 +42,7 @@ export default function InsightPost() {
 
   return (
     <>
+      <SchemaOrg data={blogPostingSchema(post.title, post.excerpt, `https://kwvrs.com/insights/${post.slug}`, post.publishedDate)} />
       {/* Breadcrumbs */}
       <nav className="bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

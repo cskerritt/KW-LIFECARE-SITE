@@ -1,0 +1,9 @@
+{
+  "name": "KWVRS - Kincaid Wolstein Vocational and Rehabilitation Services",
+  "short_name": "KWVRS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a2744",
+  "icons": []
+}

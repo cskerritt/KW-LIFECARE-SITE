@@ -41,7 +41,7 @@ export default function Home() {
               </div>
             </div>
             <div className="hidden lg:block">
-              <img src="/images/hero-office-meeting.webp" alt="KWVRS team consultation" className="rounded-2xl shadow-2xl w-full object-cover" />
+              <img src="/images/hero-office-meeting.webp" alt="KWVRS team consultation" width={800} height={533} className="rounded-2xl shadow-2xl w-full object-cover" />
             </div>
           </div>
         </div>

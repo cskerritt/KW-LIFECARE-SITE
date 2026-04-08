@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ContactCTA from "@/components/ContactCTA";
+import SchemaOrg from "@/components/SchemaOrg";
+import { organizationSchema } from "@/lib/schema";
 
 export default function About() {
   usePageMeta({
@@ -12,6 +14,7 @@ export default function About() {
 
   return (
     <>
+      <SchemaOrg data={organizationSchema()} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -64,6 +67,8 @@ export default function About() {
               <img
                 src="/images/mentor-trainee.webp"
                 alt="KWVRS professional mentorship and expert guidance"
+                width={800}
+                height={533}
                 className="rounded-xl shadow-lg w-full object-cover"
                 loading="lazy"
               />
@@ -108,7 +113,7 @@ export default function About() {
           <p className="text-neutral-600 max-w-2xl mx-auto mb-8">
             KWVRS is led by doctoral-level rehabilitation professionals with decades of combined
             forensic experience. Dan Wolstein, Ph.D., CRC, ABVE/D served as President of the American
-            Board of Vocational Experts (2023–2025) and leads a team that includes a Chief Medical
+            Board of Vocational Experts (2023-2025) and leads a team that includes a Chief Medical
             Director, Chief Operating Officer, and Chief Strategy Officer.
           </p>
           <Link

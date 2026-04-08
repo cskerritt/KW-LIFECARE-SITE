@@ -39,6 +39,8 @@ export default function ServicesHub() {
           <img
             src="/images/legal-team-discussion.webp"
             alt="KWVRS legal team reviewing case strategy"
+            width={1200}
+            height={400}
             className="rounded-2xl shadow-xl w-full object-cover max-h-80"
             loading="lazy"
           />

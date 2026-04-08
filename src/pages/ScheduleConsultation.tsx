@@ -90,6 +90,8 @@ export default function ScheduleConsultation() {
           <img
             src="/images/mentor-trainee.webp"
             alt="Expert guiding a client through the consultation process"
+            width={1200}
+            height={400}
             className="rounded-2xl shadow-xl w-full object-cover max-h-72"
             loading="lazy"
           />
@@ -349,11 +351,11 @@ export default function ScheduleConsultation() {
               </h3>
               <ul className="space-y-1.5 text-sm text-neutral-700">
                 <li className="flex justify-between">
-                  <span>Monday – Friday</span>
-                  <span className="font-medium">9:00 AM – 5:00 PM ET</span>
+                  <span>Monday - Friday</span>
+                  <span className="font-medium">9:00 AM - 5:00 PM ET</span>
                 </li>
                 <li className="flex justify-between">
-                  <span>Saturday – Sunday</span>
+                  <span>Saturday - Sunday</span>
                   <span className="text-neutral-500">Closed</span>
                 </li>
               </ul>

@@ -3,6 +3,8 @@ import { ChevronRight } from "lucide-react";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { getGuideBySlug } from "@/data/knowledge";
 import ContactCTA from "@/components/ContactCTA";
+import SchemaOrg from "@/components/SchemaOrg";
+import { articleSchema } from "@/lib/schema";
 
 export default function KnowledgeArticle() {
   const { slug } = useParams<{ slug: string }>();
@@ -31,6 +33,7 @@ export default function KnowledgeArticle() {
 
   return (
     <>
+      <SchemaOrg data={articleSchema(guide.title, guide.description, `https://kwvrs.com/knowledge/${guide.slug}`)} />
       {/* Breadcrumbs */}
       <nav className="bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

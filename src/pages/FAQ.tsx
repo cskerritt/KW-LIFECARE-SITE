@@ -42,7 +42,7 @@ const FAQS = [
   {
     question: "How long does it take to receive a vocational evaluation report?",
     answer:
-      "Report turnaround time depends on the complexity of the case, availability of medical records, and whether an in-person evaluation is required. In most cases, we can deliver an initial evaluation report within 30–45 days of receiving complete case materials. Rush timelines may be available - contact us to discuss your deadline.",
+      "Report turnaround time depends on the complexity of the case, availability of medical records, and whether an in-person evaluation is required. In most cases, we can deliver an initial evaluation report within 30-45 days of receiving complete case materials. Rush timelines may be available - contact us to discuss your deadline.",
   },
   {
     question: "What credentials should I look for in a vocational expert?",

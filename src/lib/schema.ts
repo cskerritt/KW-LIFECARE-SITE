@@ -111,3 +111,50 @@ export function faqPageSchema(
     })),
   };
 }
+
+export function articleSchema(
+  title: string,
+  description: string,
+  url: string,
+  datePublished?: string
+): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: title,
+    description,
+    url,
+    ...(datePublished ? { datePublished } : {}),
+    publisher: {
+      "@type": "Organization",
+      name: ORG_NAME,
+      url: ORG_URL,
+    },
+  };
+}
+
+export function blogPostingSchema(
+  title: string,
+  description: string,
+  url: string,
+  datePublished?: string,
+  author?: string
+): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: title,
+    description,
+    url,
+    ...(datePublished ? { datePublished } : {}),
+    author: {
+      "@type": "Organization",
+      name: author ?? ORG_NAME,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: ORG_NAME,
+      url: ORG_URL,
+    },
+  };
+}

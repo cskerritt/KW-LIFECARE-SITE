@@ -1,5 +1,7 @@
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import SchemaOrg from "@/components/SchemaOrg";
+import { localBusinessSchema } from "@/lib/schema";
 
 export default function Contact() {
   usePageMeta({
@@ -11,6 +13,7 @@ export default function Contact() {
 
   return (
     <>
+      <SchemaOrg data={localBusinessSchema()} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -35,6 +38,8 @@ export default function Contact() {
           <img
             src="/images/legal-contract.webp"
             alt="Attorney reviewing legal contract and case documents"
+            width={1200}
+            height={400}
             className="rounded-2xl shadow-xl w-full object-cover max-h-72"
             loading="lazy"
           />
@@ -102,11 +107,11 @@ export default function Contact() {
                 </div>
                 <ul className="space-y-2 text-sm text-neutral-700">
                   <li className="flex justify-between">
-                    <span>Monday – Friday</span>
-                    <span className="font-medium">9:00 AM – 5:00 PM ET</span>
+                    <span>Monday - Friday</span>
+                    <span className="font-medium">9:00 AM - 5:00 PM ET</span>
                   </li>
                   <li className="flex justify-between">
-                    <span>Saturday – Sunday</span>
+                    <span>Saturday - Sunday</span>
                     <span className="font-medium text-neutral-500">Closed</span>
                   </li>
                 </ul>

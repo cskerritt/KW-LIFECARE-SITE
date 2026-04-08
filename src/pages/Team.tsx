@@ -1,6 +1,8 @@
 import { getTeamByRole } from "@/data/team";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ContactCTA from "@/components/ContactCTA";
+import SchemaOrg from "@/components/SchemaOrg";
+import { organizationSchema } from "@/lib/schema";
 import type { TeamMember } from "@/types";
 
 function TeamCard({ member }: { member: TeamMember }) {
@@ -19,6 +21,8 @@ function TeamCard({ member }: { member: TeamMember }) {
           <img
             src={member.imageUrl}
             alt={member.name}
+            width={400}
+            height={533}
             className="w-full h-full object-cover object-top"
             loading="lazy"
           />
@@ -116,6 +120,7 @@ export default function Team() {
 
   return (
     <>
+      <SchemaOrg data={organizationSchema()} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

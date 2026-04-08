@@ -1,9 +1,16 @@
 import { useEffect } from "react";
 import type { PageMeta } from "@/types";
 
+const DEFAULT_OG_IMAGE = "https://kwvrs.com/images/hero-office-meeting.webp";
+
 export function usePageMeta(meta: PageMeta) {
   useEffect(() => {
     document.title = meta.title;
+
+    // Normalize canonical - strip trailing slash except for root
+    const canonical = meta.canonical.endsWith("/") && meta.canonical !== "https://kwvrs.com/"
+      ? meta.canonical.slice(0, -1)
+      : meta.canonical;
 
     const setMeta = (name: string, content: string) => {
       let el = document.querySelector(`meta[name="${name}"]`);
@@ -26,20 +33,30 @@ export function usePageMeta(meta: PageMeta) {
     };
 
     setMeta("description", meta.description);
+    setMeta("robots", "index, follow");
     setOg("og:title", meta.title);
     setOg("og:description", meta.description);
-    setOg("og:url", meta.canonical);
+    setOg("og:url", canonical);
     setOg("og:type", "website");
-    if (meta.ogImage) {
-      setOg("og:image", meta.ogImage);
-    }
+    setOg("og:image", meta.ogImage || DEFAULT_OG_IMAGE);
 
+    // Canonical link
     let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
     if (!link) {
       link = document.createElement("link");
       link.setAttribute("rel", "canonical");
       document.head.appendChild(link);
     }
-    link.setAttribute("href", meta.canonical);
+    link.setAttribute("href", canonical);
+
+    // hreflang
+    let hreflang = document.querySelector('link[rel="alternate"][hreflang="en"]') as HTMLLinkElement;
+    if (!hreflang) {
+      hreflang = document.createElement("link");
+      hreflang.setAttribute("rel", "alternate");
+      hreflang.setAttribute("hreflang", "en");
+      document.head.appendChild(hreflang);
+    }
+    hreflang.setAttribute("href", canonical);
   }, [meta.title, meta.description, meta.canonical, meta.ogImage]);
 }
