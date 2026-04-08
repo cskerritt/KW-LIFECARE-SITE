@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ContactCTA from "@/components/ContactCTA";
 import SchemaOrg from "@/components/SchemaOrg";
+import TestimonialSection from "@/components/TestimonialSection";
 import { organizationSchema } from "@/lib/schema";
 
 export default function About() {
@@ -65,7 +66,7 @@ export default function About() {
             <div className="mt-10 lg:mt-0 space-y-6">
               {/* Photo */}
               <img
-                src="/images/mentor-trainee.webp"
+                src="/images/mentor-trainee.jpg"
                 alt="KWVRS professional mentorship and expert guidance"
                 width={800}
                 height={533}
@@ -124,6 +125,9 @@ export default function About() {
           </Link>
         </div>
       </section>
+
+      {/* Testimonials */}
+      <TestimonialSection indices={[3, 4, 5]} />
 
       {/* CTA */}
       <section className="py-16 md:py-24">

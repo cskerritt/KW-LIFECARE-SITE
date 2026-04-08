@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import type { PageMeta } from "@/types";
 
-const DEFAULT_OG_IMAGE = "https://kwvrs.com/images/hero-office-meeting.webp";
+const DEFAULT_OG_IMAGE = "https://kwvrs.com/images/hero-office-meeting.jpg";
 
 export function usePageMeta(meta: PageMeta) {
   useEffect(() => {

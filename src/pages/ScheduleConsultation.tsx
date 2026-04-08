@@ -125,7 +125,7 @@ export default function ScheduleConsultation() {
       <section className="py-10 md:py-14 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <img
-            src="/images/mentor-trainee.webp"
+            src="/images/mentor-trainee.jpg"
             alt="Expert guiding a client through the consultation process"
             width={1200}
             height={400}

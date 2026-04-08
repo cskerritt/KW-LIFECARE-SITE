@@ -11,7 +11,7 @@ export const team: TeamMember[] = [
     bio: "Dr. Wolstein leads KWVRS with doctoral-level expertise in rehabilitation counseling from East Carolina University. He served as President of the American Board of Vocational Experts (2023-2025) and brings decades of experience in vocational evaluation and forensic rehabilitation.",
     specialties: ["Vocational Evaluation", "Earning Capacity Analysis", "Life Care Planning", "Expert Testimony"],
     statesServed: ["NJ", "NY", "MA", "VA", "RI", "CT", "PA"],
-    imageUrl: "/team/dan-wolstein.webp",
+    imageUrl: "/team/dan-wolstein.jpg",
   },
   {
     slug: "jesse-wolstein",
@@ -22,7 +22,7 @@ export const team: TeamMember[] = [
     bio: "Dr. Jesse Wolstein is a board-certified emergency medicine physician with 10 years of clinical experience. He holds a Master's in Rehabilitation Counseling and specializes in medical-legal consulting and standard of care analysis.",
     specialties: ["Standard of Care Analysis", "Medical-Legal Consulting", "Life Care Planning"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/jesse-wolstein.webp",
+    imageUrl: "/team/jesse-wolstein.jpg",
   },
   {
     slug: "sharon-hirsch",
@@ -55,7 +55,7 @@ export const team: TeamMember[] = [
     bio: "Annie Cerone oversees administrative operations across all KWVRS departments, ensuring efficient case management and organizational coordination.",
     specialties: ["Administrative Operations", "Case Management"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/annie-cerone.webp",
+    imageUrl: "/team/annie-cerone.jpg",
   },
   {
     slug: "matthew-putts",
@@ -77,7 +77,7 @@ export const team: TeamMember[] = [
     bio: "Courtney Tremonte manages human resources operations at KWVRS, supporting talent acquisition and organizational development.",
     specialties: ["Human Resources", "Organizational Development"],
     statesServed: ["NJ"],
-    imageUrl: "/team/courtney-tremonte.webp",
+    imageUrl: "/team/courtney-tremonte.jpg",
   },
   {
     slug: "christy-luiso",
@@ -88,7 +88,7 @@ export const team: TeamMember[] = [
     bio: "Christy Luiso manages internal operations and serves as a senior expert liaison, coordinating between KWVRS experts and retaining attorneys.",
     specialties: ["Operations Management", "Expert Liaison"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/christy-luiso.webp",
+    imageUrl: "/team/christy-luiso.jpg",
   },
   {
     slug: "christopher-skerritt",
@@ -112,7 +112,7 @@ export const team: TeamMember[] = [
     bio: "Lauren Skerritt is a licensed occupational therapist and certified life care planner who provides functional capacity evaluations, ergonomic assessments, and comprehensive life care plans.",
     specialties: ["Occupational Therapy", "Life Care Planning", "Functional Capacity Evaluation"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/lauren-skerritt.webp",
+    imageUrl: "/team/lauren-skerritt.jpg",
   },
   {
     slug: "john-halpin",
@@ -134,7 +134,7 @@ export const team: TeamMember[] = [
     bio: "Kristina Fredericksen-Koleck is a certified vocational evaluator and licensed professional counselor providing vocational rehabilitation expertise for litigation matters.",
     specialties: ["Vocational Evaluation", "Rehabilitation Counseling", "Expert Testimony"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/kristina-fredericksen.webp",
+    imageUrl: "/team/kristina-fredericksen.jpg",
   },
   {
     slug: "john-may",
@@ -156,7 +156,7 @@ export const team: TeamMember[] = [
     bio: "Bob Pare is a licensed rehabilitation counselor and Fellow of Vocational Experts providing vocational rehabilitation counseling and assessment services.",
     specialties: ["Vocational Rehabilitation", "Counseling"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/bob-pare.webp",
+    imageUrl: "/team/bob-pare.jpg",
   },
   {
     slug: "christina-rivera",
@@ -167,7 +167,7 @@ export const team: TeamMember[] = [
     bio: "Christina Rivera is a registered nurse providing life care planning services, drawing on clinical nursing experience to develop comprehensive care cost projections.",
     specialties: ["Life Care Planning", "Medical Chronology", "Clinical Nursing"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/christina-rivera.webp",
+    imageUrl: "/team/christina-rivera.jpg",
   },
   {
     slug: "scott-wolstein",
@@ -202,7 +202,7 @@ export const team: TeamMember[] = [
     bio: "Charmigne Santillan is a registered nurse providing medical chronology services, applying clinical knowledge to medical record review and summarization.",
     specialties: ["Medical Chronology", "Nursing"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/charmigne-santillan.webp",
+    imageUrl: "/team/charmigne-santillan.jpg",
   },
   {
     slug: "abigail-wolstein",
@@ -213,7 +213,7 @@ export const team: TeamMember[] = [
     bio: "Abigail Wolstein provides medical chronology services, preparing comprehensive medical record summaries for use in litigation.",
     specialties: ["Medical Chronology"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/abigail-wolstein.webp",
+    imageUrl: "/team/abigail-wolstein.jpg",
   },
   {
     slug: "rebecca-wolstein",
@@ -224,7 +224,7 @@ export const team: TeamMember[] = [
     bio: "Rebecca Wolstein provides medical chronology services, preparing detailed medical record reviews and summaries.",
     specialties: ["Medical Chronology"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/rebecca-wolstein.webp",
+    imageUrl: "/team/rebecca-wolstein.jpg",
   },
 
   // ── Administration & Liaisons ──────────────────────────────────
@@ -279,7 +279,7 @@ export const team: TeamMember[] = [
     bio: "Jordana Nicholas coordinates expert engagements, managing communications between retaining attorneys and KWVRS specialists.",
     specialties: ["Expert Liaison", "Case Coordination"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/jordana-nicholas.webp",
+    imageUrl: "/team/jordana-nicholas.jpg",
   },
   {
     slug: "shania-llontop",
@@ -300,7 +300,7 @@ export const team: TeamMember[] = [
     bio: "Alex Petgrave provides liaison support, assisting with case coordination and communications.",
     specialties: ["Liaison Support"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/alex-petgrave.webp",
+    imageUrl: "/team/alex-petgrave.jpg",
   },
   {
     slug: "pam-gentry",

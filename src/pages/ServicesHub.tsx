@@ -37,7 +37,7 @@ export default function ServicesHub() {
       <section className="py-12 md:py-16 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <img
-            src="/images/legal-team-discussion.webp"
+            src="/images/legal-team-discussion.jpg"
             alt="KWVRS legal team reviewing case strategy"
             width={1200}
             height={400}

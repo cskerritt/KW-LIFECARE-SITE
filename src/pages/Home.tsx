@@ -6,6 +6,7 @@ import { usePageMeta } from "@/hooks/use-page-meta";
 import ServiceCard from "@/components/ServiceCard";
 import ContactCTA from "@/components/ContactCTA";
 import SchemaOrg from "@/components/SchemaOrg";
+import TestimonialSection from "@/components/TestimonialSection";
 import { organizationSchema, breadcrumbSchema } from "@/lib/schema";
 
 export default function Home() {
@@ -41,7 +42,7 @@ export default function Home() {
               </div>
             </div>
             <div className="hidden lg:block">
-              <img src="/images/hero-office-meeting.webp" alt="KWVRS team consultation" width={800} height={533} className="rounded-2xl shadow-2xl w-full object-cover" />
+              <img src="/images/hero-office-meeting.jpg" alt="KWVRS team consultation" width={800} height={533} className="rounded-2xl shadow-2xl w-full object-cover" />
             </div>
           </div>
         </div>
@@ -110,8 +111,11 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonials */}
+      <TestimonialSection />
+
       {/* CTA */}
-      <section className="py-16 md:py-24 bg-neutral-50">
+      <section className="py-16 md:py-24">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <ContactCTA />
         </div>
