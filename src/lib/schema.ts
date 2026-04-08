@@ -28,7 +28,6 @@ export function organizationSchema(): Record<string, unknown> {
       "Life Care Planning",
       "Forensic Economic Evaluations",
       "Loss of Household Services",
-      "Occupational Therapy",
       "Expert Witness Testimony",
     ],
   };

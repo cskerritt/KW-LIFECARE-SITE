@@ -18,7 +18,6 @@ const SERVICE_SLUGS_FOR_STATES = [
   "life-care-planning",
   "forensic-economics",
   "loss-of-household-services",
-  "occupational-therapy",
   "matrimonial",
 ];
 

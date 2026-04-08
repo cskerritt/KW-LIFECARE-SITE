@@ -58,7 +58,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://kwvrs.com/services/occupational-therapy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1220,63 +1219,6 @@
   <url><loc>https://kwvrs.com/services/loss-of-household-services/guam</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://kwvrs.com/services/loss-of-household-services/american-samoa</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://kwvrs.com/services/loss-of-household-services/northern-mariana-islands</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <!-- Service x State pages: occupational-therapy -->
-  <url><loc>https://kwvrs.com/services/occupational-therapy/connecticut</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/delaware</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/maine</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/maryland</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/massachusetts</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/new-hampshire</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/new-jersey</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/new-york</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/pennsylvania</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/rhode-island</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/vermont</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/alabama</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/arkansas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/florida</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/georgia</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/kentucky</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/louisiana</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/mississippi</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/north-carolina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/south-carolina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/tennessee</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/virginia</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/west-virginia</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/illinois</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/indiana</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/iowa</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/kansas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/michigan</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/minnesota</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/missouri</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/nebraska</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/north-dakota</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/ohio</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/oklahoma</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/south-dakota</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/wisconsin</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/alaska</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/arizona</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/california</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/colorado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/hawaii</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/idaho</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/montana</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/nevada</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/new-mexico</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/texas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/utah</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/wyoming</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/district-of-columbia</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/puerto-rico</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/us-virgin-islands</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/guam</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/american-samoa</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://kwvrs.com/services/occupational-therapy/northern-mariana-islands</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <!-- Service x State pages: matrimonial -->
   <url><loc>https://kwvrs.com/services/matrimonial/connecticut</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://kwvrs.com/services/matrimonial/delaware</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>

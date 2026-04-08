@@ -6,7 +6,6 @@ const serviceLinks = [
   { name: "Life Care Planning", href: "/services/life-care-planning" },
   { name: "Forensic Economics", href: "/services/forensic-economics" },
   { name: "Household Services", href: "/services/loss-of-household-services" },
-  { name: "Occupational Therapy", href: "/services/occupational-therapy" },
   { name: "Matrimonial", href: "/services/matrimonial" },
   { name: "Standard of Care", href: "/services/standard-of-care" },
   { name: "Expert Testimony", href: "/services/expert-witness-testimony" },

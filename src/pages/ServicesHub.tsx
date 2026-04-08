@@ -7,7 +7,7 @@ export default function ServicesHub() {
   usePageMeta({
     title: "Expert Services | KWVRS - Vocational & Rehabilitation Experts",
     description:
-      "KWVRS offers expert services including vocational evaluation, life care planning, forensic economics, occupational therapy, and expert witness testimony - serving all states.",
+      "KWVRS offers expert services including vocational evaluation, life care planning, forensic economics, and expert witness testimony - serving all states.",
     canonical: "https://kwvrs.com/services",
   });
 

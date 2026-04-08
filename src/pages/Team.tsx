@@ -134,8 +134,7 @@ export default function Team() {
             <p className="text-lg text-neutral-300 leading-relaxed">
               Kincaid Wolstein Vocational and Rehabilitation Services is built on a
               team of credentialed professionals spanning vocational rehabilitation,
-              life care planning, forensic economics, occupational therapy, and
-              medicine. Our experts are qualified to provide testimony in state and
+              life care planning, forensic economics, and medicine. Our experts are qualified to provide testimony in state and
               federal courts nationwide.
             </p>
           </div>

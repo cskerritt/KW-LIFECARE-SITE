@@ -96,22 +96,6 @@ Relevant credentials: CRC, CVE, OT
 
 Case types: Personal Injury, Wrongful Death, Motor Vehicle Accident
 
-### Occupational Therapy Services
-
-KWVRS occupational therapists perform evaluations relevant to legal proceedings. OT evaluations assess a person's functional abilities and limitations in relation to work tasks, daily activities, and safety.
-
-Services include:
-- Functional Capacity Evaluations (FCE) - comprehensive assessment of an individual's physical work abilities
-- Ergonomic assessments of workplace environments
-- Activities of daily living assessments
-- Return-to-work planning
-- Home modification and adaptive equipment recommendations
-- Analysis of assistive technology needs
-
-Relevant credentials: OTR/L, CHT, CDMS
-
-Case types: Personal Injury, Workers' Compensation, Motor Vehicle Accident
-
 ### Matrimonial and Family Law Services
 
 In matrimonial and divorce proceedings, courts often require an objective assessment of each spouse's vocational capacity and earning potential. KWVRS provides neutral, evidence-based vocational assessments to support determinations regarding alimony, maintenance, and equitable distribution.
@@ -165,8 +149,6 @@ KWVRS accepts cases in all 50 states, the District of Columbia, Puerto Rico, U.S
 - ABVE/D - Diplomate of the American Board of Vocational Experts
 - IPEC - International Psychometric Evaluation Certification
 - FVE - Fellow of Vocational Evaluation
-- OTR/L - Occupational Therapist Registered/Licensed
-- CHT - Certified Hand Therapist
 - CDMS - Certified Disability Management Specialist
 - Ph.D. - Doctorate in rehabilitation, economics, or related field
 - M.D. - Medical Doctor
