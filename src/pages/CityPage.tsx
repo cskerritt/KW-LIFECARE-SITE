@@ -5,11 +5,13 @@ import { getStateBySlug } from "@/data/states";
 import { getCityBySlug, getCitiesByState } from "@/data/cities";
 import { services } from "@/data/services";
 import { getMetroLabor } from "@/data/labor/metro-labor";
+import { getLocalContent } from "@/data/local-content";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import BreadcrumbNav from "@/components/layout/BreadcrumbNav";
 import LaborDataWidget from "@/components/LaborDataWidget";
 import ContactCTA from "@/components/ContactCTA";
 import LocationCard from "@/components/LocationCard";
+import RelatedServices from "@/components/RelatedServices";
 import { ArrowRight } from "lucide-react";
 
 const EXCLUDED_SERVICES = new Set(["standard-of-care", "expert-witness-testimony"]);
@@ -24,6 +26,7 @@ export default function CityPage() {
   if (!city) return <Navigate to={`/locations/${stateSlug}`} replace />;
 
   const metroLabor = getMetroLabor(stateSlug!, citySlug!);
+  const localContent = getLocalContent(stateSlug!, citySlug!);
 
   const filteredServices = services.filter((s) => !EXCLUDED_SERVICES.has(s.slug));
 
@@ -127,6 +130,41 @@ export default function CityPage() {
                 </p>
               )}
             </section>
+
+            {/* Local Market Content */}
+            {localContent && (
+              <section>
+                <h2 className="font-serif text-2xl font-bold text-navy mb-4">
+                  {localContent.headline}
+                </h2>
+                <div className="space-y-4">
+                  {localContent.content.split("\n\n").map((para, i) => (
+                    <p key={i} className="text-neutral-700 leading-relaxed">{para}</p>
+                  ))}
+                </div>
+                {localContent.localCourts && (
+                  <div className="mt-6 bg-neutral-50 rounded-xl border border-neutral-200 p-5">
+                    <h3 className="font-semibold text-navy text-sm mb-2">Key Courts &amp; Venues</h3>
+                    <p className="text-sm text-neutral-600">{localContent.localCourts}</p>
+                  </div>
+                )}
+                {localContent.commonCaseTypes && localContent.commonCaseTypes.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {localContent.commonCaseTypes.map((ct) => (
+                      <span key={ct} className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-teal/10 text-teal border border-teal/20">
+                        {ct}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </section>
+            )}
+
+            {/* Related Services */}
+            <RelatedServices
+              caseTypes={localContent?.commonCaseTypes ?? ["Personal Injury", "Workers' Compensation", "Medical Malpractice"]}
+              stateSlug={stateSlug!}
+            />
 
             {/* Contact CTA */}
             <ContactCTA context={`${city.name}, ${state.abbreviation}`} />

@@ -7,6 +7,7 @@ import { getCitiesByState } from "@/data/cities";
 import { getLaborByState } from "@/data/labor/state-labor";
 import { getCourtsByState } from "@/data/courts/state-courts";
 import { getRegulationsByState } from "@/data/regulations/state-regs";
+import { getLocalContent } from "@/data/local-content";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import BreadcrumbNav from "@/components/layout/BreadcrumbNav";
 import ServiceCard from "@/components/ServiceCard";
@@ -38,6 +39,7 @@ export default function StateHub() {
   const laborData = getLaborByState(state.slug);
   const courts = getCourtsByState(state.slug);
   const regulations = getRegulationsByState(state.slug);
+  const localContent = getLocalContent(state.slug);
 
 
   return (
@@ -202,6 +204,35 @@ export default function StateHub() {
                     </div>
                   )}
                 </div>
+              </section>
+            )}
+
+            {/* Local Market Content */}
+            {localContent && (
+              <section>
+                <h2 className="font-serif text-2xl md:text-3xl font-bold text-navy mb-4">
+                  {localContent.headline}
+                </h2>
+                <div className="prose prose-neutral max-w-none space-y-4">
+                  {localContent.content.split("\n\n").map((para, i) => (
+                    <p key={i} className="text-neutral-700 leading-relaxed">{para}</p>
+                  ))}
+                </div>
+                {localContent.localCourts && (
+                  <div className="mt-6 bg-neutral-50 rounded-xl border border-neutral-200 p-5">
+                    <h3 className="font-semibold text-navy text-sm mb-2">Key Courts &amp; Venues</h3>
+                    <p className="text-sm text-neutral-600">{localContent.localCourts}</p>
+                  </div>
+                )}
+                {localContent.commonCaseTypes && localContent.commonCaseTypes.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {localContent.commonCaseTypes.map((ct) => (
+                      <span key={ct} className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-teal/10 text-teal border border-teal/20">
+                        {ct}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </section>
             )}
 
