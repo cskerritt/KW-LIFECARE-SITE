@@ -14,6 +14,7 @@ WORKDIR /app
 
 COPY --from=builder /app/dist ./dist
 COPY server.js ./
+RUN mkdir -p data
 
 EXPOSE 3000
 

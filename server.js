@@ -1,5 +1,5 @@
 import { createServer } from "http";
-import { readFileSync, existsSync, statSync } from "fs";
+import { readFileSync, existsSync, statSync, appendFileSync, mkdirSync } from "fs";
 import { join, dirname, extname } from "path";
 import { fileURLToPath } from "url";
 import { gzipSync } from "zlib";
@@ -7,6 +7,41 @@ import { gzipSync } from "zlib";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const PORT = process.env.PORT || 3000;
 const DIST = join(__dirname, "dist");
+
+// Ensure data directory exists for form submissions
+mkdirSync(join(__dirname, "data"), { recursive: true });
+
+// Parse JSON request body
+function parseBody(req) {
+  return new Promise((resolve, reject) => {
+    let body = "";
+    req.on("data", (chunk) => (body += chunk));
+    req.on("end", () => {
+      try {
+        resolve(JSON.parse(body));
+      } catch {
+        reject(new Error("Invalid JSON"));
+      }
+    });
+  });
+}
+
+// Save a form submission to JSON Lines file
+function saveSubmission(type, data) {
+  const entry = { type, timestamp: new Date().toISOString(), ...data };
+  appendFileSync(
+    join(__dirname, "data", "submissions.jsonl"),
+    JSON.stringify(entry) + "\n"
+  );
+}
+
+// CORS headers for API responses
+const API_CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type",
+  "Content-Type": "application/json",
+};
 
 const MIME_TYPES = {
   ".html": "text/html",
@@ -61,9 +96,56 @@ function acceptsGzip(req) {
   return ae.includes("gzip");
 }
 
-const server = createServer((req, res) => {
+const server = createServer(async (req, res) => {
   const url = new URL(req.url, `http://localhost:${PORT}`);
   const filePath = join(DIST, url.pathname);
+
+  // Handle CORS preflight for API routes
+  if (req.method === "OPTIONS" && url.pathname.startsWith("/api/")) {
+    res.writeHead(204, API_CORS_HEADERS);
+    res.end();
+    return;
+  }
+
+  // POST /api/contact
+  if (req.method === "POST" && url.pathname === "/api/contact") {
+    try {
+      const data = await parseBody(req);
+      const { name, email, message } = data;
+      if (!name || !email || !message) {
+        res.writeHead(400, API_CORS_HEADERS);
+        res.end(JSON.stringify({ error: "name, email, and message are required" }));
+        return;
+      }
+      saveSubmission("contact", data);
+      res.writeHead(200, API_CORS_HEADERS);
+      res.end(JSON.stringify({ success: true }));
+    } catch (err) {
+      res.writeHead(500, API_CORS_HEADERS);
+      res.end(JSON.stringify({ error: err.message || "Server error" }));
+    }
+    return;
+  }
+
+  // POST /api/consultation
+  if (req.method === "POST" && url.pathname === "/api/consultation") {
+    try {
+      const data = await parseBody(req);
+      const { name, email } = data;
+      if (!name || !email) {
+        res.writeHead(400, API_CORS_HEADERS);
+        res.end(JSON.stringify({ error: "name and email are required" }));
+        return;
+      }
+      saveSubmission("consultation", data);
+      res.writeHead(200, API_CORS_HEADERS);
+      res.end(JSON.stringify({ success: true }));
+    } catch (err) {
+      res.writeHead(500, API_CORS_HEADERS);
+      res.end(JSON.stringify({ error: err.message || "Server error" }));
+    }
+    return;
+  }
 
   // Try to serve static file
   if (existsSync(filePath) && statSync(filePath).isFile()) {

@@ -1,9 +1,43 @@
+import { useState } from "react";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 import SchemaOrg from "@/components/SchemaOrg";
 import { localBusinessSchema } from "@/lib/schema";
 
 export default function Contact() {
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setStatus("sending");
+    const form = e.currentTarget;
+    const raw = new FormData(form);
+    const firstName = raw.get("first-name") as string;
+    const lastName = raw.get("last-name") as string;
+    const data = {
+      name: `${firstName} ${lastName}`.trim(),
+      email: raw.get("email"),
+      phone: raw.get("phone"),
+      caseType: raw.get("case-type"),
+      message: raw.get("message"),
+    };
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      if (res.ok) {
+        setStatus("sent");
+        form.reset();
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
+  }
+
   usePageMeta({
     title: "Contact Us | KWVRS",
     description:
@@ -124,7 +158,21 @@ export default function Contact() {
             {/* Right: Contact Form */}
             <div className="mt-10 lg:mt-0">
               <h2 className="font-serif text-2xl font-bold text-navy mb-8">Request a Consultation</h2>
-              <form className="bg-white rounded-xl border border-neutral-200 p-6 lg:p-8 space-y-5">
+              <form
+                onSubmit={handleSubmit}
+                className="bg-white rounded-xl border border-neutral-200 p-6 lg:p-8 space-y-5"
+              >
+                {status === "sent" && (
+                  <div className="rounded-lg bg-teal/10 border border-teal/30 text-teal px-4 py-3 text-sm font-medium">
+                    Thank you - your request has been received. We will follow up within one business day.
+                  </div>
+                )}
+                {status === "error" && (
+                  <div className="rounded-lg bg-red-50 border border-red-200 text-red-700 px-4 py-3 text-sm font-medium">
+                    Something went wrong. Please try again or contact us directly at info@kwvrs.com.
+                  </div>
+                )}
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label htmlFor="first-name" className="block text-sm font-medium text-neutral-700 mb-1.5">
@@ -132,7 +180,9 @@ export default function Contact() {
                     </label>
                     <input
                       id="first-name"
+                      name="first-name"
                       type="text"
+                      required
                       autoComplete="given-name"
                       className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
                       placeholder="Jane"
@@ -144,7 +194,9 @@ export default function Contact() {
                     </label>
                     <input
                       id="last-name"
+                      name="last-name"
                       type="text"
+                      required
                       autoComplete="family-name"
                       className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
                       placeholder="Smith"
@@ -158,7 +210,9 @@ export default function Contact() {
                   </label>
                   <input
                     id="email"
+                    name="email"
                     type="email"
+                    required
                     autoComplete="email"
                     className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
                     placeholder="jane@lawfirm.com"
@@ -171,6 +225,7 @@ export default function Contact() {
                   </label>
                   <input
                     id="phone"
+                    name="phone"
                     type="tel"
                     autoComplete="tel"
                     className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
@@ -184,6 +239,7 @@ export default function Contact() {
                   </label>
                   <select
                     id="case-type"
+                    name="case-type"
                     className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent"
                     defaultValue=""
                   >
@@ -201,11 +257,13 @@ export default function Contact() {
 
                 <div>
                   <label htmlFor="message" className="block text-sm font-medium text-neutral-700 mb-1.5">
-                    Message
+                    Message <span className="text-amber">*</span>
                   </label>
                   <textarea
                     id="message"
+                    name="message"
                     rows={5}
+                    required
                     className="w-full border border-neutral-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal focus:border-transparent resize-none"
                     placeholder="Briefly describe the matter and the services you need..."
                   />
@@ -213,9 +271,10 @@ export default function Contact() {
 
                 <button
                   type="submit"
-                  className="w-full bg-amber hover:bg-amber-dark text-white font-semibold px-6 py-3 rounded-lg transition-colors"
+                  disabled={status === "sending"}
+                  className="w-full bg-amber hover:bg-amber-dark text-white font-semibold px-6 py-3 rounded-lg transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  Send Request
+                  {status === "sending" ? "Sending..." : "Send Request"}
                 </button>
 
                 <p className="text-xs text-neutral-500 text-center">

@@ -82,6 +82,32 @@ docker run --rm -p 3000:3000 kwvrs
 ### Resources
 - `/resources/faq` - FAQ with schema.org markup
 
+## Form Submissions
+
+Contact and consultation form submissions are saved server-side to `data/submissions.jsonl` (JSON Lines format, one entry per line). Each entry includes a `type` field (`"contact"` or `"consultation"`), a `timestamp`, and all submitted fields.
+
+The API endpoints are:
+- `POST /api/contact` - required fields: `name`, `email`, `message`
+- `POST /api/consultation` - required fields: `name`, `email`
+
+The `data/` directory is created automatically on server startup. In Docker, it is pre-created by the Dockerfile (`RUN mkdir -p data`). Note: this directory is ephemeral in Railway - submissions will not persist across deploys unless a Railway volume is attached.
+
+## Google Search Console Setup
+
+1. Go to [Google Search Console](https://search.google.com/search-console) and add `kwvrs.com` as a property.
+2. Choose "HTML tag" verification. Copy the `content` value from the verification meta tag.
+3. In `index.html`, replace `REPLACE_WITH_YOUR_VERIFICATION_CODE` with the copied value.
+4. Deploy the updated `index.html` (it will be included in the next build).
+5. Click "Verify" in Search Console.
+6. After verification, submit the sitemap at: `https://kwvrs.com/sitemap.xml`
+
+## Google Analytics Setup
+
+1. Go to [Google Analytics](https://analytics.google.com) and create a GA4 property for `kwvrs.com`.
+2. Copy the Measurement ID (format: `G-XXXXXXXXXX`).
+3. In `index.html`, replace both instances of `G-XXXXXXXXXX` with your Measurement ID.
+4. Deploy - Analytics will begin tracking on next visit.
+
 ## Workflow
 
 Local development only (for now). No remote server deployment until approved.
