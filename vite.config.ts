@@ -13,11 +13,21 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          "vendor-react": ["react", "react-dom", "react-router-dom"],
-          "vendor-icons": ["lucide-react"],
-          "data-states": ["./src/data/states"],
-          "data-cities": ["./src/data/cities/index"],
+        manualChunks(id) {
+          if (id.includes("node_modules")) {
+            if (/node_modules\/(react|react-dom|react-router|react-router-dom|scheduler)\//.test(id)) {
+              return "vendor-react";
+            }
+            if (id.includes("node_modules/lucide-react/")) {
+              return "vendor-icons";
+            }
+          }
+          if (id.includes("/src/data/cities/")) {
+            return "data-cities";
+          }
+          if (id.includes("/src/data/states")) {
+            return "data-states";
+          }
         },
       },
     },

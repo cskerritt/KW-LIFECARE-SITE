@@ -44,7 +44,7 @@ export const team: TeamMember[] = [
     bio: "Dr. Bourgeois leads all life care planning services at KWVRS. With doctoral-level training and multiple certifications, he develops comprehensive, evidence-based life care plans for individuals with catastrophic injuries and chronic conditions.",
     specialties: ["Life Care Planning", "Vocational Evaluation", "Rehabilitation Counseling"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/paul-bourgeois.png",
+    imageUrl: "/team/paul-bourgeois.webp",
   },
   {
     slug: "annie-cerone",
@@ -224,7 +224,7 @@ export const team: TeamMember[] = [
     bio: "Rebecca Wolstein provides medical chronology services, preparing detailed medical record reviews and summaries.",
     specialties: ["Medical Chronology"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/rebecca-wolstein.jpg",
+    imageUrl: "/team/rebecca-wolstein.webp",
   },
 
   // ── Administration & Liaisons ──────────────────────────────────
@@ -331,6 +331,7 @@ export const team: TeamMember[] = [
     bio: "Nicholas Mui provides research support for vocational evaluations and economic analyses.",
     specialties: ["Research"],
     statesServed: ["NJ", "NY"],
+    imageUrl: "/team/nicholas-mui.webp",
   },
   {
     slug: "logan-patterson",
@@ -341,6 +342,7 @@ export const team: TeamMember[] = [
     bio: "Logan Patterson provides research support for vocational and economic case analyses.",
     specialties: ["Research"],
     statesServed: ["NJ", "NY"],
+    imageUrl: "/team/logan-patterson.png",
   },
   {
     slug: "jake-mariani",
@@ -351,6 +353,7 @@ export const team: TeamMember[] = [
     bio: "Jake Mariani provides research support for expert evaluations and case analyses.",
     specialties: ["Research"],
     statesServed: ["NJ", "NY"],
+    imageUrl: "/team/jake-mariani.webp",
   },
   {
     slug: "madeleine-cerone",
