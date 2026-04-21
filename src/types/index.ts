@@ -25,6 +25,22 @@ export interface City {
   msaName?: string;
 }
 
+export interface ServiceCost {
+  range: string;
+  drivers: string[];
+  billingStructure: string;
+}
+
+export interface ServiceProcessStep {
+  step: string;
+  description: string;
+}
+
+export interface ServiceTimelinePhase {
+  phase: string;
+  duration: string;
+}
+
 export interface Service {
   slug: string;
   name: string;
@@ -35,6 +51,22 @@ export interface Service {
   caseTypes: string[];
   relevantCredentials: string[];
   externalUrl?: string;
+  cost?: ServiceCost;
+  process?: ServiceProcessStep[];
+  timeline?: ServiceTimelinePhase[];
+}
+
+export interface TeamEducation {
+  degree: string;
+  institution: string;
+  year?: number;
+}
+
+export interface TeamPublication {
+  title: string;
+  venue: string;
+  url?: string;
+  year: number;
 }
 
 export interface TeamMember {
@@ -47,6 +79,11 @@ export interface TeamMember {
   specialties: string[];
   statesServed: string[];
   imageUrl?: string;
+  education?: TeamEducation[];
+  publications?: TeamPublication[];
+  priorTestimony?: string;
+  cvUrl?: string;
+  fullBio?: string;
 }
 
 export interface StateLaborData {
