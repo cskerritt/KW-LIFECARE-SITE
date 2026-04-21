@@ -25,6 +25,26 @@ const Privacy = lazy(() => import("@/pages/Privacy"));
 const Terms = lazy(() => import("@/pages/Terms"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
+const PillarGuide = lazy(() => import("@/pages/templates/PillarGuide"));
+const Comparison = lazy(() => import("@/pages/templates/Comparison"));
+const CaseTypeHub = lazy(() => import("@/pages/templates/CaseTypeHub"));
+const CaseTypeState = lazy(() => import("@/pages/templates/CaseTypeState"));
+const ServiceCaseType = lazy(() => import("@/pages/templates/ServiceCaseType"));
+const CredentialHub = lazy(() => import("@/pages/templates/CredentialHub"));
+const CredentialState = lazy(() => import("@/pages/templates/CredentialState"));
+const ExpertProfile = lazy(() => import("@/pages/templates/ExpertProfile"));
+const JourneyStage = lazy(() => import("@/pages/templates/JourneyStage"));
+const ServiceTransactional = lazy(() => import("@/pages/templates/ServiceTransactional"));
+const MethodologyExplainer = lazy(() => import("@/pages/templates/MethodologyExplainer"));
+
+const CaseTypesHubPage = lazy(() => import("@/pages/hubs/CaseTypesHubPage"));
+const CredentialsHubPage = lazy(() => import("@/pages/hubs/CredentialsHubPage"));
+const GuidesHubPage = lazy(() => import("@/pages/hubs/GuidesHubPage"));
+const ComparisonsHubPage = lazy(() => import("@/pages/hubs/ComparisonsHubPage"));
+const MethodsHubPage = lazy(() => import("@/pages/hubs/MethodsHubPage"));
+const JurisdictionsHubPage = lazy(() => import("@/pages/hubs/JurisdictionsHubPage"));
+const AttorneysHubPage = lazy(() => import("@/pages/hubs/AttorneysHubPage"));
+
 function Loading() {
   return (
     <div className="min-h-screen flex items-center justify-center">
@@ -60,6 +80,31 @@ export default function App() {
         <Route path="/schedule-consultation" element={<ScheduleConsultation />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />
+
+        {/* New landing-page hubs */}
+        <Route path="/case-types" element={<CaseTypesHubPage />} />
+        <Route path="/credentials" element={<CredentialsHubPage />} />
+        <Route path="/guides" element={<GuidesHubPage />} />
+        <Route path="/compare" element={<ComparisonsHubPage />} />
+        <Route path="/methods" element={<MethodsHubPage />} />
+        <Route path="/jurisdictions" element={<JurisdictionsHubPage />} />
+        <Route path="/attorneys" element={<AttorneysHubPage />} />
+
+        {/* New landing-page templates */}
+        <Route path="/guides/:slug" element={<PillarGuide />} />
+        <Route path="/compare/:slug" element={<Comparison />} />
+        <Route path="/case-types/:slug" element={<CaseTypeHub />} />
+        <Route path="/case-types/:typeSlug/:stateSlug" element={<CaseTypeState />} />
+        <Route path="/services/:serviceSlug/case/:typeSlug" element={<ServiceCaseType />} />
+        <Route path="/credentials/:slug" element={<CredentialHub />} />
+        <Route path="/credentials/:credSlug/:stateSlug" element={<CredentialState />} />
+        <Route path="/team/:slug" element={<ExpertProfile />} />
+        <Route path="/attorneys/:stage/:caseTypeSlug" element={<JourneyStage />} />
+        <Route path="/services/:serviceSlug/cost" element={<ServiceTransactional variant="cost" />} />
+        <Route path="/services/:serviceSlug/process" element={<ServiceTransactional variant="process" />} />
+        <Route path="/services/:serviceSlug/timeline" element={<ServiceTransactional variant="timeline" />} />
+        <Route path="/methods/:slug" element={<MethodologyExplainer />} />
+
         <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>
