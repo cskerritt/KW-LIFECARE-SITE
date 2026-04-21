@@ -353,7 +353,7 @@ export const team: TeamMember[] = [
     bio: "Jake Mariani provides research support for expert evaluations and case analyses.",
     specialties: ["Research"],
     statesServed: ["NJ", "NY"],
-    imageUrl: "/team/jake-mariani.webp",
+    imageUrl: "/team/jake-mariani.jpg",
   },
   {
     slug: "madeleine-cerone",
