@@ -23,6 +23,79 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "life-care-plan-vs-medical-chronology",
+    title: "Life Care Plan vs. Medical Chronology",
+    dateModified: "2026-04-20",
+    a: {
+      label: "Life Care Plan",
+      summary: "Forward-looking projection of future medical and non-medical care costs across the claimant's expected lifespan.",
+      url: "/methods/life-care-plan-development",
+    },
+    b: {
+      label: "Medical Chronology",
+      summary: "Backward-looking organized summary of the claimant's medical history drawn from treatment records.",
+    },
+    rows: [
+      { dimension: "Direction in time", a: "Future (prospective projection)", b: "Past (historical summary)" },
+      { dimension: "Primary output", a: "Itemized plan with costs and frequencies", b: "Date-organized narrative summary" },
+      { dimension: "Prepared by", a: "CLCP with clinical background", b: "Medical chronologist, often RN" },
+      { dimension: "Typical use", a: "Damages quantification", b: "Case understanding, deposition prep, expert support" },
+    ],
+    whenUseA:
+      "Use a life care plan to quantify future care costs for trial, settlement, or mediation in catastrophic injury or chronic disease cases.",
+    whenUseB:
+      "Use a medical chronology to summarize the record for internal review, deposition preparation, or to support other experts preparing opinions.",
+    overlap:
+      "Both rely on careful record review, and the same clinical record is often the primary source. The life care plan and chronology are complementary: the chronology informs the plan by establishing the clinical trajectory.",
+    faqs: [
+      {
+        question: "Should every catastrophic case have both?",
+        answer:
+          "Not categorically, but many benefit from both. The chronology is often assembled first and provides the clinical foundation for the life care plan.",
+      },
+    ],
+    sources: [
+      { title: "IALCP Standards of Practice", url: "https://www.aanlcp.org/", type: "org" },
+    ],
+  },
+  {
+    slug: "vocational-expert-vs-rehabilitation-counselor",
+    title: "Forensic Vocational Expert vs. Rehabilitation Counselor",
+    dateModified: "2026-04-20",
+    a: {
+      label: "Forensic Vocational Expert",
+      summary: "A credentialed professional who provides opinion testimony on earning capacity, employability, and labor market issues for litigation.",
+      url: "/services/vocational-expert",
+    },
+    b: {
+      label: "Rehabilitation Counselor",
+      summary: "A CRC-credentialed professional who provides rehabilitation counseling, case management, and placement services to individuals with disabilities.",
+    },
+    rows: [
+      { dimension: "Primary purpose", a: "Forensic opinion for litigation", b: "Rehabilitation services for clients" },
+      { dimension: "Typical credential", a: "CRC + forensic experience (ABVE/D or F)", b: "CRC" },
+      { dimension: "Output", a: "Expert report, deposition, trial testimony", b: "Service plan, ongoing counseling" },
+      { dimension: "Independence", a: "Independent of either party's narrative", b: "Client-advocating" },
+    ],
+    whenUseA:
+      "Retain a forensic vocational expert when earning capacity, employability, or vocational damages are at issue in litigation.",
+    whenUseB:
+      "Engage a rehabilitation counselor when the goal is to help an individual return to work or access rehabilitation services outside of litigation.",
+    overlap:
+      "Both hold CRC credentials. The distinction is forensic role and independence. Many experts transition between both roles across careers.",
+    faqs: [
+      {
+        question: "Can a rehabilitation counselor serve as a forensic expert?",
+        answer:
+          "A CRC with forensic training and experience can serve as a forensic expert. Not every CRC has forensic experience - ask about prior expert engagements, prior testimony, and Daubert history.",
+      },
+    ],
+    sources: [
+      { title: "CRCC", url: "https://crccertification.com/", type: "org" },
+      { title: "ABVE", url: "https://abve.net/", type: "org" },
+    ],
+  },
+  {
     slug: "clcp-vs-case-manager",
     title: "Certified Life Care Planner (CLCP) vs. Case Manager",
     dateModified: "2026-04-20",

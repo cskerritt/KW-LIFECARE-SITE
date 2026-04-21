@@ -22,6 +22,122 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "when-do-you-need-expert-witness",
+    title: "When Do You Need an Expert Witness in Your Case?",
+    tldr:
+      "An expert witness is warranted when the case involves earning capacity, employability, life care planning, forensic economics, or medical standard of care. Courts admit expert testimony where specialized knowledge will help the trier of fact understand evidence or determine a fact in issue. Retain early so the expert can inform discovery and strategy.",
+    dateModified: "2026-04-20",
+    sections: [
+      {
+        id: "governing-rule",
+        heading: "The governing rule",
+        bodyHtml:
+          "<p>Federal Rule of Evidence 702 and analogous state rules permit expert testimony where specialized knowledge will help the trier of fact, the testimony is based on sufficient facts or data, it is the product of reliable principles and methods, and the expert has reliably applied those principles to the case.</p>",
+      },
+      {
+        id: "common-categories",
+        heading: "Common expert categories in civil litigation",
+        bodyHtml:
+          "<p>Vocational expert, life care planner, forensic economist, treating physician, physical medicine and rehabilitation specialist, standard of care expert, occupational therapist or physical therapist, and vocational rehabilitation counselor each address distinct questions that together quantify damages.</p>",
+      },
+      {
+        id: "timing",
+        heading: "When to retain",
+        bodyHtml:
+          "<p>Retain as early as practical. Early retention allows the expert to inform records collection, suggest FCE referrals, evaluate the claimant's medical trajectory, and provide input on deposition questions. Late retention risks gaps in the record and shortened report timelines.</p>",
+      },
+      {
+        id: "signals",
+        heading: "Signals that expert testimony is warranted",
+        bodyHtml:
+          "<p>Consider expert retention when earning capacity is contested, when a life care plan is disputed, when the case involves catastrophic injury with long-term care implications, when medical causation is at issue, when standard of care is disputed, or when the defense has retained opposing experts.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a treating physician the same as an expert witness?",
+        answer:
+          "A treating physician can testify as both a fact witness (regarding treatment) and, in some jurisdictions, as an expert witness (regarding opinion), but limits apply. Retained experts are typically engaged specifically for expert opinion.",
+      },
+      {
+        question: "How many experts does a typical case need?",
+        answer:
+          "It varies. Many catastrophic injury cases use a vocational expert, life care planner, and forensic economist together. Smaller cases may need only one or two.",
+      },
+      {
+        question: "Can experts be designated and later withdrawn?",
+        answer:
+          "Yes, subject to jurisdictional disclosure rules. Early designation preserves flexibility; withdrawal procedures are governed by local rules.",
+      },
+    ],
+    sources: [
+      { title: "Federal Rule of Evidence 702", url: "https://www.law.cornell.edu/rules/fre/rule_702", type: "gov" },
+      { title: "Daubert v. Merrell Dow Pharmaceuticals, Inc.", url: "https://supreme.justia.com/cases/federal/us/509/579/", type: "case-law" },
+    ],
+    related: [
+      { title: "How to Hire a Vocational Expert", href: "/guides/how-to-hire-vocational-expert" },
+      { title: "Daubert Standard", href: "/guides/daubert-standard-vocational-experts" },
+    ],
+  },
+  {
+    slug: "vocational-expert-cost-and-engagement",
+    title: "Vocational Expert Cost and Engagement: What Attorneys Should Expect",
+    tldr:
+      "Vocational expert engagements are typically billed hourly across four phases: initial review, evaluation, report writing, and testimony. Total cost varies with case complexity, expert credentialing, and whether in-person evaluation and testimony are required. A written engagement letter should itemize hourly rates, retainer, and scope.",
+    dateModified: "2026-04-20",
+    sections: [
+      {
+        id: "engagement-structure",
+        heading: "Engagement structure",
+        bodyHtml:
+          "<p>Engagements follow a typical arc: records review, optional in-person evaluation, report writing, deposition, and trial testimony. Each phase is billed hourly. A retainer is customary, with additional billing as work progresses.</p>",
+      },
+      {
+        id: "cost-drivers",
+        heading: "What drives cost",
+        bodyHtml:
+          "<p>Cost drivers include case complexity (catastrophic cases require more records review and more nuanced opinion), volume of records, number of depositions to review, whether an in-person evaluation is needed, travel requirements for testimony, and the expert's seniority and credentialing.</p>",
+      },
+      {
+        id: "what-is-included",
+        heading: "What an engagement typically includes",
+        bodyHtml:
+          "<p>A complete engagement includes review of medical and vocational records, optional interview and testing, written report meeting jurisdictional Rule 26 or equivalent requirements, deposition preparation and testimony, and trial testimony when required. Rebuttal reports are scoped separately when the defense discloses its expert report.</p>",
+      },
+      {
+        id: "budgeting",
+        heading: "Budgeting considerations",
+        bodyHtml:
+          "<p>Ask for a written scope and fee schedule before engagement. Reasonable practice includes periodic invoicing, a cap on initial review hours, and clarity on rates for deposition and trial days, including travel and standby time.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is there a rough range for vocational expert fees?",
+        answer:
+          "Fees vary widely based on seniority and credentialing. Ranges are discussed in the engagement letter, and invoices itemize time spent by phase.",
+      },
+      {
+        question: "Are life care planner fees structured the same way?",
+        answer:
+          "Similarly, yes. Life care planning engagements are hourly across records review, evaluation, plan preparation, and testimony phases.",
+      },
+      {
+        question: "Do experts take cases on contingency?",
+        answer:
+          "No. Expert opinions are not provided on contingency, which would create an ethical conflict. Experts are paid for their time regardless of outcome.",
+      },
+    ],
+    sources: [
+      { title: "CRCC Code of Professional Ethics", url: "https://crccertification.com/code-of-ethics-3/", type: "org" },
+      { title: "IARP Forensic Section Standards", url: "https://rehabpro.org/", type: "org" },
+    ],
+    related: [
+      { title: "Vocational Expert Cost Page", href: "/services/vocational-expert/cost" },
+      { title: "How to Hire a Vocational Expert", href: "/guides/how-to-hire-vocational-expert" },
+    ],
+  },
+  {
     slug: "daubert-standard-vocational-experts",
     title: "The Daubert Standard for Vocational Experts: A Practical Guide",
     tldr:
