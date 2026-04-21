@@ -47,4 +47,6 @@ Allow: /
 User-agent: FacebookExternalHit
 Allow: /
 
+# IndexNow key file: /bff179733706429ca64477d1bfed2630.txt
+
 Sitemap: https://kwvrs.com/sitemap.xml
