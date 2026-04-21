@@ -463,6 +463,137 @@ for (const svc of serviceData) {
 }
 
 // ---------------------------------------------------------------------------
+// 4b. New landing page types
+// ---------------------------------------------------------------------------
+
+const caseTypeData = extractPairs(readFileSync(join(SRC_DATA, "caseTypes.ts"), "utf-8"), /slug:\s*"([^"]+)"/g, /\bname:\s*"([^"]+)"/g);
+const credentialData = extractPairs(readFileSync(join(SRC_DATA, "credentials.ts"), "utf-8"), /slug:\s*"([^"]+)"/g, /\bname:\s*"([^"]+)"/g);
+const methodData = extractPairs(readFileSync(join(SRC_DATA, "methods.ts"), "utf-8"), /slug:\s*"([^"]+)"/g, /\bname:\s*"([^"]+)"/g);
+const teamData = extractPairs(readFileSync(join(SRC_DATA, "team.ts"), "utf-8"), /slug:\s*"([^"]+)"/g, /\bname:\s*"([^"]+)"/g);
+
+const newHubPages = [
+  { path: "/case-types", title: "Case Types | KWVRS", description: "Case types KWVRS experts support across litigation.", innerHtml: "<h1>Case Types</h1>", schemaType: "WebPage" },
+  { path: "/credentials", title: "Credentials | KWVRS", description: "Professional credentials held by KWVRS experts.", innerHtml: "<h1>Credentials</h1>", schemaType: "WebPage" },
+  { path: "/guides", title: "Guides | KWVRS", description: "In-depth guides on vocational, economic, and life care planning topics.", innerHtml: "<h1>Guides</h1>", schemaType: "WebPage" },
+  { path: "/compare", title: "Comparisons | KWVRS", description: "Side-by-side comparisons of expert disciplines, credentials, and methods.", innerHtml: "<h1>Comparisons</h1>", schemaType: "WebPage" },
+  { path: "/methods", title: "Methods | KWVRS", description: "Methodologies KWVRS experts use in forensic analysis.", innerHtml: "<h1>Methods</h1>", schemaType: "WebPage" },
+  { path: "/jurisdictions", title: "Jurisdictions | KWVRS", description: "State and federal jurisdictions where KWVRS experts practice.", innerHtml: "<h1>Jurisdictions</h1>", schemaType: "WebPage" },
+  { path: "/attorneys", title: "Attorneys | KWVRS", description: "Stage-by-stage guidance for attorneys retaining expert witnesses.", innerHtml: "<h1>Attorneys</h1>", schemaType: "WebPage" },
+];
+for (const p of newHubPages) { writePage(p.path, buildPage(p)); counts.core++; }
+
+// Case type hubs + case type × state
+let caseTypeStatePages = 0;
+for (const c of caseTypeData) {
+  writePage(`/case-types/${c.slug}`, buildPage({
+    path: `/case-types/${c.slug}`,
+    title: `${c.name} Expert Services | KWVRS`,
+    description: `Vocational, life care planning, and forensic economic services for ${c.name.toLowerCase()} cases.`,
+    innerHtml: `<h1>${escapeHtml(c.name)}</h1>`,
+    schemaType: "Service",
+  }));
+  counts.core++;
+  for (const s of stateData) {
+    writePage(`/case-types/${c.slug}/${s.slug}`, buildPage({
+      path: `/case-types/${c.slug}/${s.slug}`,
+      title: `${c.name} Experts in ${s.name} | KWVRS`,
+      description: `${c.name} expert services in ${s.name}.`,
+      innerHtml: `<h1>${escapeHtml(c.name)} in ${escapeHtml(s.name)}</h1>`,
+      schemaType: "LocalBusiness",
+    }));
+    caseTypeStatePages++;
+  }
+}
+
+// Credential hubs + credential × state
+let credentialStatePages = 0;
+for (const c of credentialData) {
+  writePage(`/credentials/${c.slug}`, buildPage({
+    path: `/credentials/${c.slug}`,
+    title: `${c.name} | KWVRS`,
+    description: `${c.name} - scope, requirements, and KWVRS experts holding this credential.`,
+    innerHtml: `<h1>${escapeHtml(c.name)}</h1>`,
+    schemaType: "Article",
+  }));
+  counts.core++;
+  for (const s of stateData) {
+    writePage(`/credentials/${c.slug}/${s.slug}`, buildPage({
+      path: `/credentials/${c.slug}/${s.slug}`,
+      title: `${c.name} in ${s.name} | KWVRS`,
+      description: `${c.name} licensing and reciprocity in ${s.name}.`,
+      innerHtml: `<h1>${escapeHtml(c.name)} in ${escapeHtml(s.name)}</h1>`,
+      schemaType: "LocalBusiness",
+    }));
+    credentialStatePages++;
+  }
+}
+
+// Methods
+for (const m of methodData) {
+  writePage(`/methods/${m.slug}`, buildPage({
+    path: `/methods/${m.slug}`,
+    title: `${m.name} | KWVRS`,
+    description: `${m.name} methodology explained.`,
+    innerHtml: `<h1>${escapeHtml(m.name)}</h1>`,
+    schemaType: "Article",
+  }));
+  counts.core++;
+}
+
+// Team profiles
+for (const t of teamData) {
+  writePage(`/team/${t.slug}`, buildPage({
+    path: `/team/${t.slug}`,
+    title: `${t.name} | KWVRS`,
+    description: `${t.name} - KWVRS expert profile.`,
+    innerHtml: `<h1>${escapeHtml(t.name)}</h1>`,
+    schemaType: "WebPage",
+  }));
+  counts.core++;
+}
+
+// Service transactional + service × case type
+let serviceVariantPages = 0;
+let serviceCaseTypePages = 0;
+for (const s of serviceData) {
+  for (const variant of ["cost", "process", "timeline"]) {
+    writePage(`/services/${s.slug}/${variant}`, buildPage({
+      path: `/services/${s.slug}/${variant}`,
+      title: `${s.name} ${variant.charAt(0).toUpperCase() + variant.slice(1)} | KWVRS`,
+      description: `${s.name} ${variant} details.`,
+      innerHtml: `<h1>${escapeHtml(s.name)} ${variant}</h1>`,
+      schemaType: "Service",
+    }));
+    serviceVariantPages++;
+  }
+  for (const c of caseTypeData) {
+    writePage(`/services/${s.slug}/case/${c.slug}`, buildPage({
+      path: `/services/${s.slug}/case/${c.slug}`,
+      title: `${s.name} for ${c.name} | KWVRS`,
+      description: `${s.name} applied to ${c.name.toLowerCase()} cases.`,
+      innerHtml: `<h1>${escapeHtml(s.name)} for ${escapeHtml(c.name)}</h1>`,
+      schemaType: "Service",
+    }));
+    serviceCaseTypePages++;
+  }
+}
+
+// Attorney journey stages × case types
+let journeyPages = 0;
+for (const stage of ["considering", "retaining", "preparing-deposition", "trial"]) {
+  for (const c of caseTypeData) {
+    writePage(`/attorneys/${stage}/${c.slug}`, buildPage({
+      path: `/attorneys/${stage}/${c.slug}`,
+      title: `${stage.replace("-", " ")} - ${c.name} | KWVRS`,
+      description: `Attorney guidance for ${stage.replace("-", " ")} in ${c.name.toLowerCase()} cases.`,
+      innerHtml: `<h1>${escapeHtml(c.name)}: ${stage}</h1>`,
+      schemaType: "Article",
+    }));
+    journeyPages++;
+  }
+}
+
+// ---------------------------------------------------------------------------
 // 5. Report
 // ---------------------------------------------------------------------------
 
@@ -473,7 +604,12 @@ const total =
   counts.insights +
   counts.state +
   counts.city +
-  counts.serviceState;
+  counts.serviceState +
+  caseTypeStatePages +
+  credentialStatePages +
+  serviceVariantPages +
+  serviceCaseTypePages +
+  journeyPages;
 
 console.log("Pre-rendering KWVRS pages...");
 console.log(`  Core pages: ${counts.core}`);
@@ -483,4 +619,9 @@ console.log(`  Insight posts: ${counts.insights}`);
 console.log(`  State pages: ${counts.state}`);
 console.log(`  City pages: ${counts.city}`);
 console.log(`  Service x State pages: ${counts.serviceState}`);
+console.log(`  Case-type x State pages: ${caseTypeStatePages}`);
+console.log(`  Credential x State pages: ${credentialStatePages}`);
+console.log(`  Service variant pages: ${serviceVariantPages}`);
+console.log(`  Service x Case-type pages: ${serviceCaseTypePages}`);
+console.log(`  Attorney journey pages: ${journeyPages}`);
 console.log(`  Total: ${total} pages pre-rendered`);
