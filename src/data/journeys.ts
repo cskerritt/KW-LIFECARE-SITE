@@ -19,6 +19,214 @@ export interface JourneyStage {
 export const journeys: JourneyStage[] = [
   {
     stage: "retaining",
+    caseTypeSlug: "burn-injury",
+    dateModified: "2026-04-21",
+    intro:
+      "Burn injury expert retention centers on a life care plan that addresses staged reconstructive surgery, compression garments, scar management, and psychological services. Vocational analysis accounts for heat and sun tolerance and public-facing work considerations.",
+    checklist: [
+      "Document total body surface area burned, depth, and location",
+      "Retain CLCP with burn-specific experience",
+      "Coordinate with treating burn team on projected reconstruction schedule",
+      "Retain vocational expert when return-to-work is contested",
+      "Plan for mental health services in the life care plan",
+    ],
+    questionsToAsk: [
+      "How do you project compression garment replacement costs?",
+      "How do you account for staged reconstructive surgery?",
+      "What vocational factors apply to burn survivors in this occupation?",
+      "How do you incorporate mental health treatment?",
+    ],
+    timeline:
+      "60-90 days from retention to report given complexity of staged reconstruction.",
+    requiredDocuments: [
+      "Burn center and reconstructive surgery records",
+      "Current photos documenting scarring (when appropriate)",
+      "Employment history",
+      "Psychology/psychiatry records if applicable",
+    ],
+    pitfalls: [
+      "Omitting compression garment recurring costs",
+      "Underprojecting mental health services",
+      "Ignoring occupational heat and sun exposure factors",
+    ],
+    faqs: [
+      {
+        question: "Why are mental health services so important in burn cases?",
+        answer:
+          "Peer-reviewed literature documents high incidence of PTSD, depression, and body image concerns in burn survivors. Plans routinely include individual therapy, group therapy, and psychiatric medication management.",
+      },
+    ],
+    sources: [
+      { title: "American Burn Association", url: "https://ameriburn.org/", type: "org" },
+      { title: "Phoenix Society for Burn Survivors", url: "https://www.phoenix-society.org/", type: "org" },
+    ],
+  },
+  {
+    stage: "retaining",
+    caseTypeSlug: "long-term-disability",
+    dateModified: "2026-04-21",
+    intro:
+      "LTD engagements focus on applying the policy's disability definition to the claimant's documented functional capacity and transferable skills. ERISA procedural constraints apply to most group LTD plans.",
+    checklist: [
+      "Obtain the LTD policy and definitions (own occupation, any occupation, reasonable occupation)",
+      "Review the administrative record and claim file",
+      "Obtain FCE and medical records documenting functional capacity",
+      "Retain vocational expert for transferable skills analysis",
+      "Document labor market evidence for any identified suitable occupations",
+    ],
+    questionsToAsk: [
+      "How do you apply the specific policy definition to the functional profile?",
+      "Do you use published labor market data for the claimant's area?",
+      "How do you handle ERISA's limited record constraints?",
+    ],
+    timeline:
+      "30-45 days for most LTD vocational engagements.",
+    requiredDocuments: [
+      "Policy and definitions",
+      "Administrative record",
+      "Medical records and FCE",
+      "Employment and salary history",
+    ],
+    pitfalls: [
+      "Confusing own-occupation and any-occupation analyses",
+      "Failing to confirm ERISA applicability",
+      "Omitting labor market viability in any-occupation analyses",
+    ],
+    faqs: [
+      {
+        question: "Does ERISA limit expert involvement?",
+        answer:
+          "ERISA cases have constrained administrative records. Expert reports are typically offered in support of claim files or in later litigation depending on the procedural posture.",
+      },
+    ],
+    sources: [
+      { title: "U.S. DOL - ERISA", url: "https://www.dol.gov/general/topic/retirement/erisa", type: "gov" },
+    ],
+  },
+  {
+    stage: "retaining",
+    caseTypeSlug: "wrongful-termination",
+    dateModified: "2026-04-21",
+    intro:
+      "Wrongful termination expert retention supports back pay, front pay, and mitigation analyses. The vocational expert evaluates the claimant's job search and the labor market for comparable employment.",
+    checklist: [
+      "Document the termination date and comparable-occupation salary baseline",
+      "Obtain employment records for the terminated position and subsequent employment",
+      "Retain vocational expert for job search and market analysis",
+      "Retain economist for back pay and front pay projection",
+      "Document mitigation efforts",
+    ],
+    questionsToAsk: [
+      "How do you evaluate mitigation efforts?",
+      "What labor market data supports the expected time to comparable employment?",
+      "How do you project front pay and to what end point?",
+    ],
+    timeline:
+      "30-60 days typical.",
+    requiredDocuments: [
+      "Pre-termination and post-termination pay records",
+      "Job application and interview records",
+      "Employment history and performance reviews",
+      "Educational and credential records",
+    ],
+    pitfalls: [
+      "Thin mitigation documentation inviting offset arguments",
+      "Inadequate front pay horizon justification",
+      "Missing lost benefits in the damages projection",
+    ],
+    faqs: [
+      {
+        question: "How long a front pay period is typical?",
+        answer:
+          "Front pay extends to expected comparable re-employment, supported by labor market data. Exact horizons vary by jurisdiction and case.",
+      },
+    ],
+    sources: [
+      { title: "EEOC", url: "https://www.eeoc.gov/", type: "gov" },
+    ],
+  },
+  {
+    stage: "retaining",
+    caseTypeSlug: "matrimonial",
+    dateModified: "2026-04-21",
+    intro:
+      "Matrimonial vocational expert retention supports earning capacity imputation for support purposes. The analysis reconstructs earning capacity from education, training, and work history, with a realistic re-entry timeline where applicable.",
+    checklist: [
+      "Identify whether imputation is at issue (voluntary underemployment, career interruption)",
+      "Obtain educational records, employment history, and any current earnings",
+      "Retain vocational expert with matrimonial experience in the jurisdiction",
+      "Scope any labor market survey to the relevant geographic area",
+      "Plan for deposition and potentially trial testimony",
+    ],
+    questionsToAsk: [
+      "Have you testified in this state's family court?",
+      "How do you handle career interruption and re-entry timelines?",
+      "What labor market data supports your earning capacity opinion?",
+    ],
+    timeline:
+      "30-45 days typical.",
+    requiredDocuments: [
+      "Educational records",
+      "Employment history and wage records",
+      "Current earnings documentation",
+      "Any prior vocational testing",
+    ],
+    pitfalls: [
+      "Applying personal-injury methodology unchanged to matrimonial context",
+      "Ignoring re-entry timelines for long career gaps",
+    ],
+    faqs: [
+      {
+        question: "Are matrimonial vocational opinions different from personal injury opinions?",
+        answer:
+          "Methodology is similar; application differs. Matrimonial focuses on prospective earning capacity for support; personal injury focuses on effect of injury on earning capacity.",
+      },
+    ],
+    sources: [
+      { title: "BLS OES", url: "https://www.bls.gov/oes/", type: "gov" },
+    ],
+  },
+  {
+    stage: "retaining",
+    caseTypeSlug: "motor-vehicle-accident",
+    dateModified: "2026-04-21",
+    intro:
+      "MVA expert retention scales to injury severity. Soft-tissue cases may use a vocational expert alone; catastrophic cases typically use vocational, life care planning, and economic experts together.",
+    checklist: [
+      "Assess injury severity and damages magnitude",
+      "Match expert mix to severity (vocational only for minor, full complement for catastrophic)",
+      "Obtain complete medical records and any FCE",
+      "Coordinate with orthopedic, neurological, or rehabilitation treating providers as relevant",
+    ],
+    questionsToAsk: [
+      "How does the injury mix affect your methodology?",
+      "How do you handle chronic pain in vocational analysis?",
+      "When do you recommend a life care plan for MVA cases?",
+    ],
+    timeline:
+      "30-60 days for non-catastrophic cases; 60-90 days for catastrophic.",
+    requiredDocuments: [
+      "Medical records, imaging, FCE",
+      "Employment history",
+      "Accident report and records",
+    ],
+    pitfalls: [
+      "Overscoping smaller cases with unnecessary experts",
+      "Underscoping catastrophic cases by omitting life care planning",
+    ],
+    faqs: [
+      {
+        question: "Are MVA life care plans different?",
+        answer:
+          "Methodology is the same. Injury mix often blends orthopedic, neurological, and chronic pain elements, which the plan addresses in coordination with treating specialists.",
+      },
+    ],
+    sources: [
+      { title: "NHTSA", url: "https://www.nhtsa.gov/", type: "gov" },
+    ],
+  },
+  {
+    stage: "retaining",
     caseTypeSlug: "traumatic-brain-injury",
     dateModified: "2026-04-21",
     intro:

@@ -22,6 +22,222 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "loss-of-household-services",
+    title: "Loss of Household Services in Damages",
+    tldr:
+      "Loss of household services quantifies the unpaid work an injured person or decedent would have contributed to the household. It is valued using time-use survey data and local market wage rates for equivalent services such as childcare, home maintenance, meal preparation, and transportation.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "concept",
+        heading: "The concept",
+        bodyHtml:
+          "<p>Even when a person does not work outside the home, they produce economic value through unpaid labor. When injury or death reduces that labor, the economic loss is compensable in most jurisdictions.</p>",
+      },
+      {
+        id: "methodology",
+        heading: "Methodology",
+        bodyHtml:
+          "<p>The economist uses time-use data (BLS American Time Use Survey) to establish typical hours by task, then applies local market wage rates for equivalent services. The projection is reduced to present value across the remaining life expectancy or worklife as applicable.</p>",
+      },
+      {
+        id: "scope",
+        heading: "Scope of tasks",
+        bodyHtml:
+          "<p>Typical categories include childcare, home maintenance, yard work, meal preparation, household management, and transportation. The scope reflects the household composition and the specific services the claimant actually performed.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is household services loss available in wrongful death cases?",
+        answer:
+          "In most jurisdictions, yes. It is often a substantial component of survivor damages.",
+      },
+      {
+        question: "How are wage rates selected?",
+        answer:
+          "Rates reflect local market costs for the equivalent service (e.g., childcare providers, landscapers, housekeepers), drawn from BLS OES and similar sources.",
+      },
+    ],
+    sources: [
+      { title: "BLS American Time Use Survey", url: "https://www.bls.gov/tus/", type: "gov" },
+      { title: "BLS OES", url: "https://www.bls.gov/oes/", type: "gov" },
+    ],
+    related: [
+      { title: "Forensic Economics", href: "/services/forensic-economics" },
+      { title: "Wrongful Death", href: "/case-types/wrongful-death" },
+    ],
+  },
+  {
+    slug: "what-records-does-vocational-expert-need",
+    title: "What Records Does a Vocational Expert Need?",
+    tldr:
+      "A complete vocational evaluation typically requires medical records, educational records, employment history with wage documentation, any functional capacity evaluation, neuropsychological testing if applicable, and prior vocational testing or deposition transcripts when available.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "medical",
+        heading: "Medical records",
+        bodyHtml:
+          "<p>All relevant pre- and post-injury medical records, imaging, and specialty consultations. Restrictions issued by treating providers are particularly important.</p>",
+      },
+      {
+        id: "educational",
+        heading: "Educational records",
+        bodyHtml:
+          "<p>Transcripts, degrees, certifications, and continuing education, supporting the pre-injury skill profile.</p>",
+      },
+      {
+        id: "employment",
+        heading: "Employment history",
+        bodyHtml:
+          "<p>Job titles, duties, dates of employment, wage history (W-2s, tax returns, pay stubs), and employer policies on fringe benefits. This establishes the pre-injury earnings base.</p>",
+      },
+      {
+        id: "testing",
+        heading: "Testing and prior evaluations",
+        bodyHtml:
+          "<p>Any functional capacity evaluation, neuropsychological evaluation, prior vocational assessments, and deposition transcripts from the claimant and treating providers.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a vocational evaluation proceed without complete records?",
+        answer:
+          "It can, with clear documentation of what was and was not reviewed. Material gaps may limit the opinion's scope.",
+      },
+    ],
+    sources: [
+      { title: "CRCC Code of Professional Ethics", url: "https://crccertification.com/code-of-ethics-3/", type: "org" },
+    ],
+    related: [
+      { title: "How to Hire a Vocational Expert", href: "/guides/how-to-hire-vocational-expert" },
+    ],
+  },
+  {
+    slug: "collateral-source-rule-explained",
+    title: "The Collateral Source Rule, Explained",
+    tldr:
+      "The collateral source rule governs whether insurance, Medicare, Medicaid, or other third-party payments offset a defendant's liability for damages. Some jurisdictions preserve the traditional rule (no offset); others have modified or abrogated it by statute.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "traditional-rule",
+        heading: "The traditional rule",
+        bodyHtml:
+          "<p>Under the traditional rule, a tortfeasor does not benefit from payments the plaintiff received from collateral sources such as insurance. Damages are calculated without offsetting those payments.</p>",
+      },
+      {
+        id: "modifications",
+        heading: "Modifications and exceptions",
+        bodyHtml:
+          "<p>Many jurisdictions have modified or abrogated the rule by statute, permitting or requiring offsets for specific types of collateral payments. The specifics vary widely by state and by category of payment.</p>",
+      },
+      {
+        id: "medicare-medicaid",
+        heading: "Medicare, Medicaid, and liens",
+        bodyHtml:
+          "<p>Federal and state programs have separate lien and reimbursement statutes (Medicare Secondary Payer Act, state Medicaid liens). These interact with, but are distinct from, the collateral source rule.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does the collateral source rule apply to future damages?",
+        answer:
+          "Generally yes, though offsets for anticipated collateral payments are imposed in some jurisdictions. Confirm state-specific rules.",
+      },
+    ],
+    sources: [
+      { title: "CMS Medicare Secondary Payer", url: "https://www.cms.gov/medicare/coordination-benefits-recovery/medicare-secondary-payer-agency", type: "gov" },
+    ],
+    related: [
+      { title: "Collateral Source Analysis", href: "/methods/collateral-source" },
+    ],
+  },
+  {
+    slug: "federal-vs-state-court-daubert",
+    title: "Federal vs. State Court: Daubert, Frye, and Hybrid Standards",
+    tldr:
+      "Federal courts apply Daubert. States vary: many follow Daubert, some retain Frye's 'general acceptance' standard, and others use hybrid tests. Experts should prepare testimony that satisfies the most demanding of the potentially applicable standards.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "federal-daubert",
+        heading: "Federal Daubert",
+        bodyHtml:
+          "<p>Daubert v. Merrell Dow (1993), extended by Kumho Tire (1999), makes the trial judge gatekeeper for expert testimony under Federal Rule 702, considering testability, peer review, error rate, controlling standards, and general acceptance.</p>",
+      },
+      {
+        id: "state-frye",
+        heading: "State Frye jurisdictions",
+        bodyHtml:
+          "<p>Some states retain Frye, which focuses on general acceptance of the methodology in the relevant scientific community. The analysis is narrower than Daubert's multi-factor test.</p>",
+      },
+      {
+        id: "hybrid",
+        heading: "Hybrid and state-specific tests",
+        bodyHtml:
+          "<p>Several states have adopted hybrid or distinctive tests, sometimes codified by statute or adopted by case law. Always confirm the governing standard before preparing expert testimony.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do all federal courts apply Daubert identically?",
+        answer:
+          "The standard is uniform, but application varies by circuit and by trial judge. Prior exclusions in the same district are informative.",
+      },
+    ],
+    sources: [
+      { title: "Daubert v. Merrell Dow", url: "https://supreme.justia.com/cases/federal/us/509/579/", type: "case-law" },
+      { title: "Kumho Tire v. Carmichael", url: "https://supreme.justia.com/cases/federal/us/526/137/", type: "case-law" },
+      { title: "Federal Rule of Evidence 702", url: "https://www.law.cornell.edu/rules/fre/rule_702", type: "gov" },
+    ],
+    related: [
+      { title: "Daubert for Vocational Experts", href: "/guides/daubert-standard-vocational-experts" },
+    ],
+  },
+  {
+    slug: "hedonic-damages-explained",
+    title: "Hedonic Damages, Explained",
+    tldr:
+      "Hedonic damages compensate loss of enjoyment of life, distinct from economic losses. Methodology typically draws on value-of-statistical-life literature, but admissibility of quantified hedonic damages varies substantially by jurisdiction. Many courts admit qualitative testimony but exclude dollar quantification.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "concept",
+        heading: "Concept",
+        bodyHtml:
+          "<p>Hedonic damages address the non-pecuniary value of life experiences lost due to injury or death. They are distinct from medical expenses, lost earnings, and pain and suffering.</p>",
+      },
+      {
+        id: "methodology",
+        heading: "Methodology",
+        bodyHtml:
+          "<p>Quantification draws on VSL literature from EPA, DOT, and peer-reviewed studies. Adjustments for the specific case context are documented. Methodology remains controversial in some courts.</p>",
+      },
+      {
+        id: "admissibility",
+        heading: "Admissibility",
+        bodyHtml:
+          "<p>Admissibility varies: some courts permit quantified hedonic damages testimony, others admit only qualitative testimony on loss of enjoyment of life, and some exclude the concept entirely. Confirm jurisdictional rules before relying on this category.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Are hedonic damages part of pain and suffering?",
+        answer:
+          "They are distinct categories in most jurisdictions, though sometimes lumped together in jury instructions. Separation depends on jurisdictional practice.",
+      },
+    ],
+    sources: [
+      { title: "EPA Mortality Risk Valuation", url: "https://www.epa.gov/environmental-economics/mortality-risk-valuation", type: "gov" },
+      { title: "DOT Value of a Statistical Life", url: "https://www.transportation.gov/resources/value-statistical-life-guidance", type: "gov" },
+    ],
+    related: [
+      { title: "Hedonic Damages Methodology", href: "/methods/hedonic-damages" },
+    ],
+  },
+  {
     slug: "earning-capacity-vs-lost-earnings",
     title: "Earning Capacity vs. Lost Earnings: What's the Difference?",
     tldr:

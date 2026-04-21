@@ -23,6 +23,185 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "vocational-expert-vs-ssa-ve",
+    title: "Forensic Vocational Expert vs. Social Security VE",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Forensic Vocational Expert",
+      summary: "Retained vocational expert providing opinion testimony in civil or family court litigation on earning capacity, employability, and labor market issues.",
+    },
+    b: {
+      label: "Social Security Vocational Expert",
+      summary: "Vocational expert who testifies at SSA disability hearings, answering hypothetical questions from the Administrative Law Judge under specific SSA rules.",
+    },
+    rows: [
+      { dimension: "Tribunal", a: "State or federal court", b: "SSA administrative hearing" },
+      { dimension: "Governing rules", a: "Federal/state rules of evidence", b: "SSA regulations and rulings (HALLEX, POMS)" },
+      { dimension: "Scope", a: "Case-specific, methodology-grounded opinion", b: "Hypothetical-question framework tied to RFC" },
+      { dimension: "Typical credential", a: "CRC/CVE/ABVE", b: "CRC or comparable with SSA roster approval" },
+    ],
+    whenUseA:
+      "Retain a forensic vocational expert for civil litigation, workers' compensation, long-term disability, or family court matters.",
+    whenUseB:
+      "Engage a Social Security VE through the SSA ALJ process when claimants contest disability determinations.",
+    overlap:
+      "Many vocational experts perform both roles. The core methodology (DOT, O*NET, TSA) is similar; application to SSA's administrative framework differs from civil litigation.",
+    faqs: [
+      {
+        question: "Can findings from SSA proceedings be used in civil cases?",
+        answer:
+          "SSA determinations can be evidentiary but are not binding in civil litigation. Civil experts must perform an independent analysis.",
+      },
+    ],
+    sources: [
+      { title: "SSA POMS", url: "https://secure.ssa.gov/poms.nsf/", type: "gov" },
+      { title: "CRCC", url: "https://crccertification.com/", type: "org" },
+    ],
+  },
+  {
+    slug: "abve-d-vs-crc",
+    title: "ABVE Diplomate vs. CRC",
+    dateModified: "2026-04-21",
+    a: {
+      label: "ABVE Diplomate (ABVE/D)",
+      summary: "Advanced forensic vocational credential focused on expert testimony, earning capacity, and employability in litigation.",
+      url: "/credentials/abve-d",
+    },
+    b: {
+      label: "Certified Rehabilitation Counselor (CRC)",
+      summary: "National certification in rehabilitation counseling covering assessment, counseling, case management, and vocational opinion.",
+      url: "/credentials/crc",
+    },
+    rows: [
+      { dimension: "Focus", a: "Forensic (litigation)", b: "Rehabilitation counseling (broad)" },
+      { dimension: "Issuer", a: "American Board of Vocational Experts", b: "CRCC" },
+      { dimension: "Prerequisite", a: "Often CRC or equivalent + forensic experience", b: "Master's degree and passing CRC exam" },
+      { dimension: "Typical holder", a: "Senior forensic vocational expert", b: "Rehabilitation counselor with or without forensic focus" },
+    ],
+    whenUseA:
+      "Look for ABVE/D when retaining for high-stakes or complex forensic vocational work.",
+    whenUseB:
+      "Require CRC as the baseline credential for any vocational role, forensic or clinical.",
+    overlap:
+      "Most ABVE/D holders also hold CRC. The credentials are complementary rather than alternatives.",
+    faqs: [
+      {
+        question: "Is ABVE/D required for federal court testimony?",
+        answer:
+          "Not required; CRC is the more commonly expected baseline. ABVE/D adds forensic-specific credibility.",
+      },
+    ],
+    sources: [
+      { title: "ABVE", url: "https://abve.net/", type: "org" },
+      { title: "CRCC", url: "https://crccertification.com/", type: "org" },
+    ],
+  },
+  {
+    slug: "lump-sum-vs-present-value",
+    title: "Lump Sum vs. Present Value in Damages",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Lump Sum",
+      summary: "Total undiscounted future damages stated as a single number.",
+    },
+    b: {
+      label: "Present Value",
+      summary: "Future damages discounted to today's dollars using appropriate discount and growth rates.",
+      url: "/methods/present-value-analysis",
+    },
+    rows: [
+      { dimension: "Time handling", a: "Nominal future dollars", b: "Discounted to today" },
+      { dimension: "Comparability", a: "Not directly comparable across horizons", b: "Directly comparable to settlement offers" },
+      { dimension: "Typical use", a: "Rarely used for future damages alone", b: "Standard for future damages at trial or settlement" },
+    ],
+    whenUseA:
+      "Rarely appropriate as the sole figure for future damages; can be a component of reporting.",
+    whenUseB:
+      "Standard practice for future damages projections at trial or settlement.",
+    overlap:
+      "A forensic economic report typically reports both: the underlying nominal stream and the present-value figure.",
+    faqs: [
+      {
+        question: "Is the present value figure equivalent to settlement value?",
+        answer:
+          "Present value is the economist's lump-sum equivalent of future damages. Settlement values incorporate additional factors (liability risk, litigation cost).",
+      },
+    ],
+    sources: [
+      { title: "U.S. Treasury Daily Yield Curves", url: "https://home.treasury.gov/", type: "gov" },
+    ],
+  },
+  {
+    slug: "life-care-plan-vs-future-cost-projection",
+    title: "Life Care Plan vs. Future Cost Projection",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Life Care Plan",
+      summary: "Comprehensive itemized care plan following IALCP/IARP standards with frequencies, durations, and costs across the lifespan.",
+    },
+    b: {
+      label: "Future Medical Cost Projection",
+      summary: "Simpler projection of future medical costs that does not follow full life care planning methodology.",
+    },
+    rows: [
+      { dimension: "Methodology", a: "IALCP/IARP standards, treating-team grounded", b: "Variable; often summary of treating-physician testimony" },
+      { dimension: "Scope", a: "Medical + non-medical categories across lifespan", b: "Typically medical categories only" },
+      { dimension: "Preparer", a: "CLCP", b: "Sometimes physician or economist" },
+      { dimension: "Defensibility", a: "High; widely accepted", b: "Variable, depends on author and method" },
+    ],
+    whenUseA:
+      "Prefer a full life care plan when damages include long-term care across multiple categories.",
+    whenUseB:
+      "A simpler projection may suffice when the scope is limited to a single medical category or short horizon.",
+    overlap:
+      "Both project future costs. The life care plan provides comprehensive, methodology-grounded coverage across the full scope of needs.",
+    faqs: [
+      {
+        question: "Is a future cost projection admissible without a CLCP?",
+        answer:
+          "In some cases, where a physician can quantify projected care costs. Broader projections typically require a CLCP.",
+      },
+    ],
+    sources: [
+      { title: "IALCP Standards", url: "https://www.aanlcp.org/", type: "org" },
+    ],
+  },
+  {
+    slug: "in-person-evaluation-vs-file-review",
+    title: "In-Person Evaluation vs. File Review",
+    dateModified: "2026-04-21",
+    a: {
+      label: "In-Person Evaluation",
+      summary: "Expert meets with the claimant to interview, observe, and sometimes test, supplementing record review.",
+    },
+    b: {
+      label: "File Review",
+      summary: "Expert performs records-only review, typically used when evaluation is impractical or when the record is sufficient.",
+    },
+    rows: [
+      { dimension: "Data source", a: "Records + direct observation + testing", b: "Records only" },
+      { dimension: "Depth", a: "Typically deeper; detects inconsistencies", b: "Limited to what records show" },
+      { dimension: "Cost and time", a: "Higher, requires scheduling and travel", b: "Lower, faster" },
+      { dimension: "Typical use", a: "Catastrophic or contested cases", b: "Damages analysis when in-person not required" },
+    ],
+    whenUseA:
+      "Prefer in-person evaluation in catastrophic cases, where cognitive or behavioral factors matter, or where the defense has raised consistency concerns.",
+    whenUseB:
+      "File review is appropriate when records are complete and direct observation adds limited value.",
+    overlap:
+      "The underlying methodology (TSA, LMS, records review) is the same. In-person adds clinical observation and testing.",
+    faqs: [
+      {
+        question: "Will courts give less weight to a file-review opinion?",
+        answer:
+          "Depends on the case. Comprehensive file-review opinions are frequently admitted when the record is complete and the methodology is documented.",
+      },
+    ],
+    sources: [
+      { title: "IARP Forensic Section Standards", url: "https://rehabpro.org/", type: "org" },
+    ],
+  },
+  {
     slug: "forensic-economist-vs-accountant",
     title: "Forensic Economist vs. Accountant",
     dateModified: "2026-04-21",
