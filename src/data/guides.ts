@@ -22,6 +22,229 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "expert-witness-disclosure-rules",
+    title: "Expert Witness Disclosure Rules (Federal Rule 26 and State Analogs)",
+    tldr:
+      "Federal Rule of Civil Procedure 26(a)(2) requires retained experts to provide a written report containing opinions, bases, data considered, exhibits, qualifications, publications, prior testimony, and compensation. State rules vary but often mirror Rule 26. Missing a disclosure requirement is a common basis for expert exclusion.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "rule-26",
+        heading: "Federal Rule 26(a)(2)",
+        bodyHtml:
+          "<p>A retained expert's written report must include (A) all opinions and basis; (B) facts or data considered; (C) exhibits to be used; (D) qualifications including publications in the prior 10 years; (E) a list of cases in which the witness testified in the prior 4 years; and (F) compensation.</p>",
+      },
+      {
+        id: "timing",
+        heading: "Timing",
+        bodyHtml:
+          "<p>Under Rule 26(a)(2)(D), disclosures must be made at the times and in the sequence ordered by the court. Absent a court order, at least 90 days before trial.</p>",
+      },
+      {
+        id: "supplementation",
+        heading: "Supplementation",
+        bodyHtml:
+          "<p>Rule 26(e) imposes a duty to supplement prior disclosures if the expert learns information that renders a prior disclosure incomplete or incorrect. Failure to supplement can result in exclusion.</p>",
+      },
+      {
+        id: "state-analogs",
+        heading: "State rules",
+        bodyHtml:
+          "<p>Most states have analogous disclosure rules but details differ. Always confirm the governing rule, the court's scheduling order, and any local rule requirements.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I use an expert who did not produce a Rule 26 report?",
+        answer:
+          "In federal court, a retained expert without a Rule 26 report is routinely excluded. Non-retained experts (e.g., treating physicians) have reduced disclosure obligations under Rule 26(a)(2)(C).",
+      },
+      {
+        question: "What counts as 'facts or data considered'?",
+        answer:
+          "All materials the expert reviewed in forming the opinion, including those the expert chose not to rely upon. Courts interpret this broadly.",
+      },
+    ],
+    sources: [
+      { title: "Federal Rules of Civil Procedure - Rule 26", url: "https://www.law.cornell.edu/rules/frcp/rule_26", type: "gov" },
+    ],
+    related: [
+      { title: "Daubert Standard", href: "/guides/daubert-standard-vocational-experts" },
+      { title: "How to Hire a Vocational Expert", href: "/guides/how-to-hire-vocational-expert" },
+    ],
+  },
+  {
+    slug: "economic-damages-self-employed-claimants",
+    title: "Economic Damages for Self-Employed Claimants",
+    tldr:
+      "Self-employment damages analysis reconstructs lost income from tax returns, 1099s, bank records, and business documents, adjusting for business expenses and the distinction between owner compensation and return on capital. Expect disputes about profit versus wage components.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "challenges",
+        heading: "Unique challenges",
+        bodyHtml:
+          "<p>Self-employed earnings are often variable and may be commingled with business profits. The economist separates owner compensation (replaceable by hiring) from return on capital (not lost when the owner is injured if the business continues).</p>",
+      },
+      {
+        id: "documentation",
+        heading: "Documentation",
+        bodyHtml:
+          "<p>Tax returns (Schedule C, Schedule K-1, corporate returns), bank statements, 1099s, and business operations documents establish the earnings base.</p>",
+      },
+      {
+        id: "methodology",
+        heading: "Methodology",
+        bodyHtml:
+          "<p>Economists apply before-and-after analysis, industry benchmarks, or replacement-cost analysis depending on the business structure and the injury's effect on operations.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "How are business expenses handled?",
+        answer:
+          "Expenses attributable to the injured owner's labor are reduced when that labor cannot be performed. Non-labor expenses generally continue and are not a damages component.",
+      },
+    ],
+    sources: [
+      { title: "IRS Schedule C", url: "https://www.irs.gov/forms-pubs/about-schedule-c-form-1040", type: "gov" },
+      { title: "BLS Business Employment Dynamics", url: "https://www.bls.gov/bdm/", type: "gov" },
+    ],
+    related: [
+      { title: "Forensic Economics", href: "/services/forensic-economics" },
+    ],
+  },
+  {
+    slug: "standard-of-care-analysis",
+    title: "Standard of Care Analysis in Medical Litigation",
+    tldr:
+      "Standard of care analysis establishes whether a healthcare provider's conduct met the accepted standard of practice for the specialty at the time and place of treatment. It is the threshold opinion in medical malpractice litigation and requires a qualified physician expert.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "concept",
+        heading: "The concept",
+        bodyHtml:
+          "<p>Standard of care is the degree of skill and care that a reasonable practitioner in the same specialty would apply in the same or similar circumstances. The analysis is jurisdiction-specific (some states use a national standard, others a locality rule).</p>",
+      },
+      {
+        id: "who-provides",
+        heading: "Who provides the opinion",
+        bodyHtml:
+          "<p>A physician expert, typically board-certified in the relevant specialty, provides the standard of care opinion. Expert qualifications are often specified by state statute.</p>",
+      },
+      {
+        id: "coordination",
+        heading: "Coordination with damages experts",
+        bodyHtml:
+          "<p>Standard of care and causation opinions set the framework for vocational, life care planning, and economic damages experts, who quantify the consequences of any established breach.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a physician expert address standard of care outside their specialty?",
+        answer:
+          "Generally no, and many states have statutes requiring same-specialty standard of care experts.",
+      },
+    ],
+    sources: [
+      { title: "AHRQ Patient Safety Resources", url: "https://www.ahrq.gov/", type: "gov" },
+    ],
+    related: [
+      { title: "Standard of Care Service", href: "/services/standard-of-care" },
+      { title: "Medical Malpractice Case Type", href: "/case-types/medical-malpractice" },
+    ],
+  },
+  {
+    slug: "ssa-disability-and-vocational-evidence",
+    title: "Social Security Disability and Vocational Evidence",
+    tldr:
+      "SSA disability adjudication uses a sequential evaluation process ending with vocational questions at steps 4 and 5. Vocational experts apply DOT terminology and SSA-specific frameworks that differ from civil-litigation vocational analysis.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "sequential-evaluation",
+        heading: "The sequential evaluation",
+        bodyHtml:
+          "<p>SSA's five-step sequential evaluation asks: substantial gainful activity, severe impairment, listing equivalence, past relevant work, and other work. Steps 4 and 5 rely on vocational evidence.</p>",
+      },
+      {
+        id: "vocational-role",
+        heading: "Role of the vocational expert",
+        bodyHtml:
+          "<p>SSA vocational experts answer hypothetical questions from the ALJ regarding the claimant's ability to perform past relevant work or other work in the national economy given the residual functional capacity.</p>",
+      },
+      {
+        id: "civil-litigation-contrast",
+        heading: "Contrast with civil-litigation vocational work",
+        bodyHtml:
+          "<p>Civil litigation applies open-ended methodology (TSA, LMS, full labor market analysis). SSA testimony is constrained by the regulatory framework, DOT terminology, and SSA rulings.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can an SSA decision affect a civil case?",
+        answer:
+          "SSA decisions are evidentiary but not binding in civil litigation. Civil vocational experts perform independent analyses.",
+      },
+    ],
+    sources: [
+      { title: "SSA Listing of Impairments", url: "https://www.ssa.gov/disability/professionals/bluebook/", type: "gov" },
+      { title: "SSA POMS", url: "https://secure.ssa.gov/poms.nsf/", type: "gov" },
+    ],
+    related: [
+      { title: "CRC Credential", href: "/credentials/crc" },
+      { title: "Forensic VE vs SSA VE", href: "/compare/vocational-expert-vs-ssa-ve" },
+    ],
+  },
+  {
+    slug: "vocational-rehabilitation-services-explained",
+    title: "Vocational Rehabilitation Services Explained",
+    tldr:
+      "Vocational rehabilitation services help individuals with disabilities prepare for, obtain, maintain, or regain employment. State VR agencies provide services under the Rehabilitation Act. In litigation, vocational rehabilitation services can form part of a life care plan or workers' compensation remedy.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "public-system",
+        heading: "The public VR system",
+        bodyHtml:
+          "<p>Each state operates a VR agency under the federal Rehabilitation Act of 1973, providing assessment, counseling, training, job placement, and supported employment services.</p>",
+      },
+      {
+        id: "private-services",
+        heading: "Private VR services",
+        bodyHtml:
+          "<p>Private rehabilitation providers deliver the same categories of services on a fee-for-service basis, typically through workers' compensation, long-term disability, or litigation funding.</p>",
+      },
+      {
+        id: "damages-context",
+        heading: "VR services in damages analysis",
+        bodyHtml:
+          "<p>Life care plans may include vocational rehabilitation services as part of the recovery plan when they support functional improvement. Workers' compensation often mandates VR services statutorily.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Who pays for VR services in the public system?",
+        answer:
+          "State VR agencies fund services for eligible individuals; some services have financial participation requirements.",
+      },
+      {
+        question: "Can VR services substitute for a vocational evaluation?",
+        answer:
+          "No. VR services are service delivery; vocational evaluation is an assessment and opinion process.",
+      },
+    ],
+    sources: [
+      { title: "Rehabilitation Services Administration", url: "https://rsa.ed.gov/", type: "gov" },
+      { title: "Rehabilitation Act of 1973", url: "https://www.eeoc.gov/statutes/rehabilitation-act-1973", type: "gov" },
+    ],
+    related: [
+      { title: "CRC Credential", href: "/credentials/crc" },
+      { title: "Workers' Compensation", href: "/case-types/workers-compensation" },
+    ],
+  },
+  {
     slug: "loss-of-household-services",
     title: "Loss of Household Services in Damages",
     tldr:
