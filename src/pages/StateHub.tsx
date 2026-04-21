@@ -69,7 +69,7 @@ export default function StateHub() {
               Vocational &amp; Rehabilitation Experts in {state.name}
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              KWVRS delivers rigorous, objective vocational evaluations, life care plans, and forensic economic analyses for {state.name} attorneys and their clients. Our credentialed experts understand {state.name} courts, regulations, and labor market conditions.
+              KWVRS provides objective vocational evaluations, life care plans, and forensic economic analyses for {state.name} attorneys. Engagements address {state.name} courts, regulations, and labor market conditions.
             </p>
           </div>
         </div>

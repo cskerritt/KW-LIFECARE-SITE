@@ -62,13 +62,6 @@ export default function ExpertProfile() {
         </section>
       )}
 
-      {m.statesServed.length > 0 && (
-        <section id="states" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">States served</h2>
-          <p className="text-neutral-700">{m.statesServed.join(", ")}</p>
-        </section>
-      )}
-
       {m.publications && m.publications.length > 0 && (
         <section id="publications" className="mb-6">
           <h2 className="font-serif text-2xl text-navy mb-2">Publications</h2>

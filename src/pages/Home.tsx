@@ -30,8 +30,8 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <p className="text-teal-light text-sm font-semibold uppercase tracking-wider mb-4">Vocational &amp; Rehabilitation Experts</p>
-              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Expert Vocational Analysis for Every Jurisdiction</h1>
-              <p className="text-lg md:text-xl text-neutral-300 mb-8 leading-relaxed">KWVRS delivers rigorous, objective vocational evaluations, life care plans, and forensic economic analyses. Trusted by plaintiff and defense attorneys in all 50 states.</p>
+              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">Vocational and Rehabilitation Experts, Nationwide</h1>
+              <p className="text-lg md:text-xl text-neutral-300 mb-8 leading-relaxed">KWVRS provides objective vocational evaluations, life care plans, and forensic economic analyses for plaintiff and defense attorneys in all 50 states, the District of Columbia, and U.S. territories.</p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link to="/contact" className="inline-flex items-center justify-center gap-2 bg-amber hover:bg-amber-dark text-white font-semibold px-8 py-4 rounded-lg text-lg transition-colors">
                   Request a Consultation <ArrowRight className="w-5 h-5" />
@@ -52,8 +52,8 @@ export default function Home() {
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">Comprehensive Expert Services</h2>
-            <p className="text-neutral-600 max-w-2xl mx-auto">From vocational evaluations to life care planning, our credentialed experts provide objective, evidence-based analysis for litigation and legal proceedings.</p>
+            <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">Services</h2>
+            <p className="text-neutral-600 max-w-2xl mx-auto">Vocational evaluations, life care planning, forensic economics, and related expert services for litigation and legal proceedings.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {coreServices.map((service) => (
@@ -90,14 +90,14 @@ export default function Home() {
       <section className="py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">Why Attorneys Choose KWVRS</h2>
+            <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">How KWVRS Works</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { icon: Shield, title: "Objective Analysis", text: "We serve both plaintiff and defense. Our evaluations are evidence-based and withstand cross-examination." },
+              { icon: Shield, title: "Objective Analysis", text: "KWVRS accepts plaintiff and defense engagements. Evaluations are evidence-based and grounded in accepted methodology." },
               { icon: Award, title: "Credentialed Experts", text: "Ph.D.-level leadership with CRC, CLCP, CVE, ABVE/D, and IPEC certifications across the team." },
-              { icon: Users, title: "Expert Team", text: "Vocational evaluators, life care planners, occupational therapists, economists, and physicians." },
-              { icon: MapPin, title: "Nationwide Reach", text: "We accept cases in all 50 states and territories with expertise in jurisdiction-specific requirements." },
+              { icon: Users, title: "Multidisciplinary Team", text: "Vocational evaluators, life care planners, occupational therapists, economists, and physicians." },
+              { icon: MapPin, title: "Nationwide Practice", text: "Engagements in all 50 states, the District of Columbia, and U.S. territories." },
             ].map((item) => (
               <div key={item.title} className="text-center">
                 <div className="w-14 h-14 rounded-full bg-teal/10 flex items-center justify-center mx-auto mb-4">

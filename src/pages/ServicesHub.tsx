@@ -24,10 +24,9 @@ export default function ServicesHub() {
               Our Expert Services
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              KWVRS provides a comprehensive suite of vocational, rehabilitation, and forensic
-              expert services to attorneys, insurers, and claimants in every U.S. jurisdiction.
-              Each service is delivered by credentialed professionals with extensive litigation
-              support experience.
+              KWVRS provides vocational, rehabilitation, and forensic expert services to
+              attorneys, insurers, and claimants in every U.S. jurisdiction. Each service is
+              delivered by credentialed professionals.
             </p>
           </div>
         </div>
