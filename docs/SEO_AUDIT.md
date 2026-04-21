@@ -314,3 +314,4 @@ After each phase ships, monitor:
 | Date | Change | Author |
 |---|---|---|
 | 2026-04-20 | Initial audit | Claude (paired with Chris) |
+| 2026-04-20 | Phase 0 Foundation complete: robots.txt with 14 explicit bot allows, IndexNow key (`bff179733706429ca64477d1bfed2630.txt`), Google/Bing verification stubs, OG/Twitter/robots meta defaults, schema `@id` graph with `Person`/`Credential`/`HowTo` builders, typed scaffolds for case types (12), credentials (12), methods (10), guides, comparisons, journeys. 11 page templates + 7 new hubs wired into router. Data-driven sitemap (1,592 URLs pre-content). Prerender generates 2,852 static pages. | Claude |
