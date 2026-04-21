@@ -42,7 +42,12 @@ export default function InsightPost() {
 
   return (
     <>
-      <SchemaOrg data={blogPostingSchema(post.title, post.excerpt, `https://kwvrs.com/insights/${post.slug}`, post.publishedDate)} />
+      <SchemaOrg data={blogPostingSchema({
+        title: post.title,
+        description: post.excerpt,
+        url: `https://kwvrs.com/insights/${post.slug}`,
+        datePublished: post.publishedDate,
+      })} />
       {/* Breadcrumbs */}
       <nav className="bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

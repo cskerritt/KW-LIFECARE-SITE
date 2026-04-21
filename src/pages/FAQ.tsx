@@ -1,7 +1,9 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import ContactCTA from "@/components/ContactCTA";
+import SchemaOrg from "@/components/SchemaOrg";
+import { faqPageSchema } from "@/lib/schema";
 
 const FAQS = [
   {
@@ -76,39 +78,13 @@ export default function FAQ() {
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
-  useEffect(() => {
-    // FAQPage schema markup
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: FAQS.map((faq) => ({
-        "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: faq.answer,
-        },
-      })),
-    };
-
-    const script = document.createElement("script");
-    script.type = "application/ld+json";
-    script.id = "faq-schema";
-    script.textContent = JSON.stringify(schema);
-    document.head.appendChild(script);
-
-    return () => {
-      const existing = document.getElementById("faq-schema");
-      if (existing) existing.remove();
-    };
-  }, []);
-
   const toggle = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
   };
 
   return (
     <>
+      <SchemaOrg data={faqPageSchema(FAQS, "https://kwvrs.com/resources/faq")} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

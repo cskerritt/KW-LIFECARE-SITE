@@ -33,7 +33,11 @@ export default function KnowledgeArticle() {
 
   return (
     <>
-      <SchemaOrg data={articleSchema(guide.title, guide.description, `https://kwvrs.com/knowledge/${guide.slug}`)} />
+      <SchemaOrg data={articleSchema({
+        title: guide.title,
+        description: guide.description,
+        url: `https://kwvrs.com/knowledge/${guide.slug}`,
+      })} />
       {/* Breadcrumbs */}
       <nav className="bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">

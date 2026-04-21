@@ -36,7 +36,7 @@ export default function ServicePillar() {
 
   return (
     <div className="min-h-screen bg-neutral-50">
-      <SchemaOrg data={serviceSchema(service.name, service.description)} />
+      <SchemaOrg data={serviceSchema({ slug: service.slug, name: service.name, description: service.description })} />
       <SchemaOrg data={breadcrumbSchema([
         { name: "Home", url: "https://kwvrs.com/" },
         { name: "Services", url: "https://kwvrs.com/services" },
