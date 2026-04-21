@@ -23,6 +23,196 @@ export interface Comparison {
 
 export const comparisons: Comparison[] = [
   {
+    slug: "forensic-economist-vs-accountant",
+    title: "Forensic Economist vs. Accountant",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Forensic Economist",
+      summary: "A credentialed economist who quantifies damages (lost earnings, earning capacity, future care present value) for litigation.",
+      url: "/services/forensic-economics",
+    },
+    b: {
+      label: "Accountant",
+      summary: "A CPA or similar professional who handles financial reporting, tax, and audit; forensic accountants focus on financial investigations and business valuations.",
+    },
+    rows: [
+      { dimension: "Primary purpose", a: "Personal/household damages projections", b: "Financial reporting, tax, business valuation" },
+      { dimension: "Credential", a: "Ph.D. or Master's + NAFE/AAEFE membership", b: "CPA, CFE for forensic accountants" },
+      { dimension: "Typical output", a: "Present-value damages report", b: "Audit report, valuation report, tax opinion" },
+      { dimension: "Typical case use", a: "Personal injury, wrongful death, employment", b: "Commercial litigation, business disputes" },
+      { dimension: "Data sources", a: "BLS, Census, Treasury, worklife tables", b: "Company financials, industry comparables" },
+    ],
+    whenUseA:
+      "Retain a forensic economist when personal damages (lost earnings, earning capacity, present value of future care) are at issue.",
+    whenUseB:
+      "Retain an accountant (often a forensic accountant) when business valuation, financial fraud analysis, or commercial damages are at issue.",
+    overlap:
+      "Both analyze financial data. Forensic economists focus on individual damages; forensic accountants focus on entity-level analyses and financial investigations.",
+    faqs: [
+      {
+        question: "Can the same professional do both?",
+        answer:
+          "Some practitioners hold both credentials. Most cases benefit from subject-matter-specific experts, with a forensic economist for personal damages and a forensic accountant for business issues.",
+      },
+    ],
+    sources: [
+      { title: "National Association of Forensic Economics", url: "https://nafe.net/", type: "org" },
+      { title: "American Institute of CPAs - Forensic Accounting", url: "https://www.aicpa-cima.com/", type: "org" },
+    ],
+  },
+  {
+    slug: "fce-vs-ime",
+    title: "Functional Capacity Evaluation (FCE) vs. Independent Medical Examination (IME)",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Functional Capacity Evaluation (FCE)",
+      summary: "A standardized assessment of physical work capacity conducted by an OT or PT using validated protocols over 4-8 hours.",
+      url: "/methods/functional-capacity-evaluation",
+    },
+    b: {
+      label: "Independent Medical Examination (IME)",
+      summary: "A physician-led examination and records review that provides diagnostic and causation opinions, typically in a single session.",
+    },
+    rows: [
+      { dimension: "Examiner", a: "OT or PT", b: "Physician" },
+      { dimension: "Duration", a: "4-8 hours, sometimes 2 days", b: "30-90 minutes, typically single session" },
+      { dimension: "Primary output", a: "Safe maximum demonstrated physical capacities", b: "Diagnostic and causation opinion" },
+      { dimension: "Methodology", a: "Standardized physical tests with effort/consistency measures", b: "History, examination, record review" },
+      { dimension: "Typical use", a: "Establish work capacity restrictions", b: "Establish diagnosis, causation, prognosis" },
+    ],
+    whenUseA:
+      "Use an FCE when physical work capacity must be quantified for return-to-work or vocational opinion purposes.",
+    whenUseB:
+      "Use an IME when diagnostic, causation, or prognosis questions need physician-level opinion, often on behalf of the defense.",
+    overlap:
+      "Both examine the claimant. They answer different questions: FCE quantifies physical capacity; IME addresses medical questions. In catastrophic cases, both are often performed.",
+    faqs: [
+      {
+        question: "Can an IME include functional testing?",
+        answer:
+          "Some IME physicians perform or order functional testing, though dedicated FCEs by OTs and PTs produce more detailed and standardized physical capacity data.",
+      },
+    ],
+    sources: [
+      { title: "APTA - Functional Capacity Evaluation", url: "https://www.apta.org/", type: "org" },
+      { title: "AMA Guides to the Evaluation of Permanent Impairment", url: "https://www.ama-assn.org/", type: "org" },
+    ],
+  },
+  {
+    slug: "crc-vs-lrc",
+    title: "CRC vs. LRC: National Certification vs. State License",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Certified Rehabilitation Counselor (CRC)",
+      summary: "National certification from CRCC indicating master's-level training and passing the national CRC examination.",
+      url: "/credentials/crc",
+    },
+    b: {
+      label: "Licensed Rehabilitation Counselor (LRC)",
+      summary: "State license granting authority to practice rehabilitation counseling independently within the state.",
+      url: "/credentials/lrc",
+    },
+    rows: [
+      { dimension: "Type", a: "National certification", b: "State license" },
+      { dimension: "Issuer", a: "CRCC (national)", b: "State licensing board" },
+      { dimension: "Geographic scope", a: "National portability", b: "Limited to licensing state" },
+      { dimension: "Reciprocity", a: "Recognized across states", b: "Varies by state; limited reciprocity in many states" },
+      { dimension: "Typical requirement", a: "Master's degree + CRC exam", b: "Master's + supervised hours + state exam" },
+    ],
+    whenUseA:
+      "Look for CRC certification as a minimum baseline for forensic vocational work in any jurisdiction.",
+    whenUseB:
+      "Confirm state licensure when the jurisdiction requires it for practice or testimony.",
+    overlap:
+      "Most practicing rehabilitation counselors hold both, since licensure is required in many states to practice. Not every CRC is licensed; not every licensee is CRC-certified.",
+    faqs: [
+      {
+        question: "Is the CRC sufficient if I am not licensed in the state?",
+        answer:
+          "It depends on the jurisdiction. Some states require state licensure to offer opinion testimony in state court; others accept national certification for limited forensic purposes.",
+      },
+    ],
+    sources: [
+      { title: "CRCC", url: "https://crccertification.com/", type: "org" },
+    ],
+  },
+  {
+    slug: "work-capacity-evaluation-vs-fce",
+    title: "Work Capacity Evaluation vs. Functional Capacity Evaluation",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Work Capacity Evaluation",
+      summary: "A job-specific assessment comparing an individual's abilities to the demands of a specific occupation or position.",
+    },
+    b: {
+      label: "Functional Capacity Evaluation",
+      summary: "A standardized assessment of the individual's general physical work capacities expressed in DOT terminology.",
+      url: "/methods/functional-capacity-evaluation",
+    },
+    rows: [
+      { dimension: "Scope", a: "Job- or occupation-specific", b: "General work capacity" },
+      { dimension: "Output", a: "Can / cannot perform the target job", b: "Strength, tolerance, and demand profile" },
+      { dimension: "Typical use", a: "Return-to-work decisions", b: "Vocational opinion foundation, ADA analyses, earning capacity" },
+    ],
+    whenUseA:
+      "Use a work capacity evaluation when the target occupation is defined and the question is whether the individual can perform it.",
+    whenUseB:
+      "Use an FCE when general work capacity must be quantified across a range of possible occupations.",
+    overlap:
+      "Both involve physical testing. Work capacity evaluations often use FCE-style protocols customized to the target job's demands.",
+    faqs: [
+      {
+        question: "Which is more useful in litigation?",
+        answer:
+          "Depends on the question. FCE is generally more versatile for vocational and earning capacity opinions; work capacity evaluation is useful when a specific job is the issue.",
+      },
+    ],
+    sources: [
+      { title: "APTA Resources", url: "https://www.apta.org/", type: "org" },
+    ],
+  },
+  {
+    slug: "plaintiff-expert-vs-defense-expert",
+    title: "Plaintiff Expert vs. Defense Expert: Is the Methodology Different?",
+    dateModified: "2026-04-21",
+    a: {
+      label: "Plaintiff Expert",
+      summary: "A vocational, life care planning, or economic expert retained by the plaintiff.",
+    },
+    b: {
+      label: "Defense Expert",
+      summary: "A vocational, life care planning, or economic expert retained by the defense.",
+    },
+    rows: [
+      { dimension: "Methodology", a: "Same accepted methodology", b: "Same accepted methodology" },
+      { dimension: "Credentials", a: "CRC, CVE, ABVE, CLCP, Ph.D. as applicable", b: "Same" },
+      { dimension: "Standards", a: "CRCC/IARP/IALCP ethics + scope", b: "Same" },
+      { dimension: "Typical disagreement source", a: "Input assumptions, record weighting", b: "Same" },
+    ],
+    whenUseA:
+      "Retain when representing an injured claimant or a plaintiff in litigation.",
+    whenUseB:
+      "Retain when representing a defendant or insurer.",
+    overlap:
+      "The methodology, standards, and credentials are the same on both sides. KWVRS accepts engagements from both plaintiff and defense and applies the same objective methodology regardless of retaining party.",
+    faqs: [
+      {
+        question: "Should I avoid an expert who has primarily worked for the other side?",
+        answer:
+          "Not categorically. An expert with balanced experience on both sides is often more credible under cross-examination. KWVRS retains a balanced caseload by policy.",
+      },
+      {
+        question: "Do plaintiff and defense experts always disagree?",
+        answer:
+          "No. Experts frequently agree on baseline facts and disagree on specific assumptions (worklife, discount rate, severity adjustments). Transparency on assumptions is the standard of practice.",
+      },
+    ],
+    sources: [
+      { title: "CRCC Code of Professional Ethics", url: "https://crccertification.com/code-of-ethics-3/", type: "org" },
+      { title: "IARP Forensic Section Standards", url: "https://rehabpro.org/", type: "org" },
+    ],
+  },
+  {
     slug: "life-care-plan-vs-medical-chronology",
     title: "Life Care Plan vs. Medical Chronology",
     dateModified: "2026-04-20",

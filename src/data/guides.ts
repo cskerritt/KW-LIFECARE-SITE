@@ -22,6 +22,261 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "earning-capacity-vs-lost-earnings",
+    title: "Earning Capacity vs. Lost Earnings: What's the Difference?",
+    tldr:
+      "Lost earnings are actual wages the claimant did not receive. Lost earning capacity is a vocational concept measuring the reduction in ability to earn, whether or not that capacity was fully realized before injury. Catastrophic cases often need both.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "defining-lost-earnings",
+        heading: "Lost earnings",
+        bodyHtml:
+          "<p>Lost earnings are the wages a claimant did not receive because of injury, typically measured from pay stubs, W-2s, tax returns, and employer records. Calculation is largely arithmetic once the records are complete.</p>",
+      },
+      {
+        id: "defining-earning-capacity",
+        heading: "Lost earning capacity",
+        bodyHtml:
+          "<p>Earning capacity is the claimant's vocational ability to earn, based on education, training, skills, and the labor market, applied to both pre- and post-injury profiles. Lost earning capacity is the reduction in that ability, regardless of whether the claimant was fully utilizing it before injury.</p>",
+      },
+      {
+        id: "when-each-applies",
+        heading: "When each concept applies",
+        bodyHtml:
+          "<p>Lost earnings are typically the baseline damages category in any lost-wage case. Lost earning capacity is added when the claimant's pre-injury employment was episodic, when they were underemployed, when future career growth was interrupted, or when catastrophic injury has reduced the range of occupations available.</p>",
+      },
+      {
+        id: "who-opines",
+        heading: "Who opines on each",
+        bodyHtml:
+          "<p>A forensic economist typically computes lost earnings arithmetically. A vocational expert opines on earning capacity. In most contested cases both experts are retained so that the economist can apply the vocational expert's earning capacity opinion to the economic projection.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I claim earning capacity if my claimant was underemployed pre-injury?",
+        answer:
+          "Yes. Earning capacity is grounded in vocational ability, not actual pre-injury earnings, though the pre-injury earnings history is relevant evidence.",
+      },
+      {
+        question: "Do courts accept earning capacity claims?",
+        answer:
+          "Most jurisdictions accept earning capacity as a distinct damages category when supported by a vocational expert and, typically, a forensic economist for present-value projection.",
+      },
+      {
+        question: "How is earning capacity measured?",
+        answer:
+          "Through transferable skills analysis, labor market data, applicable medical restrictions, and comparison of pre- and post-injury occupational options.",
+      },
+    ],
+    sources: [
+      { title: "BLS Occupational Employment and Wage Statistics", url: "https://www.bls.gov/oes/", type: "gov" },
+      { title: "O*NET OnLine", url: "https://www.onetonline.org/", type: "gov" },
+      { title: "Journal of Forensic Economics", url: "https://nafe.net/publications", type: "org" },
+    ],
+    related: [
+      { title: "Transferable Skills Analysis", href: "/methods/transferable-skills-analysis" },
+      { title: "Forensic Economics Service", href: "/services/forensic-economics" },
+    ],
+  },
+  {
+    slug: "what-is-transferable-skills-analysis",
+    title: "What is Transferable Skills Analysis (TSA)?",
+    tldr:
+      "TSA identifies occupations a person could perform based on skills developed in past work, applied to current medical restrictions and labor market conditions. It is the core methodology underlying most vocational expert opinions.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "purpose",
+        heading: "Purpose",
+        bodyHtml:
+          "<p>TSA translates a person's work history and demonstrated skills into a universe of occupations they could theoretically perform, then filters that universe through current medical restrictions, functional capacity, and labor market viability.</p>",
+      },
+      {
+        id: "process",
+        heading: "Process",
+        bodyHtml:
+          "<p>The vocational expert documents the work history with DOT and O*NET codes, identifies skills and work fields, applies medical restrictions, searches for occupations within the retained skill set and tolerated physical and cognitive demands, and confirms labor market viability using BLS OES and local data.</p>",
+      },
+      {
+        id: "dot-onet",
+        heading: "DOT and O*NET as data sources",
+        bodyHtml:
+          "<p>The DOT provides detailed physical demand and SVP information; O*NET provides current task and skill information. Best practice is to cross-reference both when performing TSA.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does a TSA guarantee placement in the identified jobs?",
+        answer:
+          "No. A TSA establishes theoretical transferability. Whether those occupations actually exist in a hireable form in the claimant's market is tested by a labor market survey.",
+      },
+      {
+        question: "Are computer-based TSA tools accepted in court?",
+        answer:
+          "Computer-based TSA tools (SkillTRAN, OASYS) are widely used. Courts accept them when the underlying methodology is transparent and the expert can explain the results.",
+      },
+    ],
+    sources: [
+      { title: "O*NET OnLine", url: "https://www.onetonline.org/", type: "gov" },
+      { title: "Dictionary of Occupational Titles", url: "https://www.occupationalinfo.org/", type: "org" },
+      { title: "BLS OES", url: "https://www.bls.gov/oes/", type: "gov" },
+    ],
+    related: [
+      { title: "Labor Market Survey", href: "/methods/labor-market-survey" },
+      { title: "DOT and O*NET", href: "/methods/dictionary-of-occupational-titles" },
+    ],
+  },
+  {
+    slug: "future-medical-costs-in-personal-injury",
+    title: "Future Medical Costs in Personal Injury Cases",
+    tldr:
+      "Future medical costs are typically projected in a life care plan prepared by a CLCP, then reduced to present value by a forensic economist. Methodology combines treating-team recommendations, peer-reviewed duration literature, and geographically matched cost data.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "who-prepares",
+        heading: "Who prepares the projection",
+        bodyHtml:
+          "<p>Certified Life Care Planners (CLCPs) prepare the itemized plan. Forensic economists reduce the plan to present value using appropriate discount and growth rates.</p>",
+      },
+      {
+        id: "inputs",
+        heading: "Inputs to the projection",
+        bodyHtml:
+          "<p>Core inputs include treating team recommendations, peer-reviewed duration literature, local provider cost quotations, and published rate data (Medicare, usual-and-customary compilations).</p>",
+      },
+      {
+        id: "categories",
+        heading: "Typical categories",
+        bodyHtml:
+          "<p>Categories include routine and specialty medical care, diagnostic testing, therapies, medications, durable medical equipment with replacement intervals, home modifications, transportation, and attendant care.</p>",
+      },
+      {
+        id: "discounting",
+        heading: "Reducing to present value",
+        bodyHtml:
+          "<p>The plan's annual costs are reduced to present value using a discount rate matched to the projection horizon and a growth rate reflecting medical cost inflation. Methodology is documented with sensitivity analysis.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "How far into the future do projections extend?",
+        answer:
+          "Projections extend across the claimant's expected life expectancy, drawing on published life tables and any adjustments supported by the record.",
+      },
+      {
+        question: "Are collateral sources deducted?",
+        answer:
+          "Deduction depends on the jurisdiction's collateral source rule. Some jurisdictions require offset; others do not.",
+      },
+    ],
+    sources: [
+      { title: "CMS Physician Fee Schedule", url: "https://www.cms.gov/medicare/physician-fee-schedule", type: "gov" },
+      { title: "IALCP Standards of Practice", url: "https://www.aanlcp.org/", type: "org" },
+      { title: "CDC NCHS Life Tables", url: "https://www.cdc.gov/nchs/products/life_tables.htm", type: "gov" },
+    ],
+    related: [
+      { title: "Life Care Planning Service", href: "/services/life-care-planning" },
+      { title: "Life Care Plan Development", href: "/methods/life-care-plan-development" },
+      { title: "Present Value Analysis", href: "/methods/present-value-analysis" },
+    ],
+  },
+  {
+    slug: "how-long-does-vocational-evaluation-take",
+    title: "How Long Does a Vocational Evaluation Take?",
+    tldr:
+      "A complete vocational evaluation, from engagement to final report, typically runs 30-60 days depending on records volume, whether in-person evaluation is performed, and reviewer availability. Rush timelines can be accommodated when requested early.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "phases",
+        heading: "Phases that make up the timeline",
+        bodyHtml:
+          "<p>Engagement and records intake (1-2 weeks), records review (1-3 weeks), optional in-person interview and testing (1 day plus travel), report drafting and quality review (1-2 weeks), and final delivery. Timelines overlap where possible.</p>",
+      },
+      {
+        id: "drivers",
+        heading: "What extends the timeline",
+        bodyHtml:
+          "<p>Incomplete records, pending FCE or neuropsychological testing, scheduling of the in-person evaluation, and coordination with multiple other experts each add time.</p>",
+      },
+      {
+        id: "rush",
+        heading: "Rush engagements",
+        bodyHtml:
+          "<p>Rush timelines are possible when records are complete and prioritized, when in-person evaluation is not required, and when the expert's schedule permits. Request rush status at engagement.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can we skip the in-person evaluation?",
+        answer:
+          "A records-only review is possible in some cases. The expert recommends in-person evaluation when direct observation, testing, or demeanor are material to the opinion.",
+      },
+      {
+        question: "What is the fastest possible turnaround?",
+        answer:
+          "Emergency engagements have been completed in under two weeks when records were complete, no in-person evaluation was required, and the expert's schedule permitted.",
+      },
+    ],
+    sources: [
+      { title: "IARP Forensic Section Standards", url: "https://rehabpro.org/", type: "org" },
+    ],
+    related: [
+      { title: "VE Cost and Engagement", href: "/guides/vocational-expert-cost-and-engagement" },
+      { title: "Vocational Expert Process", href: "/services/vocational-expert/process" },
+    ],
+  },
+  {
+    slug: "worklife-expectancy-explained",
+    title: "Worklife Expectancy: How Economists Project Remaining Work Years",
+    tldr:
+      "Worklife expectancy is the number of additional years a person of a given age, sex, education, and labor force status is expected to be economically active. Forensic economists use published tables (Skoog-Ciecka-Krueger and predecessors) as the foundation for future earnings projections.",
+    dateModified: "2026-04-21",
+    sections: [
+      {
+        id: "concept",
+        heading: "The concept",
+        bodyHtml:
+          "<p>Rather than assuming a fixed retirement age, worklife expectancy applies transition probabilities between active and inactive labor force states. The result is expected remaining active years based on observed population patterns.</p>",
+      },
+      {
+        id: "stratification",
+        heading: "How it is stratified",
+        bodyHtml:
+          "<p>Tables are stratified by age, sex, education, and current labor force status. The interaction of these factors produces different expected worklives for otherwise similar claimants.</p>",
+      },
+      {
+        id: "injury-adjustments",
+        heading: "Injury-specific adjustments",
+        bodyHtml:
+          "<p>Peer-reviewed literature supports adjustments for catastrophic injuries including SCI and moderate-to-severe TBI, reflecting earlier labor-force withdrawal and reduced employment probability.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does worklife assume the claimant will retire at 65?",
+        answer:
+          "No. Worklife tables reflect observed active-inactive transitions across the population, which often extend past or end before age 65 depending on stratification.",
+      },
+      {
+        question: "Are worklife projections adjustable for individual circumstances?",
+        answer:
+          "Yes, when the record supports an adjustment (e.g., documented plan to work past normal retirement, severity-specific published adjustments). Documentation is essential.",
+      },
+    ],
+    sources: [
+      { title: "BLS Current Population Survey", url: "https://www.bls.gov/cps/", type: "gov" },
+      { title: "Journal of Forensic Economics", url: "https://nafe.net/publications", type: "org" },
+    ],
+    related: [
+      { title: "Worklife Expectancy (method page)", href: "/methods/worklife-expectancy" },
+      { title: "Present Value Analysis", href: "/methods/present-value-analysis" },
+    ],
+  },
+  {
     slug: "when-do-you-need-expert-witness",
     title: "When Do You Need an Expert Witness in Your Case?",
     tldr:
