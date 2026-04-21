@@ -1,0 +1,101 @@
+import { useParams, Link } from "react-router-dom";
+import { getCredential } from "@/data/credentials";
+import { team } from "@/data/team";
+import { states } from "@/data/states";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import FAQBlock from "@/components/FAQBlock";
+import SourcesBlock from "@/components/SourcesBlock";
+import AuthorByline from "@/components/AuthorByline";
+import SchemaOrg from "@/components/SchemaOrg";
+import { graphSchema, credentialSchema, faqPageSchema, breadcrumbSchema, ORG_URL } from "@/lib/schema";
+
+export default function CredentialHub() {
+  const { slug = "" } = useParams();
+  const cred = getCredential(slug);
+  if (!cred) return <div className="p-8">Credential not found.</div>;
+  const url = `${ORG_URL}/credentials/${cred.slug}`;
+  const experts = team.filter((m) => m.credentials.some((c) => c.toLowerCase() === cred.abbreviation.toLowerCase()));
+
+  return (
+    <article className="max-w-4xl mx-auto px-4 py-8">
+      <Breadcrumbs items={[
+        { name: "Home", url: "/" },
+        { name: "Credentials", url: "/credentials" },
+        { name: cred.abbreviation, url: `/credentials/${cred.slug}` },
+      ]} />
+      <h1 className="font-serif text-4xl text-navy mb-4">{cred.name} ({cred.abbreviation})</h1>
+      <AuthorByline />
+      <p className="text-lg text-neutral-700 mb-8">{cred.scope}</p>
+
+      <section id="issuer" className="mb-6">
+        <h2 className="font-serif text-2xl text-navy mb-2">Issued by</h2>
+        <p className="text-neutral-700">
+          {cred.issuerUrl ? (
+            <a href={cred.issuerUrl} target="_blank" rel="noopener" className="text-teal hover:underline">
+              {cred.issuer}
+            </a>
+          ) : cred.issuer}
+        </p>
+      </section>
+
+      {cred.requirements.length > 0 && (
+        <section id="requirements" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">Requirements</h2>
+          <ul className="list-disc ml-5 text-neutral-700">
+            {cred.requirements.map((r) => <li key={r}>{r}</li>)}
+          </ul>
+        </section>
+      )}
+
+      {cred.daubertHistory && (
+        <section id="daubert" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">Daubert admissibility</h2>
+          <p className="text-neutral-700">{cred.daubertHistory}</p>
+        </section>
+      )}
+
+      {experts.length > 0 && (
+        <section id="experts" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">KWVRS experts holding {cred.abbreviation}</h2>
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {experts.map((m) => (
+              <li key={m.slug}>
+                <Link to={`/team/${m.slug}`} className="text-teal hover:underline">{m.name}</Link>
+                <span className="text-neutral-600"> - {m.title}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section id="by-state" className="mb-6">
+        <h2 className="font-serif text-2xl text-navy mb-2">{cred.abbreviation} by state</h2>
+        <ul className="grid grid-cols-2 md:grid-cols-4 gap-2 text-sm">
+          {states.map((s) => (
+            <li key={s.slug}>
+              <Link to={`/credentials/${cred.slug}/${s.slug}`} className="text-teal hover:underline">
+                {cred.abbreviation} in {s.name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <FAQBlock faqs={cred.faqs} />
+      <SourcesBlock sources={cred.sources} />
+
+      <SchemaOrg data={graphSchema([
+        credentialSchema({
+          slug: cred.slug, name: cred.name, abbreviation: cred.abbreviation,
+          issuer: cred.issuer, issuerUrl: cred.issuerUrl, scope: cred.scope,
+        }),
+        faqPageSchema(cred.faqs, url),
+        breadcrumbSchema([
+          { name: "Home", url: "https://kwvrs.com/" },
+          { name: "Credentials", url: "https://kwvrs.com/credentials" },
+          { name: cred.abbreviation, url },
+        ]),
+      ])} />
+    </article>
+  );
+}
