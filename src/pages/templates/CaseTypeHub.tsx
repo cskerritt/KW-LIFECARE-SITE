@@ -1,5 +1,5 @@
 import { useParams, Link } from "react-router-dom";
-import { getCaseType } from "@/data/caseTypes";
+import { caseTypes, getCaseType } from "@/data/caseTypes";
 import { services } from "@/data/services";
 import { credentials as allCredentials } from "@/data/credentials";
 import { team } from "@/data/team";
@@ -9,6 +9,7 @@ import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
 import RelatedContent from "@/components/RelatedContent";
+import PaginateNav from "@/components/PaginateNav";
 import SchemaOrg from "@/components/SchemaOrg";
 import { graphSchema, articleSchema, faqPageSchema, breadcrumbSchema, ORG_URL } from "@/lib/schema";
 
@@ -16,6 +17,9 @@ export default function CaseTypeHub() {
   const { slug = "" } = useParams();
   const caseType = getCaseType(slug);
   if (!caseType) return <div className="p-8">Case type not found.</div>;
+  const idx = caseTypes.findIndex((c) => c.slug === slug);
+  const prev = idx > 0 ? { label: caseTypes[idx - 1].name, href: `/case-types/${caseTypes[idx - 1].slug}` } : undefined;
+  const next = idx < caseTypes.length - 1 ? { label: caseTypes[idx + 1].name, href: `/case-types/${caseTypes[idx + 1].slug}` } : undefined;
   const url = `${ORG_URL}/case-types/${caseType.slug}`;
 
   const linkedServices = services.filter((s) => caseType.relevantServices.includes(s.slug));
@@ -99,6 +103,7 @@ export default function CaseTypeHub() {
       <FAQBlock faqs={caseType.faqs} />
       <RelatedContent items={related} heading="Related services" />
       <SourcesBlock sources={caseType.sources} />
+      <PaginateNav prev={prev} next={next} />
 
       <SchemaOrg data={graphSchema([
         articleSchema({ title: caseType.name, description: caseType.summary, url }),

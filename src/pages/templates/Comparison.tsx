@@ -4,6 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
+import PaginateNav from "@/components/PaginateNav";
 import SchemaOrg from "@/components/SchemaOrg";
 import { graphSchema, articleSchema, faqPageSchema, breadcrumbSchema } from "@/lib/schema";
 
@@ -12,6 +13,9 @@ export default function Comparison() {
   const c = comparisons.find((x) => x.slug === slug);
   if (!c) return <div className="p-8">Comparison not found.</div>;
   const url = `https://kwvrs.com/compare/${c.slug}`;
+  const idx = comparisons.findIndex((x) => x.slug === slug);
+  const prev = idx > 0 ? { label: comparisons[idx - 1].title, href: `/compare/${comparisons[idx - 1].slug}` } : undefined;
+  const next = idx < comparisons.length - 1 ? { label: comparisons[idx + 1].title, href: `/compare/${comparisons[idx + 1].slug}` } : undefined;
 
   return (
     <article className="max-w-4xl mx-auto px-4 py-8">
@@ -68,6 +72,7 @@ export default function Comparison() {
 
       <FAQBlock faqs={c.faqs} />
       <SourcesBlock sources={c.sources} />
+      <PaginateNav prev={prev} next={next} />
 
       <SchemaOrg data={graphSchema([
         articleSchema({ title: c.title, description: c.overlap, url, dateModified: c.dateModified, authorSlug: c.authorSlug }),

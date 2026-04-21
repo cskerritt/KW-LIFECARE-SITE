@@ -6,6 +6,7 @@ import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
 import TOCSidebar from "@/components/TOCSidebar";
 import RelatedContent from "@/components/RelatedContent";
+import PaginateNav from "@/components/PaginateNav";
 import SchemaOrg from "@/components/SchemaOrg";
 import { graphSchema, articleSchema, faqPageSchema, breadcrumbSchema } from "@/lib/schema";
 
@@ -16,6 +17,9 @@ export default function PillarGuide() {
 
   const url = `https://kwvrs.com/guides/${guide.slug}`;
   const tocItems = guide.sections?.map((s) => ({ id: s.id, label: s.heading })) ?? [];
+  const idx = guides.findIndex((g) => g.slug === slug);
+  const prev = idx > 0 ? { label: guides[idx - 1].title, href: `/guides/${guides[idx - 1].slug}` } : undefined;
+  const next = idx < guides.length - 1 ? { label: guides[idx + 1].title, href: `/guides/${guides[idx + 1].slug}` } : undefined;
 
   return (
     <article className="max-w-6xl mx-auto px-4 py-8 lg:grid lg:grid-cols-[1fr_16rem] lg:gap-8">
@@ -39,6 +43,7 @@ export default function PillarGuide() {
         <FAQBlock faqs={guide.faqs ?? []} />
         <RelatedContent items={guide.related ?? []} />
         <SourcesBlock sources={guide.sources ?? []} />
+        <PaginateNav prev={prev} next={next} />
       </div>
       <TOCSidebar items={tocItems} />
 

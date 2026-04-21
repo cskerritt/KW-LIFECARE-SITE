@@ -1,5 +1,6 @@
 import { useParams, Link } from "react-router-dom";
-import { getCredential } from "@/data/credentials";
+import { credentials, getCredential } from "@/data/credentials";
+import PaginateNav from "@/components/PaginateNav";
 import { team } from "@/data/team";
 import { states } from "@/data/states";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -14,6 +15,9 @@ export default function CredentialHub() {
   const cred = getCredential(slug);
   if (!cred) return <div className="p-8">Credential not found.</div>;
   const url = `${ORG_URL}/credentials/${cred.slug}`;
+  const idx = credentials.findIndex((c) => c.slug === slug);
+  const prev = idx > 0 ? { label: credentials[idx - 1].abbreviation, href: `/credentials/${credentials[idx - 1].slug}` } : undefined;
+  const next = idx < credentials.length - 1 ? { label: credentials[idx + 1].abbreviation, href: `/credentials/${credentials[idx + 1].slug}` } : undefined;
   const experts = team.filter((m) => m.credentials.some((c) => c.toLowerCase() === cred.abbreviation.toLowerCase()));
 
   return (
@@ -83,6 +87,7 @@ export default function CredentialHub() {
 
       <FAQBlock faqs={cred.faqs} />
       <SourcesBlock sources={cred.sources} />
+      <PaginateNav prev={prev} next={next} />
 
       <SchemaOrg data={graphSchema([
         credentialSchema({

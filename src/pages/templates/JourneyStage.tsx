@@ -1,6 +1,7 @@
 import { useParams } from "react-router-dom";
-import { getJourney } from "@/data/journeys";
+import { journeys, getJourney } from "@/data/journeys";
 import { getCaseType } from "@/data/caseTypes";
+import PaginateNav from "@/components/PaginateNav";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
@@ -24,6 +25,13 @@ export default function JourneyStage() {
   const stageLabel = STAGE_LABELS[stage] ?? stage;
   const title = `${stageLabel} for ${caseType.name} Cases`;
   const url = `${ORG_URL}/attorneys/${stage}/${caseTypeSlug}`;
+  const idx = journeys.findIndex((x) => x.stage === stage && x.caseTypeSlug === caseTypeSlug);
+  const prev = idx > 0
+    ? { label: `${STAGE_LABELS[journeys[idx - 1].stage] ?? journeys[idx - 1].stage} — ${journeys[idx - 1].caseTypeSlug}`, href: `/attorneys/${journeys[idx - 1].stage}/${journeys[idx - 1].caseTypeSlug}` }
+    : undefined;
+  const next = idx < journeys.length - 1
+    ? { label: `${STAGE_LABELS[journeys[idx + 1].stage] ?? journeys[idx + 1].stage} — ${journeys[idx + 1].caseTypeSlug}`, href: `/attorneys/${journeys[idx + 1].stage}/${journeys[idx + 1].caseTypeSlug}` }
+    : undefined;
 
   return (
     <article className="max-w-4xl mx-auto px-4 py-8">
@@ -68,6 +76,7 @@ export default function JourneyStage() {
 
       <FAQBlock faqs={j.faqs} />
       <SourcesBlock sources={j.sources} />
+      <PaginateNav prev={prev} next={next} />
 
       <SchemaOrg data={graphSchema([
         howToSchema({ name: title, description: j.intro, steps: j.checklist }),

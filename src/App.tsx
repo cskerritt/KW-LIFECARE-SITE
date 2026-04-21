@@ -44,6 +44,7 @@ const ComparisonsHubPage = lazy(() => import("@/pages/hubs/ComparisonsHubPage"))
 const MethodsHubPage = lazy(() => import("@/pages/hubs/MethodsHubPage"));
 const JurisdictionsHubPage = lazy(() => import("@/pages/hubs/JurisdictionsHubPage"));
 const AttorneysHubPage = lazy(() => import("@/pages/hubs/AttorneysHubPage"));
+const Review = lazy(() => import("@/pages/Review"));
 
 function Loading() {
   return (
@@ -89,6 +90,7 @@ export default function App() {
         <Route path="/methods" element={<MethodsHubPage />} />
         <Route path="/jurisdictions" element={<JurisdictionsHubPage />} />
         <Route path="/attorneys" element={<AttorneysHubPage />} />
+        <Route path="/review" element={<Review />} />
 
         {/* New landing-page templates */}
         <Route path="/guides/:slug" element={<PillarGuide />} />

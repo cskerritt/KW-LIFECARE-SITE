@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
-import { getMethod } from "@/data/methods";
+import { methods, getMethod } from "@/data/methods";
+import PaginateNav from "@/components/PaginateNav";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
@@ -12,6 +13,9 @@ export default function MethodologyExplainer() {
   const m = getMethod(slug);
   if (!m) return <div className="p-8">Method not found.</div>;
   const url = `${ORG_URL}/methods/${m.slug}`;
+  const idx = methods.findIndex((x) => x.slug === slug);
+  const prev = idx > 0 ? { label: methods[idx - 1].name, href: `/methods/${methods[idx - 1].slug}` } : undefined;
+  const next = idx < methods.length - 1 ? { label: methods[idx + 1].name, href: `/methods/${methods[idx + 1].slug}` } : undefined;
 
   return (
     <article className="max-w-4xl mx-auto px-4 py-8">
@@ -55,6 +59,7 @@ export default function MethodologyExplainer() {
 
       <FAQBlock faqs={m.faqs} />
       <SourcesBlock sources={m.sources} />
+      <PaginateNav prev={prev} next={next} />
 
       <SchemaOrg data={graphSchema([
         articleSchema({ title: m.name, description: m.summary, url }),
