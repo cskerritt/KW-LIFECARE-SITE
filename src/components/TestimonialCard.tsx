@@ -36,7 +36,11 @@ export default function TestimonialCard({ testimonial }: TestimonialCardProps) {
       {/* Author */}
       <div className="border-t border-neutral-100 pt-4">
         <p className="font-semibold text-navy text-sm">{testimonial.author}</p>
-        <p className="text-neutral-500 text-xs mt-0.5">{testimonial.title}, {testimonial.firm}</p>
+        {(testimonial.title || testimonial.firm) && (
+          <p className="text-neutral-500 text-xs mt-0.5">
+            {[testimonial.title, testimonial.firm].filter(Boolean).join(", ")}
+          </p>
+        )}
       </div>
     </div>
   );
