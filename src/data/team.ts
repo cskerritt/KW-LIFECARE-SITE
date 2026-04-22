@@ -237,6 +237,7 @@ export const team: TeamMember[] = [
     bio: "Zachary Sperling serves as Economics Associate and Expert Liaison, supporting forensic economic analyses and coordinating between the economics team and retaining counsel.",
     specialties: ["Forensic Economics", "Expert Liaison", "Economic Analysis"],
     statesServed: ["NJ", "NY"],
+    imageUrl: "/team/zachary-sperling.jpg",
   },
   {
     slug: "lizette-mendoza",
