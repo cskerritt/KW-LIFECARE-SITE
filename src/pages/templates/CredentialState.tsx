@@ -32,7 +32,7 @@ export default function CredentialState() {
       <h1 className="font-serif text-4xl text-navy mb-4">{cred.abbreviation} in {state.name}</h1>
       <AuthorByline />
       <p className="text-lg text-neutral-700 mb-8">
-        Licensing and practice information for {cred.name} in {state.name}, and KWVRS experts holding the credential who serve {state.name}.
+        Licensing and practice information for {cred.name} in {state.name}, and KW Life Care Planning experts holding the credential who serve {state.name}.
       </p>
 
       <section id="reciprocity" className="mb-6">
@@ -62,9 +62,9 @@ export default function CredentialState() {
         localBusinessSchema(undefined, state.name),
         faqPageSchema(cred.faqs.slice(0, 4), url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Credentials", url: "https://kwvrs.com/credentials" },
-          { name: cred.abbreviation, url: `https://kwvrs.com/credentials/${cred.slug}` },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Credentials", url: "https://kwlifecareplanning.com/credentials" },
+          { name: cred.abbreviation, url: `https://kwlifecareplanning.com/credentials/${cred.slug}` },
           { name: state.name, url },
         ]),
       ])} />

@@ -106,10 +106,10 @@ function TeamSection({
 
 export default function Team() {
   usePageMeta({
-    title: "Our Team | KWVRS - Kincaid Wolstein Vocational & Rehabilitation Services",
+    title: "Our Team | KW Life Care Planning",
     description:
-      "Meet the KWVRS team - doctoral-level vocational evaluators, certified life care planners, forensic economists, occupational therapists, and board-certified physicians serving all 50 states.",
-    canonical: "https://kwvrs.com/team",
+      "Meet the KW Life Care Planning team led by Jesse Wolstein, M.D., M.A., CLCP - board-certified physician and Certified Life Care Planner.",
+    canonical: "https://kwlifecareplanning.com/team",
   });
 
   const leadership = getTeamByRole("leadership");
@@ -140,10 +140,10 @@ export default function Team() {
               Our People
             </p>
             <h1 className="font-serif text-4xl md:text-5xl font-bold leading-tight mb-6">
-              The KWVRS Team
+              The KW Life Care Planning Team
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              Kincaid Wolstein Vocational and Rehabilitation Services is built on a
+              KW Life Care Planning is built on a
               team of credentialed professionals spanning vocational rehabilitation,
               life care planning, forensic economics, and medicine. Our experts are qualified to provide testimony in state and
               federal courts nationwide.
@@ -157,7 +157,7 @@ export default function Team() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <TeamSection
             title="Leadership"
-            description="The executive team guiding KWVRS operations, strategy, and service delivery."
+            description="The executive team guiding KW Life Care Planning operations, strategy, and service delivery."
             members={leadership}
             columns="lg:grid-cols-3"
           />
@@ -171,7 +171,7 @@ export default function Team() {
 
           <TeamSection
             title="Marketing & Business Development"
-            description="Expanding KWVRS's reach and building relationships with law firms nationwide."
+            description="Expanding KW Life Care Planning's reach and building relationships with law firms nationwide."
             members={bizdev}
             columns="lg:grid-cols-4"
           />

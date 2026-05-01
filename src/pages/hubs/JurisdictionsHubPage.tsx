@@ -18,7 +18,7 @@ export default function JurisdictionsHubPage() {
       <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Jurisdictions", url: "/jurisdictions" }]} />
       <h1 className="font-serif text-4xl text-navy mb-4">Jurisdictions</h1>
       <p className="text-lg text-neutral-700 mb-8">
-        State and federal jurisdictions where KWVRS experts practice.
+        State and federal jurisdictions where KW Life Care Planning experts practice.
       </p>
 
       <section className="mb-8">
@@ -42,8 +42,8 @@ export default function JurisdictionsHubPage() {
       </section>
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Jurisdictions", description: "Federal and state jurisdictions KWVRS serves.", url }),
-        breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }, { name: "Jurisdictions", url }]),
+        articleSchema({ title: "Jurisdictions", description: "Federal and state jurisdictions KW Life Care Planning serves.", url }),
+        breadcrumbSchema([{ name: "Home", url: "https://kwlifecareplanning.com/" }, { name: "Jurisdictions", url }]),
       ])} />
     </div>
   );

@@ -121,9 +121,9 @@ export const caseTypes: CaseType[] = [
           "Attendant care needs are determined by functional assessment, typically expressed in hours per day by service type (personal care, homemaking, supervision). Projected costs use published home care rate data for the relevant geographic area.",
       },
       {
-        question: "What services does KWVRS typically provide in SCI matters?",
+        question: "What services does KW Life Care Planning typically provide in SCI matters?",
         answer:
-          "KWVRS typically provides a vocational evaluation, a certified life care plan, and forensic economic analysis quantifying lost earnings, lost earning capacity, and present value of future care and wage loss.",
+          "KW Life Care Planning typically provides a vocational evaluation, a certified life care plan, and forensic economic analysis quantifying lost earnings, lost earning capacity, and present value of future care and wage loss.",
       },
       {
         question: "Does SCI affect worklife expectancy?",

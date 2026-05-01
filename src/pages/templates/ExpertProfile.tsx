@@ -105,8 +105,8 @@ export default function ExpertProfile() {
           imageUrl: m.imageUrl, bio: m.bio,
         }),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Team", url: "https://kwvrs.com/team" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Team", url: "https://kwlifecareplanning.com/team" },
           { name: m.name, url },
         ]),
       ])} />

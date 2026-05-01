@@ -82,9 +82,9 @@ export default function JourneyStage() {
         howToSchema({ name: title, description: j.intro, steps: j.checklist }),
         faqPageSchema(j.faqs, url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Attorneys", url: "https://kwvrs.com/attorneys" },
-          { name: stageLabel, url: `https://kwvrs.com/attorneys/${stage}` },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Attorneys", url: "https://kwlifecareplanning.com/attorneys" },
+          { name: stageLabel, url: `https://kwlifecareplanning.com/attorneys/${stage}` },
           { name: caseType.name, url },
         ]),
       ])} />

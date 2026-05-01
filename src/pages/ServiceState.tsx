@@ -23,13 +23,13 @@ export default function ServiceState() {
 
   usePageMeta({
     title: service && state
-      ? `${service.shortName} in ${state.name} | KWVRS`
-      : "Service | KWVRS",
+      ? `${service.shortName} in ${state.name} | KW Life Care Planning`
+      : "Service | KW Life Care Planning",
     description:
       service && state
-        ? `KWVRS provides ${service.name.toLowerCase()} in ${state.name}. Qualified vocational and rehabilitation expert services for attorneys and insurers across ${state.name}.`
+        ? `KW Life Care Planning provides ${service.name.toLowerCase()} in ${state.name}. Qualified vocational and rehabilitation expert services for attorneys and insurers across ${state.name}.`
         : "",
-    canonical: `https://kwvrs.com/services/${serviceSlug ?? ""}/${stateSlug ?? ""}`,
+    canonical: `https://kwlifecareplanning.com/services/${serviceSlug ?? ""}/${stateSlug ?? ""}`,
   });
 
   if (!service || !state) {
@@ -68,7 +68,7 @@ export default function ServiceState() {
             {service.shortName} in {state.name}
           </h1>
           <p className="text-lg text-neutral-600 max-w-3xl mb-6">
-            KWVRS provides qualified {service.name.toLowerCase()} throughout {state.name}, supporting attorneys, insurers,
+            KW Life Care Planning provides qualified {service.name.toLowerCase()} throughout {state.name}, supporting attorneys, insurers,
             and claimants with expert vocational and rehabilitation analysis.
           </p>
           <div className="flex flex-wrap gap-3">
@@ -195,7 +195,7 @@ export default function ServiceState() {
                   Related Services in {state.name}
                 </h2>
                 <p className="text-neutral-600 mb-5">
-                  KWVRS offers complementary services to support your {state.name} cases.
+                  KW Life Care Planning offers complementary services to support your {state.name} cases.
                 </p>
                 <div className="grid gap-2 sm:grid-cols-2">
                   {relatedServices.map((s) => (

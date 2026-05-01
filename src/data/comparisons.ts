@@ -373,12 +373,12 @@ export const comparisons: Comparison[] = [
     whenUseB:
       "Retain when representing a defendant or insurer.",
     overlap:
-      "The methodology, standards, and credentials are the same on both sides. KWVRS accepts engagements from both plaintiff and defense and applies the same objective methodology regardless of retaining party.",
+      "The methodology, standards, and credentials are the same on both sides. KW Life Care Planning accepts engagements from both plaintiff and defense and applies the same objective methodology regardless of retaining party.",
     faqs: [
       {
         question: "Should I avoid an expert who has primarily worked for the other side?",
         answer:
-          "Not categorically. An expert with balanced experience on both sides is often more credible under cross-examination. KWVRS retains a balanced caseload by policy.",
+          "Not categorically. An expert with balanced experience on both sides is often more credible under cross-examination. KW Life Care Planning retains a balanced caseload by policy.",
       },
       {
         question: "Do plaintiff and defense experts always disagree?",

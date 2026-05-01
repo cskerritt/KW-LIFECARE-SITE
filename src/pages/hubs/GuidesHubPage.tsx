@@ -29,8 +29,8 @@ export default function GuidesHubPage() {
       )}
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Guides", description: "In-depth guides from KWVRS.", url }),
-        breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }, { name: "Guides", url }]),
+        articleSchema({ title: "Guides", description: "In-depth guides from KW Life Care Planning.", url }),
+        breadcrumbSchema([{ name: "Home", url: "https://kwlifecareplanning.com/" }, { name: "Guides", url }]),
       ])} />
     </div>
   );

@@ -16,10 +16,10 @@ const REGION_ORDER = ["northeast", "southeast", "midwest", "west", "territory"];
 
 export default function LocationsHub() {
   usePageMeta({
-    title: "Locations | KWVRS - Serving All 50 States",
+    title: "Locations | KW Life Care Planning - Serving All 50 States",
     description:
-      "KWVRS provides vocational expert services, life care planning, and forensic economics in all 50 states, DC, and U.S. territories. Find your state to learn more.",
-    canonical: "https://kwvrs.com/locations",
+      "KW Life Care Planning provides vocational expert services, life care planning, and forensic economics in all 50 states, DC, and U.S. territories. Find your state to learn more.",
+    canonical: "https://kwlifecareplanning.com/locations",
   });
 
   const stateOnly = states.filter((s) => s.type === "state");
@@ -43,7 +43,7 @@ export default function LocationsHub() {
               Nationwide Coverage
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              KWVRS accepts cases in all 50 states, the District of Columbia, and U.S. territories.
+              KW Life Care Planning accepts cases in all 50 states, the District of Columbia, and U.S. territories.
               Our experts understand jurisdiction-specific rules, labor markets, and court standards
               wherever your case is filed.
             </p>

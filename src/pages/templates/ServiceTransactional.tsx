@@ -90,9 +90,9 @@ export default function ServiceTransactional({ variant }: { variant: Variant }) 
           description: `${s.name} ${LABEL[variant].toLowerCase()} details.`,
         }),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Services", url: "https://kwvrs.com/services" },
-          { name: s.name, url: `https://kwvrs.com/services/${s.slug}` },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Services", url: "https://kwlifecareplanning.com/services" },
+          { name: s.name, url: `https://kwlifecareplanning.com/services/${s.slug}` },
           { name: LABEL[variant], url },
         ]),
       ])} />

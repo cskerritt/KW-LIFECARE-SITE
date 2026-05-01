@@ -837,7 +837,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Who coordinates between the retained experts?",
         answer:
-          "Retaining counsel coordinates, though KWVRS can set up inter-expert communication protocols when engaged for multiple services on the same case.",
+          "Retaining counsel coordinates, though KW Life Care Planning can set up inter-expert communication protocols when engaged for multiple services on the same case.",
       },
     ],
     sources: [

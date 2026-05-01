@@ -1,4 +1,4 @@
-// Client testimonials sourced from kwvrs.com.
+// Client testimonials sourced from kwlifecareplanning.com.
 // Attribution is limited on the public source (most are "Client Comment").
 // Set isPlaceholder: true and use bracketed placeholder text to flag any
 // entries that still need replacement.
@@ -22,16 +22,6 @@ export const testimonials: Testimonial[] = [
     title: "Client Comment",
     firm: "",
     caseType: "Settlement",
-    isPlaceholder: false,
-  },
-  {
-    id: "2",
-    quote:
-      "Matthew Putts testified live in court as a vocational, employability, and earning capacity expert and was outstanding. Dr. Putts stole the show and was voted Best Witness of the proceeding.",
-    author: "Trial Attorney",
-    title: "New Jersey",
-    firm: "",
-    caseType: "Vocational Expert Testimony",
     isPlaceholder: false,
   },
   {

@@ -5,10 +5,10 @@ import ContactCTA from "@/components/ContactCTA";
 
 export default function ServicesHub() {
   usePageMeta({
-    title: "Expert Services | KWVRS - Vocational & Rehabilitation Experts",
+    title: "Expert Services | KW Life Care Planning - Vocational & Rehabilitation Experts",
     description:
-      "KWVRS offers expert services including vocational evaluation, life care planning, forensic economics, and expert witness testimony - serving all states.",
-    canonical: "https://kwvrs.com/services",
+      "KW Life Care Planning offers expert services including vocational evaluation, life care planning, forensic economics, and expert witness testimony - serving all states.",
+    canonical: "https://kwlifecareplanning.com/services",
   });
 
   return (
@@ -24,7 +24,7 @@ export default function ServicesHub() {
               Our Expert Services
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              KWVRS provides vocational, rehabilitation, and forensic expert services to
+              KW Life Care Planning provides vocational, rehabilitation, and forensic expert services to
               attorneys, insurers, and claimants in every U.S. jurisdiction. Each service is
               delivered by credentialed professionals.
             </p>
@@ -37,7 +37,7 @@ export default function ServicesHub() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <img
             src="/images/legal-team-discussion.jpg"
-            alt="KWVRS legal team reviewing case strategy"
+            alt="KW Life Care Planning legal team reviewing case strategy"
             width={1200}
             height={400}
             className="rounded-2xl shadow-xl w-full object-cover max-h-80"

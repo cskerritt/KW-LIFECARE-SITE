@@ -13,11 +13,11 @@ export default function KnowledgeArticle() {
   usePageMeta(
     guide
       ? {
-          title: `${guide.title} | KWVRS Knowledge Center`,
+          title: `${guide.title} | KW Life Care Planning Knowledge Center`,
           description: guide.description,
-          canonical: `https://kwvrs.com/knowledge/${guide.slug}`,
+          canonical: `https://kwlifecareplanning.com/knowledge/${guide.slug}`,
         }
-      : { title: "Knowledge Center | KWVRS", description: "Educational resources from KWVRS", canonical: "https://kwvrs.com/knowledge" }
+      : { title: "Knowledge Center | KW Life Care Planning", description: "Educational resources from KW Life Care Planning", canonical: "https://kwlifecareplanning.com/knowledge" }
   );
 
   if (!guide) {
@@ -36,7 +36,7 @@ export default function KnowledgeArticle() {
       <SchemaOrg data={articleSchema({
         title: guide.title,
         description: guide.description,
-        url: `https://kwvrs.com/knowledge/${guide.slug}`,
+        url: `https://kwlifecareplanning.com/knowledge/${guide.slug}`,
       })} />
       {/* Breadcrumbs */}
       <nav className="bg-neutral-50 border-b border-neutral-200">

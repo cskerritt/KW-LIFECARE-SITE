@@ -147,11 +147,21 @@ const server = createServer(async (req, res) => {
     return;
   }
 
+  // Resolve filePath: if it's a directory, look for an index.html inside it
+  // so prerendered route HTML (dist/about/index.html, dist/services/.../index.html) is served.
+  let resolvedPath = filePath;
+  if (existsSync(resolvedPath) && statSync(resolvedPath).isDirectory()) {
+    const indexInDir = join(resolvedPath, "index.html");
+    if (existsSync(indexInDir) && statSync(indexInDir).isFile()) {
+      resolvedPath = indexInDir;
+    }
+  }
+
   // Try to serve static file
-  if (existsSync(filePath) && statSync(filePath).isFile()) {
-    const ext = extname(filePath);
+  if (existsSync(resolvedPath) && statSync(resolvedPath).isFile()) {
+    const ext = extname(resolvedPath);
     const mime = MIME_TYPES[ext] || "application/octet-stream";
-    const content = readFileSync(filePath);
+    const content = readFileSync(resolvedPath);
 
     // Cache control
     let cacheControl;
@@ -171,7 +181,7 @@ const server = createServer(async (req, res) => {
 
     // Gzip compressible text-based responses
     if (COMPRESSIBLE.has(mime) && acceptsGzip(req)) {
-      const gz = getGzipped(filePath, content);
+      const gz = getGzipped(resolvedPath, content);
       headers["Content-Encoding"] = "gzip";
       headers["Vary"] = "Accept-Encoding";
       res.writeHead(200, headers);
@@ -184,7 +194,7 @@ const server = createServer(async (req, res) => {
     return;
   }
 
-  // SPA fallback - serve index.html
+  // SPA fallback - serve root index.html for client-side routing
   const headers = {
     "Content-Type": "text/html",
     "Cache-Control": "no-cache, no-store, must-revalidate",
@@ -204,5 +214,5 @@ const server = createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`KWVRS server running on port ${PORT}`);
+  console.log(`KW Life Care Planning server running on port ${PORT}`);
 });

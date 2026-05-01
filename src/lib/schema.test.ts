@@ -23,7 +23,7 @@ describe("schema builders", () => {
       imageUrl: "/team/dan-wolstein.jpg",
       bio: "test bio",
     });
-    expect(p["@id"]).toBe("https://kwvrs.com/team/daniel-wolstein#person");
+    expect(p["@id"]).toBe("https://kwlifecareplanning.com/team/daniel-wolstein#person");
     expect((p.worksFor as { "@id": string })["@id"]).toBe(ORG_ID);
     expect((p.hasCredential as unknown[]).length).toBe(2);
   });

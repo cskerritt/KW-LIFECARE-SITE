@@ -5,7 +5,7 @@ import { fileURLToPath } from "url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const SRC_DATA = join(ROOT, "src", "data");
-const BASE = "https://kwvrs.com";
+const BASE = "https://kwlifecareplanning.com";
 
 function extractSlugs(file) {
   const content = readFileSync(join(SRC_DATA, file), "utf-8");
@@ -14,19 +14,11 @@ function extractSlugs(file) {
 
 const states = extractSlugs("states.ts");
 const services = extractSlugs("services.ts");
-const caseTypes = extractSlugs("caseTypes.ts");
-const credentials = extractSlugs("credentials.ts");
-const methods = extractSlugs("methods.ts");
 const team = extractSlugs("team.ts");
-const guides = extractSlugs("guides.ts");
-const comparisons = extractSlugs("comparisons.ts");
 
 const CORE = [
   "/", "/about", "/team", "/contact", "/services", "/locations",
-  "/resources/faq", "/knowledge", "/insights", "/case-studies",
-  "/schedule-consultation", "/privacy", "/terms",
-  "/case-types", "/credentials", "/guides", "/compare", "/methods",
-  "/jurisdictions", "/attorneys",
+  "/resources/faq", "/schedule-consultation", "/privacy", "/terms",
 ];
 
 const urls = new Set();
@@ -39,23 +31,10 @@ services.forEach((s) => {
   urls.add(`/services/${s}/process`);
   urls.add(`/services/${s}/timeline`);
 });
-caseTypes.forEach((c) => {
-  urls.add(`/case-types/${c}`);
-  states.forEach((st) => urls.add(`/case-types/${c}/${st}`));
-  services.forEach((s) => urls.add(`/services/${s}/case/${c}`));
-});
-credentials.forEach((c) => {
-  urls.add(`/credentials/${c}`);
-  states.forEach((st) => urls.add(`/credentials/${c}/${st}`));
-});
-methods.forEach((m) => urls.add(`/methods/${m}`));
 team.forEach((t) => urls.add(`/team/${t}`));
-guides.forEach((g) => urls.add(`/guides/${g}`));
-comparisons.forEach((c) => urls.add(`/compare/${c}`));
-
-// Attorney journey pages: 4 stages × 12 case types
-["considering", "retaining", "preparing-deposition", "trial"].forEach((stage) => {
-  caseTypes.forEach((c) => urls.add(`/attorneys/${stage}/${c}`));
+states.forEach((st) => {
+  urls.add(`/locations/${st}`);
+  services.forEach((s) => urls.add(`/services/${s}/${st}`));
 });
 
 const entries = [...urls]

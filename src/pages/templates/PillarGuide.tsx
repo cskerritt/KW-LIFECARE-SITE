@@ -15,7 +15,7 @@ export default function PillarGuide() {
   const guide = guides.find((g) => g.slug === slug);
   if (!guide) return <div className="p-8">Guide not found.</div>;
 
-  const url = `https://kwvrs.com/guides/${guide.slug}`;
+  const url = `https://kwlifecareplanning.com/guides/${guide.slug}`;
   const tocItems = guide.sections?.map((s) => ({ id: s.id, label: s.heading })) ?? [];
   const idx = guides.findIndex((g) => g.slug === slug);
   const prev = idx > 0 ? { label: guides[idx - 1].title, href: `/guides/${guides[idx - 1].slug}` } : undefined;
@@ -58,8 +58,8 @@ export default function PillarGuide() {
         }),
         faqPageSchema(guide.faqs ?? [], url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Guides", url: "https://kwvrs.com/guides" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Guides", url: "https://kwlifecareplanning.com/guides" },
           { name: guide.title, url },
         ]),
       ])} />

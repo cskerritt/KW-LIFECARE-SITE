@@ -22,10 +22,10 @@ export default function ServicePillar() {
 
   usePageMeta({
     title: service
-      ? `${service.name} | KWVRS - Nationwide Expert Services`
-      : "Service | KWVRS",
+      ? `${service.name} | KW Life Care Planning - Nationwide Expert Services`
+      : "Service | KW Life Care Planning",
     description: service?.description ?? "",
-    canonical: `https://kwvrs.com/services/${serviceSlug ?? ""}`,
+    canonical: `https://kwlifecareplanning.com/services/${serviceSlug ?? ""}`,
   });
 
   if (!service) {
@@ -38,9 +38,9 @@ export default function ServicePillar() {
     <div className="min-h-screen bg-neutral-50">
       <SchemaOrg data={serviceSchema({ slug: service.slug, name: service.name, description: service.description })} />
       <SchemaOrg data={breadcrumbSchema([
-        { name: "Home", url: "https://kwvrs.com/" },
-        { name: "Services", url: "https://kwvrs.com/services" },
-        { name: service.name, url: `https://kwvrs.com/services/${service.slug}` },
+        { name: "Home", url: "https://kwlifecareplanning.com/" },
+        { name: "Services", url: "https://kwlifecareplanning.com/services" },
+        { name: service.name, url: `https://kwlifecareplanning.com/services/${service.slug}` },
       ])} />
       {/* Breadcrumb */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

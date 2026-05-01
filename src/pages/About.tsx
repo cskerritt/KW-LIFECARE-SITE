@@ -7,10 +7,10 @@ import { organizationSchema } from "@/lib/schema";
 
 export default function About() {
   usePageMeta({
-    title: "About KWVRS - Vocational & Rehabilitation Experts",
+    title: "About KW Life Care Planning - Certified Life Care Planners",
     description:
-      "Kincaid Wolstein Vocational and Rehabilitation Services provides vocational evaluations, life care planning, and forensic economic analysis for attorneys nationwide.",
-    canonical: "https://kwvrs.com/about",
+      "KW Life Care Planning produces independent, evidence-based life care plans, pediatric LCPs, catastrophic injury projections, and medical cost projections for attorneys nationwide.",
+    canonical: "https://kwlifecareplanning.com/about",
   });
 
   return (
@@ -24,12 +24,13 @@ export default function About() {
               Who We Are
             </p>
             <h1 className="font-serif text-4xl md:text-5xl font-bold leading-tight mb-6">
-              About KWVRS
+              About KW Life Care Planning
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              Kincaid Wolstein Vocational and Rehabilitation Services provides vocational
-              evaluations, life care planning, forensic economic analysis, and expert witness
-              testimony for attorneys and their clients across all U.S. jurisdictions.
+              KW Life Care Planning is the life care planning division of the Kincaid Wolstein
+              professional services group. The practice produces independent, evidence-based life
+              care plans, medical cost projections, and expert witness testimony for attorneys and
+              their clients across all U.S. jurisdictions.
             </p>
           </div>
         </div>
@@ -41,22 +42,24 @@ export default function About() {
           <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-start">
             <div>
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-6">
-                The Firm
+                The Practice
               </h2>
               <div className="space-y-4 text-neutral-700 leading-relaxed">
                 <p>
-                  KWVRS is a multidisciplinary firm of vocational evaluators, certified life care
-                  planners, forensic economists, occupational therapists, and board-certified
-                  physicians. Opinions are grounded in accepted methodology, peer-reviewed sources,
-                  and documented labor market data.
+                  KW Life Care Planning is a team of certified life care planners (CLCP and CNLCP)
+                  working alongside rehabilitation counselors, registered nurses, occupational
+                  therapists, and forensic economists. Plans are grounded in accepted life care
+                  planning methodology, peer-reviewed clinical sources, and geographic-specific
+                  cost research.
                 </p>
                 <p>
-                  KWVRS accepts plaintiff and defense engagements equally. Opinions follow the
-                  evidence, not the retaining party.
+                  The practice accepts plaintiff and defense engagements equally. Plans document
+                  what the evidence supports, not what the retaining party hopes to see.
                 </p>
                 <p>
-                  Headquartered in Hackensack, NJ with offices in Richmond, VA, KWVRS provides
-                  expert services in all 50 states, the District of Columbia, and U.S. territories.
+                  Headquartered in Hackensack, NJ with an office in Richmond, VA, KW Life Care
+                  Planning provides services in all 50 states, the District of Columbia, and U.S.
+                  territories.
                 </p>
               </div>
             </div>
@@ -64,7 +67,7 @@ export default function About() {
               {/* Photo */}
               <img
                 src="/images/mentor-trainee.jpg"
-                alt="KWVRS professional mentorship and expert guidance"
+                alt="KW Life Care Planning professional consultation"
                 width={800}
                 height={533}
                 className="rounded-xl shadow-lg w-full object-cover"
@@ -74,8 +77,9 @@ export default function About() {
               <div className="bg-navy-dark text-white rounded-xl p-8">
                 <h3 className="font-serif text-xl font-bold mb-3">Our Mission</h3>
                 <p className="text-neutral-300 leading-relaxed">
-                  To provide objective, evidence-based vocational and rehabilitation analysis that
-                  supports courts and parties in reaching informed outcomes.
+                  To document the future of care for individuals living with catastrophic injury or
+                  chronic conditions, with plans that support courts and parties in reaching
+                  informed outcomes.
                 </p>
               </div>
               {/* Values */}
@@ -83,10 +87,10 @@ export default function About() {
                 <h3 className="font-serif text-xl font-bold text-navy mb-4">Core Values</h3>
                 <ul className="space-y-3">
                   {[
-                    { title: "Objectivity", text: "KWVRS accepts plaintiff and defense engagements. Analysis follows the data." },
-                    { title: "Rigor", text: "Accepted methodology, peer-reviewed sources, and Daubert-grounded opinions." },
+                    { title: "Objectivity", text: "Plaintiff and defense engagements accepted. Plans follow the medical evidence." },
+                    { title: "Rigor", text: "Accepted life care planning methodology, peer-reviewed sources, and Daubert-grounded opinions." },
                     { title: "Responsiveness", text: "Documented timelines and clear communication with retaining counsel." },
-                    { title: "Integrity", text: "KWVRS evaluates positions. It does not advocate for them." },
+                    { title: "Integrity", text: "The practice documents the foundation for every recommendation. It does not advocate for outcomes." },
                   ].map((v) => (
                     <li key={v.title} className="flex items-start gap-3">
                       <span className="w-2 h-2 rounded-full bg-teal mt-2 shrink-0" />
@@ -108,10 +112,9 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-serif text-3xl font-bold text-navy mb-4">Leadership</h2>
           <p className="text-neutral-600 max-w-2xl mx-auto mb-8">
-            KWVRS is led by doctoral-level rehabilitation professionals. Dan Wolstein, Ph.D., CRC,
-            ABVE/D served as President of the American Board of Vocational Experts (2023-2025) and
-            leads a team that includes a Chief Medical Director, Chief Operating Officer, and
-            Chief of Vocational Services.
+            KW Life Care Planning is led by Jesse Wolstein, M.D., M.A., CLCP - a board-certified
+            emergency medicine physician and Certified Life Care Planner who develops plans
+            grounded in direct clinical experience and reviews each plan before delivery.
           </p>
           <Link
             to="/team"

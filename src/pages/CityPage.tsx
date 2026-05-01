@@ -35,19 +35,19 @@ export default function CityPage() {
     .slice(0, 6);
 
   usePageMeta({
-    title: `Vocational & Rehabilitation Experts in ${city.name}, ${state.abbreviation} | KWVRS`,
-    description: `KWVRS provides vocational expert services, life care planning, and forensic economic evaluations in ${city.name}, ${state.abbreviation}. Serving attorneys and insurers throughout ${state.name}.`,
-    canonical: `https://kwvrs.com/locations/${stateSlug}/${citySlug}`,
+    title: `Vocational & Rehabilitation Experts in ${city.name}, ${state.abbreviation} | KW Life Care Planning`,
+    description: `KW Life Care Planning provides vocational expert services, life care planning, and forensic economic evaluations in ${city.name}, ${state.abbreviation}. Serving attorneys and insurers throughout ${state.name}.`,
+    canonical: `https://kwlifecareplanning.com/locations/${stateSlug}/${citySlug}`,
   });
 
   return (
     <div className="min-h-screen bg-neutral-50">
       <SchemaOrg data={localBusinessSchema(city.name, state.name)} />
       <SchemaOrg data={breadcrumbSchema([
-        { name: "Home", url: "https://kwvrs.com/" },
-        { name: "Locations", url: "https://kwvrs.com/locations" },
-        { name: state.name, url: `https://kwvrs.com/locations/${state.slug}` },
-        { name: city.name, url: `https://kwvrs.com/locations/${state.slug}/${city.slug}` },
+        { name: "Home", url: "https://kwlifecareplanning.com/" },
+        { name: "Locations", url: "https://kwlifecareplanning.com/locations" },
+        { name: state.name, url: `https://kwlifecareplanning.com/locations/${state.slug}` },
+        { name: city.name, url: `https://kwlifecareplanning.com/locations/${state.slug}/${city.slug}` },
       ])} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <BreadcrumbNav

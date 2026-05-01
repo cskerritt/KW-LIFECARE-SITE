@@ -36,7 +36,7 @@ export default function CaseTypeState() {
       </h1>
       <AuthorByline />
       <p className="text-lg text-neutral-700 mb-8">
-        KWVRS provides {caseType.name.toLowerCase()} vocational, life care planning, and forensic economic analysis for attorneys handling cases in {state.name}.
+        KW Life Care Planning provides {caseType.name.toLowerCase()} vocational, life care planning, and forensic economic analysis for attorneys handling cases in {state.name}.
       </p>
 
       <section id="overview" className="mb-6">
@@ -46,7 +46,7 @@ export default function CaseTypeState() {
       <section id="jurisdictional-notes" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">{state.name} jurisdictional notes</h2>
         <p className="text-neutral-700">
-          Matters involving {caseType.name.toLowerCase()} in {state.name} are typically venued in state trial courts, with expert testimony governed by the state's applicable evidentiary standard. KWVRS experts have testified in {state.name} and are familiar with local procedural requirements.
+          Matters involving {caseType.name.toLowerCase()} in {state.name} are typically venued in state trial courts, with expert testimony governed by the state's applicable evidentiary standard. KW Life Care Planning experts have testified in {state.name} and are familiar with local procedural requirements.
         </p>
       </section>
 
@@ -77,9 +77,9 @@ export default function CaseTypeState() {
         localBusinessSchema(undefined, state.name),
         faqPageSchema(localizedFaqs, url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Case Types", url: "https://kwvrs.com/case-types" },
-          { name: caseType.name, url: `https://kwvrs.com/case-types/${caseType.slug}` },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Case Types", url: "https://kwlifecareplanning.com/case-types" },
+          { name: caseType.name, url: `https://kwlifecareplanning.com/case-types/${caseType.slug}` },
           { name: state.name, url },
         ]),
       ])} />

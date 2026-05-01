@@ -11,7 +11,7 @@ export default function MethodsHubPage() {
       <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Methods", url: "/methods" }]} />
       <h1 className="font-serif text-4xl text-navy mb-4">Methods</h1>
       <p className="text-lg text-neutral-700 mb-8">
-        Methodologies KWVRS experts use in vocational, life care planning, and forensic economic analysis.
+        Methodologies KW Life Care Planning experts use in vocational, life care planning, and forensic economic analysis.
       </p>
       <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {methods.map((m) => (
@@ -25,8 +25,8 @@ export default function MethodsHubPage() {
       </ul>
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Methods", description: "KWVRS methodologies.", url }),
-        breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }, { name: "Methods", url }]),
+        articleSchema({ title: "Methods", description: "KW Life Care Planning methodologies.", url }),
+        breadcrumbSchema([{ name: "Home", url: "https://kwlifecareplanning.com/" }, { name: "Methods", url }]),
       ])} />
     </div>
   );

@@ -75,7 +75,7 @@ export default function CaseTypeHub() {
 
       {relevantExperts.length > 0 && (
         <section id="experts" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">KWVRS experts</h2>
+          <h2 className="font-serif text-2xl text-navy mb-2">KW Life Care Planning experts</h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {relevantExperts.map((m) => (
               <li key={m.slug}>
@@ -109,8 +109,8 @@ export default function CaseTypeHub() {
         articleSchema({ title: caseType.name, description: caseType.summary, url }),
         faqPageSchema(caseType.faqs, url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Case Types", url: "https://kwvrs.com/case-types" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Case Types", url: "https://kwlifecareplanning.com/case-types" },
           { name: caseType.name, url },
         ]),
       ])} />

@@ -5,19 +5,16 @@ import MobileNav from "./MobileNav";
 
 const serviceLinks = [
   { name: "All Services", href: "/services" },
-  { name: "Vocational Expert", href: "/services/vocational-expert" },
   { name: "Life Care Planning", href: "/services/life-care-planning" },
-  { name: "Forensic Economics", href: "/services/forensic-economics" },
-  { name: "Household Services", href: "/services/loss-of-household-services" },
-  { name: "Matrimonial", href: "/services/matrimonial" },
-  { name: "Standard of Care", href: "/services/standard-of-care" },
+  { name: "Pediatric LCP", href: "/services/pediatric-life-care-planning" },
+  { name: "Catastrophic Injury", href: "/services/catastrophic-injury-planning" },
+  { name: "Medical Cost Projection", href: "/services/medical-cost-projection" },
+  { name: "Workers' Comp LCP", href: "/services/workers-compensation-lcp" },
+  { name: "Plan Update / Review", href: "/services/plan-update-and-review" },
   { name: "Expert Testimony", href: "/services/expert-witness-testimony" },
 ];
 
 const resourceLinks = [
-  { name: "Knowledge Center", href: "/knowledge" },
-  { name: "Insights", href: "/insights" },
-  { name: "Case Studies", href: "/case-studies" },
   { name: "FAQ", href: "/resources/faq" },
 ];
 
@@ -110,7 +107,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center">
-            <img src="/images/logo.svg" alt="Kincaid Wolstein Vocational and Rehabilitation Services" className="h-10 brightness-0 invert" />
+            <img src="/images/logo.svg" alt="KW Life Care Planning" className="h-10 brightness-0 invert" />
+            <span className="ml-3 hidden sm:inline font-serif text-base text-white/90">KW Life Care Planning</span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-6">

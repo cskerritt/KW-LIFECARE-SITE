@@ -18,7 +18,7 @@ export default function AttorneysHubPage() {
       <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Attorneys", url: "/attorneys" }]} />
       <h1 className="font-serif text-4xl text-navy mb-4">Resources for Attorneys</h1>
       <p className="text-lg text-neutral-700 mb-8">
-        Stage-by-stage guides for retaining, preparing, and using KWVRS experts across each major case type.
+        Stage-by-stage guides for retaining, preparing, and using KW Life Care Planning experts across each major case type.
       </p>
 
       {STAGES.map((stage) => (
@@ -37,8 +37,8 @@ export default function AttorneysHubPage() {
       ))}
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Resources for Attorneys", description: "Stage-by-stage guides for retaining KWVRS experts.", url }),
-        breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }, { name: "Attorneys", url }]),
+        articleSchema({ title: "Resources for Attorneys", description: "Stage-by-stage guides for retaining KW Life Care Planning experts.", url }),
+        breadcrumbSchema([{ name: "Home", url: "https://kwlifecareplanning.com/" }, { name: "Attorneys", url }]),
       ])} />
     </div>
   );

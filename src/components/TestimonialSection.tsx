@@ -17,7 +17,7 @@ export default function TestimonialSection({ indices = [0, 1, 2] }: TestimonialS
             What Attorneys Say
           </h2>
           <p className="text-neutral-600 max-w-2xl mx-auto">
-            Kincaid Wolstein Vocational and Rehabilitation Services works with plaintiff and defense
+            KW Life Care Planning works with plaintiff and defense
             attorneys. Our experts deliver objective analysis - the opinion follows the evidence,
             not the retaining party.
           </p>

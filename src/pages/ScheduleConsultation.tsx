@@ -95,10 +95,10 @@ export default function ScheduleConsultation() {
   }
 
   usePageMeta({
-    title: "Schedule a Consultation | KWVRS",
+    title: "Schedule a Consultation | KW Life Care Planning",
     description:
-      "Contact Kincaid Wolstein Vocational and Rehabilitation Services to discuss your case and schedule a consultation with a vocational, life care planning, or forensic economics expert.",
-    canonical: "https://kwvrs.com/schedule-consultation",
+      "Contact KW Life Care Planning to discuss your case and schedule a consultation with a vocational, life care planning, or forensic economics expert.",
+    canonical: "https://kwlifecareplanning.com/schedule-consultation",
   });
 
   return (
@@ -189,7 +189,7 @@ export default function ScheduleConsultation() {
                 )}
                 {status === "error" && (
                   <div className="rounded-lg bg-red-50 border border-red-200 text-red-700 px-4 py-3 text-sm font-medium">
-                    Something went wrong. Please try again or contact us directly at info@kwvrs.com.
+                    Something went wrong. Please try again or contact us directly at info@kwlifecareplanning.com.
                   </div>
                 )}
 
@@ -382,8 +382,8 @@ export default function ScheduleConsultation() {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Mail className="w-4 h-4 text-teal shrink-0" />
-                  <a href="mailto:info@kwvrs.com" className="hover:text-teal transition-colors">
-                    info@kwvrs.com
+                  <a href="mailto:info@kwlifecareplanning.com" className="hover:text-teal transition-colors">
+                    info@kwlifecareplanning.com
                   </a>
                 </li>
               </ul>

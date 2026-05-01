@@ -5,10 +5,10 @@ import { knowledgeGuides } from "@/data/knowledge";
 
 export default function KnowledgeHub() {
   usePageMeta({
-    title: "Knowledge Center | KWVRS",
+    title: "Knowledge Center | KW Life Care Planning",
     description:
       "In-depth guides on vocational rehabilitation, life care planning, forensic economics, and expert witness testimony - written for attorneys and other legal professionals.",
-    canonical: "https://kwvrs.com/knowledge",
+    canonical: "https://kwlifecareplanning.com/knowledge",
   });
 
   return (
@@ -84,7 +84,7 @@ export default function KnowledgeHub() {
             <h3 className="font-serif text-2xl font-bold mb-2">Questions About Your Case?</h3>
             <p className="text-neutral-300 mb-6">
               The guides here provide general educational background. For analysis specific to your
-              matter, contact our team to discuss how KWVRS can assist.
+              matter, contact our team to discuss how KW Life Care Planning can assist.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link

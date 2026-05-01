@@ -11,7 +11,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const BASE_URL = "https://kwvrs.com";
+const BASE_URL = "https://kwlifecareplanning.com";
 const OUTPUT_PATH = path.join(__dirname, "../public/sitemap.xml");
 const CITIES_DIR = path.join(__dirname, "../src/data/cities");
 
@@ -31,23 +31,22 @@ const STATE_SLUGS = [
 ];
 
 const SERVICE_SLUGS = [
-  "vocational-expert",
   "life-care-planning",
-  "forensic-economics",
-  "loss-of-household-services",
-  "occupational-therapy",
-  "matrimonial",
-  "standard-of-care",
+  "pediatric-life-care-planning",
+  "catastrophic-injury-planning",
+  "medical-cost-projection",
+  "workers-compensation-lcp",
+  "plan-update-and-review",
   "expert-witness-testimony",
+  "forensic-economics",
 ];
 
 const SERVICE_SLUGS_FOR_STATES = [
-  "vocational-expert",
   "life-care-planning",
-  "forensic-economics",
-  "loss-of-household-services",
-  "occupational-therapy",
-  "matrimonial",
+  "pediatric-life-care-planning",
+  "catastrophic-injury-planning",
+  "medical-cost-projection",
+  "workers-compensation-lcp",
 ];
 
 const CORE_PAGES = ["/", "/about", "/team", "/contact", "/services", "/locations", "/resources/faq"];

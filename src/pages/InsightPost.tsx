@@ -29,11 +29,11 @@ export default function InsightPost() {
   usePageMeta(
     post
       ? {
-          title: `${post.title} | KWVRS Insights`,
+          title: `${post.title} | KW Life Care Planning Insights`,
           description: post.excerpt,
-          canonical: `https://kwvrs.com/insights/${post.slug}`,
+          canonical: `https://kwlifecareplanning.com/insights/${post.slug}`,
         }
-      : { title: "Insights | KWVRS", description: "Insights and articles from KWVRS", canonical: "https://kwvrs.com/insights" }
+      : { title: "Insights | KW Life Care Planning", description: "Insights and articles from KW Life Care Planning", canonical: "https://kwlifecareplanning.com/insights" }
   );
 
   if (!post) {
@@ -45,7 +45,7 @@ export default function InsightPost() {
       <SchemaOrg data={blogPostingSchema({
         title: post.title,
         description: post.excerpt,
-        url: `https://kwvrs.com/insights/${post.slug}`,
+        url: `https://kwlifecareplanning.com/insights/${post.slug}`,
         datePublished: post.publishedDate,
       })} />
       {/* Breadcrumbs */}

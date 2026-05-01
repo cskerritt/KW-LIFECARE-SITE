@@ -33,7 +33,7 @@ function urlEntry(loc: string, priority?: string, changefreq?: string): string {
   return lines.join("\n");
 }
 
-export function generateSitemap(baseUrl: string = "https://kwvrs.com"): string {
+export function generateSitemap(baseUrl: string = "https://kwlifecareplanning.com"): string {
   const entries: string[] = [];
 
   // Core pages

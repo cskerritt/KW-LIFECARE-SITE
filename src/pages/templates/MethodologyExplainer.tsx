@@ -66,8 +66,8 @@ export default function MethodologyExplainer() {
         howToSchema({ name: m.name, description: m.summary, steps: m.steps }),
         faqPageSchema(m.faqs, url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Methods", url: "https://kwvrs.com/methods" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Methods", url: "https://kwlifecareplanning.com/methods" },
           { name: m.name, url },
         ]),
       ])} />

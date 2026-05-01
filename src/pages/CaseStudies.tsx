@@ -7,7 +7,7 @@ const caseTypes = [
   {
     title: "Personal Injury",
     description:
-      "In personal injury cases, KWVRS provides vocational evaluation, earning capacity analysis, life care planning, and forensic economics testimony. Our evaluators assess the full vocational impact of the plaintiff's injuries - what occupations they can no longer perform, what occupations remain available, and the wage differential between pre-injury and post-injury earning capacity.",
+      "In personal injury cases, KW Life Care Planning provides vocational evaluation, earning capacity analysis, life care planning, and forensic economics testimony. Our evaluators assess the full vocational impact of the plaintiff's injuries - what occupations they can no longer perform, what occupations remain available, and the wage differential between pre-injury and post-injury earning capacity.",
     services: [
       "Vocational evaluation and earning capacity analysis",
       "Life care plan development for catastrophic injuries",
@@ -18,7 +18,7 @@ const caseTypes = [
   {
     title: "Medical Malpractice",
     description:
-      "Medical malpractice cases often involve complex, long-term damages. KWVRS works with plaintiff and defense counsel to evaluate the vocational and economic consequences of alleged malpractice - including life care planning for ongoing medical needs, assessment of lost earning capacity resulting from the alleged negligence, and forensic economics analysis to project and present-value those costs and losses.",
+      "Medical malpractice cases often involve complex, long-term damages. KW Life Care Planning works with plaintiff and defense counsel to evaluate the vocational and economic consequences of alleged malpractice - including life care planning for ongoing medical needs, assessment of lost earning capacity resulting from the alleged negligence, and forensic economics analysis to project and present-value those costs and losses.",
     services: [
       "Life care planning for ongoing and future medical needs",
       "Vocational evaluation where the malpractice affected work capacity",
@@ -29,7 +29,7 @@ const caseTypes = [
   {
     title: "Workers' Compensation",
     description:
-      "Workers' compensation matters frequently require vocational evaluation to determine whether an injured worker can return to their prior job, perform modified duty, or transition to alternative occupations. KWVRS provides transferable skills analysis, labor market surveys, and earning capacity opinions that comply with the standards applicable in the relevant jurisdiction's workers' compensation system.",
+      "Workers' compensation matters frequently require vocational evaluation to determine whether an injured worker can return to their prior job, perform modified duty, or transition to alternative occupations. KW Life Care Planning provides transferable skills analysis, labor market surveys, and earning capacity opinions that comply with the standards applicable in the relevant jurisdiction's workers' compensation system.",
     services: [
       "Return-to-work assessment and transferable skills analysis",
       "Labor market surveys for alternative occupations",
@@ -40,7 +40,7 @@ const caseTypes = [
   {
     title: "Wrongful Death",
     description:
-      "Wrongful death damages analysis requires projecting the decedent's economic contributions to surviving family members over a projected working lifetime. KWVRS provides complete forensic economics analysis including lost earnings projections, household services valuation, personal consumption deductions, fringe benefits analysis, and present-value calculations - together with vocational background analysis establishing the decedent's pre-death earning trajectory.",
+      "Wrongful death damages analysis requires projecting the decedent's economic contributions to surviving family members over a projected working lifetime. KW Life Care Planning provides complete forensic economics analysis including lost earnings projections, household services valuation, personal consumption deductions, fringe benefits analysis, and present-value calculations - together with vocational background analysis establishing the decedent's pre-death earning trajectory.",
     services: [
       "Lost earnings projections based on decedent's work history and prospects",
       "Household services valuation",
@@ -51,7 +51,7 @@ const caseTypes = [
   {
     title: "Matrimonial",
     description:
-      "In divorce and family law proceedings, KWVRS provides vocational evaluation of parties who are unemployed or allegedly underemployed, earning capacity opinions for income imputation purposes, and forensic economics analysis relevant to equitable distribution or support calculations. Evaluations address the party's educational background, work history, functional capacity, and current labor market conditions.",
+      "In divorce and family law proceedings, KW Life Care Planning provides vocational evaluation of parties who are unemployed or allegedly underemployed, earning capacity opinions for income imputation purposes, and forensic economics analysis relevant to equitable distribution or support calculations. Evaluations address the party's educational background, work history, functional capacity, and current labor market conditions.",
     services: [
       "Earning capacity evaluation for voluntary unemployment or underemployment",
       "Income imputation analysis for support proceedings",
@@ -62,7 +62,7 @@ const caseTypes = [
   {
     title: "Wrongful Termination",
     description:
-      "Wrongful termination and employment discrimination cases require analysis of the plaintiff's lost earnings from the date of termination forward, as well as an assessment of the plaintiff's mitigation efforts and remaining earning capacity. KWVRS evaluates the plaintiff's vocational assets, the labor market for their occupational profile, and the realistic trajectory of re-employment, providing a grounded economic damages analysis.",
+      "Wrongful termination and employment discrimination cases require analysis of the plaintiff's lost earnings from the date of termination forward, as well as an assessment of the plaintiff's mitigation efforts and remaining earning capacity. KW Life Care Planning evaluates the plaintiff's vocational assets, the labor market for their occupational profile, and the realistic trajectory of re-employment, providing a grounded economic damages analysis.",
     services: [
       "Lost wages and benefits analysis from date of termination",
       "Mitigation analysis - what the plaintiff could and did earn afterward",
@@ -74,10 +74,10 @@ const caseTypes = [
 
 export default function CaseStudies() {
   usePageMeta({
-    title: "Case Types | KWVRS",
+    title: "Case Types | KW Life Care Planning",
     description:
-      "Kincaid Wolstein Vocational and Rehabilitation Services provides vocational, life care planning, and forensic economics expertise across a broad range of litigation matters.",
-    canonical: "https://kwvrs.com/case-studies",
+      "KW Life Care Planning provides vocational, life care planning, and forensic economics expertise across a broad range of litigation matters.",
+    canonical: "https://kwlifecareplanning.com/case-studies",
   });
 
   return (
@@ -93,7 +93,7 @@ export default function CaseStudies() {
               Case Types
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              Kincaid Wolstein Vocational and Rehabilitation Services supports both plaintiff and
+              KW Life Care Planning supports both plaintiff and
               defense counsel across a wide range of litigation matters. Below is an overview of
               the primary case types we handle and the specific services we provide in each context.
             </p>

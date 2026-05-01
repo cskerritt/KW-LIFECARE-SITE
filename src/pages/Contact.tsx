@@ -39,10 +39,10 @@ export default function Contact() {
   }
 
   usePageMeta({
-    title: "Contact Us | KWVRS",
+    title: "Contact Us | KW Life Care Planning",
     description:
-      "Contact KWVRS to discuss vocational expert services, life care planning, forensic economics, or expert witness testimony for your case. Offices in NJ and VA.",
-    canonical: "https://kwvrs.com/contact",
+      "Contact KW Life Care Planning to discuss life care plans, medical cost projections, plan reviews, or expert witness testimony. Offices in NJ and VA.",
+    canonical: "https://kwlifecareplanning.com/contact",
   });
 
   return (
@@ -56,11 +56,12 @@ export default function Contact() {
               Get in Touch
             </p>
             <h1 className="font-serif text-4xl md:text-5xl font-bold leading-tight mb-6">
-              Contact KWVRS
+              Contact KW Life Care Planning
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              Ready to discuss your case? Our team responds quickly to inquiries from attorneys,
-              insurers, and claimants seeking vocational and rehabilitation expert services.
+              Ready to discuss your case? The team responds quickly to inquiries from attorneys
+              and insurers seeking life care plans, medical cost projections, plan reviews, and
+              expert witness testimony.
             </p>
           </div>
         </div>
@@ -107,8 +108,8 @@ export default function Contact() {
                   </li>
                   <li className="flex items-center gap-3 text-neutral-700">
                     <Mail className="w-5 h-5 text-teal shrink-0" />
-                    <a href="mailto:info@kwvrs.com" className="hover:text-teal transition-colors">
-                      info@kwvrs.com
+                    <a href="mailto:info@kwlifecareplanning.com" className="hover:text-teal transition-colors">
+                      info@kwlifecareplanning.com
                     </a>
                   </li>
                 </ul>
@@ -169,7 +170,7 @@ export default function Contact() {
                 )}
                 {status === "error" && (
                   <div className="rounded-lg bg-red-50 border border-red-200 text-red-700 px-4 py-3 text-sm font-medium">
-                    Something went wrong. Please try again or contact us directly at info@kwvrs.com.
+                    Something went wrong. Please try again or contact us directly at info@kwlifecareplanning.com.
                   </div>
                 )}
 
@@ -245,11 +246,12 @@ export default function Contact() {
                   >
                     <option value="" disabled>Select a case type</option>
                     <option>Personal Injury</option>
-                    <option>Workers' Compensation</option>
                     <option>Medical Malpractice</option>
+                    <option>Birth Injury / Pediatric</option>
+                    <option>Traumatic Brain Injury</option>
+                    <option>Spinal Cord Injury</option>
+                    <option>Workers' Compensation</option>
                     <option>Wrongful Death</option>
-                    <option>Wrongful Termination</option>
-                    <option>Matrimonial / Family Law</option>
                     <option>Long Term Disability</option>
                     <option>Other</option>
                   </select>

@@ -12,7 +12,7 @@ export default function Comparison() {
   const { slug = "" } = useParams();
   const c = comparisons.find((x) => x.slug === slug);
   if (!c) return <div className="p-8">Comparison not found.</div>;
-  const url = `https://kwvrs.com/compare/${c.slug}`;
+  const url = `https://kwlifecareplanning.com/compare/${c.slug}`;
   const idx = comparisons.findIndex((x) => x.slug === slug);
   const prev = idx > 0 ? { label: comparisons[idx - 1].title, href: `/compare/${comparisons[idx - 1].slug}` } : undefined;
   const next = idx < comparisons.length - 1 ? { label: comparisons[idx + 1].title, href: `/compare/${comparisons[idx + 1].slug}` } : undefined;
@@ -78,8 +78,8 @@ export default function Comparison() {
         articleSchema({ title: c.title, description: c.overlap, url, dateModified: c.dateModified, authorSlug: c.authorSlug }),
         faqPageSchema(c.faqs, url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Compare", url: "https://kwvrs.com/compare" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Compare", url: "https://kwlifecareplanning.com/compare" },
           { name: c.title, url },
         ]),
       ])} />

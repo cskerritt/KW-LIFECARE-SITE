@@ -1,4 +1,4 @@
-# KWVRS robots.txt
+# KW Life Care Planning robots.txt
 # Explicit per-agent policy. AI training, search grounding, and
 # live-fetch bots are all allowed.
 
@@ -49,4 +49,4 @@ Allow: /
 
 # IndexNow key file: /bff179733706429ca64477d1bfed2630.txt
 
-Sitemap: https://kwvrs.com/sitemap.xml
+Sitemap: https://kwlifecareplanning.com/sitemap.xml

@@ -11,7 +11,7 @@ export default function CaseTypesHubPage() {
       <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Case Types", url: "/case-types" }]} />
       <h1 className="font-serif text-4xl text-navy mb-4">Case Types</h1>
       <p className="text-lg text-neutral-700 mb-8">
-        KWVRS provides vocational, life care planning, and forensic economic analysis across the most common case types in civil litigation.
+        KW Life Care Planning provides vocational, life care planning, and forensic economic analysis across the most common case types in civil litigation.
       </p>
       <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {caseTypes.map((c) => (
@@ -25,9 +25,9 @@ export default function CaseTypesHubPage() {
       </ul>
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Case Types", description: "Directory of case types KWVRS experts support.", url }),
+        articleSchema({ title: "Case Types", description: "Directory of case types KW Life Care Planning experts support.", url }),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
           { name: "Case Types", url },
         ]),
       ])} />

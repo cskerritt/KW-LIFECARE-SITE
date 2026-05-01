@@ -21,10 +21,10 @@ const categoryColors: Record<string, string> = {
 
 export default function InsightsHub() {
   usePageMeta({
-    title: "Insights | KWVRS",
+    title: "Insights | KW Life Care Planning",
     description:
-      "Articles on vocational rehabilitation, forensic economics, life care planning, and expert witness standards - from the practitioners at Kincaid Wolstein Vocational and Rehabilitation Services.",
-    canonical: "https://kwvrs.com/insights",
+      "Articles on vocational rehabilitation, forensic economics, life care planning, and expert witness standards - from the practitioners at KW Life Care Planning.",
+    canonical: "https://kwlifecareplanning.com/insights",
   });
 
   const [activeCategory, setActiveCategory] = useState("All");

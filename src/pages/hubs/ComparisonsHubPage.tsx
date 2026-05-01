@@ -28,8 +28,8 @@ export default function ComparisonsHubPage() {
       )}
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Comparisons", description: "KWVRS expert discipline comparisons.", url }),
-        breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }, { name: "Compare", url }]),
+        articleSchema({ title: "Comparisons", description: "KW Life Care Planning expert discipline comparisons.", url }),
+        breadcrumbSchema([{ name: "Home", url: "https://kwlifecareplanning.com/" }, { name: "Compare", url }]),
       ])} />
     </div>
   );

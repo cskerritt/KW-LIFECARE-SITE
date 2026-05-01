@@ -60,7 +60,7 @@ export default function CredentialHub() {
 
       {experts.length > 0 && (
         <section id="experts" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">KWVRS experts holding {cred.abbreviation}</h2>
+          <h2 className="font-serif text-2xl text-navy mb-2">KW Life Care Planning experts holding {cred.abbreviation}</h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {experts.map((m) => (
               <li key={m.slug}>
@@ -96,8 +96,8 @@ export default function CredentialHub() {
         }),
         faqPageSchema(cred.faqs, url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Credentials", url: "https://kwvrs.com/credentials" },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Credentials", url: "https://kwlifecareplanning.com/credentials" },
           { name: cred.abbreviation, url },
         ]),
       ])} />

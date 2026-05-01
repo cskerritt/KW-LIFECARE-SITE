@@ -1,10 +1,10 @@
-export const ORG_NAME = "Kincaid Wolstein Vocational and Rehabilitation Services";
-export const ORG_URL = "https://kwvrs.com";
+export const ORG_NAME = "KW Life Care Planning";
+export const ORG_URL = "https://kwlifecareplanning.com";
 export const ORG_PHONE = "+1-201-343-0700";
 export const ORG_CITY = "Hackensack";
 export const ORG_STATE = "NJ";
 export const ORG_COUNTRY = "US";
-export const ORG_LOGO = "https://kwvrs.com/kwvrs-logo.png";
+export const ORG_LOGO = "https://kwlifecareplanning.com/kwlifecare-logo.png";
 
 export const ORG_ID = `${ORG_URL}/#org`;
 export const WEBSITE_ID = `${ORG_URL}/#website`;
@@ -34,11 +34,13 @@ export function organizationSchema(): JsonLd {
       areaServed: "US",
       availableLanguage: "en",
     },
-    sameAs: ["https://kweconomics.com"],
+    sameAs: ["https://kwvrs.com", "https://kweconomics.com"],
     knowsAbout: [
-      "Vocational Expert Services",
       "Life Care Planning",
-      "Forensic Economic Evaluations",
+      "Pediatric Life Care Planning",
+      "Catastrophic Injury Cost Projection",
+      "Medical Cost Projection",
+      "Future Medical Care",
       "Expert Witness Testimony",
     ],
   };

@@ -9,22 +9,22 @@ const FAQS = [
   {
     question: "What is a vocational expert and what do they do?",
     answer:
-      "A vocational expert (VE) is a credentialed professional who evaluates an individual's ability to work, earn wages, and sustain employment given their education, training, experience, and any medical restrictions. In litigation, vocational experts provide opinions on employability, earning capacity, and labor market conditions. KWVRS vocational experts hold credentials such as CRC, CVE, and ABVE/D.",
+      "A vocational expert (VE) is a credentialed professional who evaluates an individual's ability to work, earn wages, and sustain employment given their education, training, experience, and any medical restrictions. In litigation, vocational experts provide opinions on employability, earning capacity, and labor market conditions. KW Life Care Planning vocational experts hold credentials such as CRC, CVE, and ABVE/D.",
   },
   {
-    question: "What types of cases does KWVRS accept?",
+    question: "What types of cases does KW Life Care Planning accept?",
     answer:
-      "KWVRS accepts cases across a wide range of practice areas, including personal injury, workers' compensation, medical malpractice, wrongful death, wrongful termination, long-term disability, and matrimonial/family law. We represent both plaintiff and defense, and our opinions are based solely on the evidence.",
+      "KW Life Care Planning accepts cases across a wide range of practice areas, including personal injury, workers' compensation, medical malpractice, wrongful death, wrongful termination, long-term disability, and matrimonial/family law. We represent both plaintiff and defense, and our opinions are based solely on the evidence.",
   },
   {
     question: "What is a life care plan?",
     answer:
-      "A life care plan is an individualized, evidence-based document that projects the future medical and non-medical care needs of a person with a catastrophic injury or chronic condition. It details the cost of all recommended care across the claimant's remaining life expectancy and is typically used to calculate future damages in litigation. KWVRS's certified life care planners (CLCPs) prepare plans that comply with IARP and IALMCP standards.",
+      "A life care plan is an individualized, evidence-based document that projects the future medical and non-medical care needs of a person with a catastrophic injury or chronic condition. It details the cost of all recommended care across the claimant's remaining life expectancy and is typically used to calculate future damages in litigation. KW Life Care Planning's certified life care planners (CLCPs) prepare plans that comply with IARP and IALMCP standards.",
   },
   {
     question: "What is forensic economic analysis?",
     answer:
-      "Forensic economic analysis quantifies the economic damages resulting from injury or death. This includes lost earnings, lost earning capacity, lost household services, and fringe benefits - all calculated in present value. KWVRS's affiliated forensic economists at kweconomics.com provide these analyses for personal injury, wrongful death, and wrongful termination cases.",
+      "Forensic economic analysis quantifies the economic damages resulting from injury or death. This includes lost earnings, lost earning capacity, lost household services, and fringe benefits - all calculated in present value. KW Life Care Planning's affiliated forensic economists at kweconomics.com provide these analyses for personal injury, wrongful death, and wrongful termination cases.",
   },
   {
     question: "How is an earning capacity evaluation different from a wage loss calculation?",
@@ -32,14 +32,14 @@ const FAQS = [
       "Wage loss is a forensic economic calculation - the difference between what someone earned pre-injury and what they now earn or are expected to earn. Earning capacity evaluation is a vocational determination - it establishes what an injured person is vocationally capable of earning, given their transferable skills, labor market conditions, and medical restrictions. Both are typically needed in catastrophic injury cases.",
   },
   {
-    question: "Are KWVRS experts qualified to testify in federal court?",
+    question: "Are KW Life Care Planning experts qualified to testify in federal court?",
     answer:
-      "Yes. KWVRS experts hold nationally recognized certifications and have provided testimony in state and federal courts throughout the country. Our vocational experts are prepared to withstand Daubert scrutiny and cross-examination on methodology, data sources, and professional standards.",
+      "Yes. KW Life Care Planning experts hold nationally recognized certifications and have provided testimony in state and federal courts throughout the country. Our vocational experts are prepared to withstand Daubert scrutiny and cross-examination on methodology, data sources, and professional standards.",
   },
   {
-    question: "Does KWVRS work in all 50 states?",
+    question: "Does KW Life Care Planning work in all 50 states?",
     answer:
-      "Yes. KWVRS accepts cases in all 50 states, the District of Columbia, and U.S. territories. Our experts are familiar with jurisdiction-specific vocational rehabilitation agency frameworks, court rules regarding expert testimony, and local labor market conditions.",
+      "Yes. KW Life Care Planning accepts cases in all 50 states, the District of Columbia, and U.S. territories. Our experts are familiar with jurisdiction-specific vocational rehabilitation agency frameworks, court rules regarding expert testimony, and local labor market conditions.",
   },
   {
     question: "How long does it take to receive a vocational evaluation report?",
@@ -49,12 +49,12 @@ const FAQS = [
   {
     question: "What credentials should I look for in a vocational expert?",
     answer:
-      "For litigation purposes, look for a Certified Rehabilitation Counselor (CRC), Certified Vocational Evaluator (CVE), or Diplomate of the American Board of Vocational Experts (ABVE/D). These credentials require a graduate degree, supervised experience, and passing a national examination. KWVRS's lead experts hold multiple credentials, including Ph.D.-level academic qualifications.",
+      "For litigation purposes, look for a Certified Rehabilitation Counselor (CRC), Certified Vocational Evaluator (CVE), or Diplomate of the American Board of Vocational Experts (ABVE/D). These credentials require a graduate degree, supervised experience, and passing a national examination. KW Life Care Planning's lead experts hold multiple credentials, including Ph.D.-level academic qualifications.",
   },
   {
-    question: "Can KWVRS provide a life care plan and vocational evaluation for the same case?",
+    question: "Can KW Life Care Planning provide a life care plan and vocational evaluation for the same case?",
     answer:
-      "Yes, and this is often the most efficient approach for catastrophic injury matters. KWVRS's multidisciplinary team can coordinate a vocational evaluation, life care plan, and forensic economic analysis for the same case, ensuring consistency across opinions and reducing the burden on the retaining attorney.",
+      "Yes, and this is often the most efficient approach for catastrophic injury matters. KW Life Care Planning's multidisciplinary team can coordinate a vocational evaluation, life care plan, and forensic economic analysis for the same case, ensuring consistency across opinions and reducing the burden on the retaining attorney.",
   },
   {
     question: "What is the difference between a vocational expert and an occupational therapist?",
@@ -62,7 +62,7 @@ const FAQS = [
       "A vocational expert evaluates labor market factors - what jobs someone can perform, what those jobs pay, and whether the person is competitively employable. An occupational therapist (OT) evaluates functional capacity - what physical and cognitive tasks a person can actually perform. In complex injury cases, both are often needed: the OT establishes functional limits, and the vocational expert translates those limits into labor market consequences.",
   },
   {
-    question: "How do I retain KWVRS for a case?",
+    question: "How do I retain KW Life Care Planning for a case?",
     answer:
       "Contact our office by phone at (201) 343-0700 or via the contact form on this website. A member of our intake team will follow up within one business day to discuss case details, required documentation, and expert availability. We accept cases from plaintiff counsel, defense counsel, insurance carriers, and self-represented claimants.",
   },
@@ -70,10 +70,10 @@ const FAQS = [
 
 export default function FAQ() {
   usePageMeta({
-    title: "Frequently Asked Questions | KWVRS",
+    title: "Frequently Asked Questions | KW Life Care Planning",
     description:
-      "Answers to common questions about KWVRS's vocational expert services, life care planning, forensic economics, expert credentials, and nationwide coverage.",
-    canonical: "https://kwvrs.com/faq",
+      "Answers to common questions about KW Life Care Planning's vocational expert services, life care planning, forensic economics, expert credentials, and nationwide coverage.",
+    canonical: "https://kwlifecareplanning.com/faq",
   });
 
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -84,7 +84,7 @@ export default function FAQ() {
 
   return (
     <>
-      <SchemaOrg data={faqPageSchema(FAQS, "https://kwvrs.com/resources/faq")} />
+      <SchemaOrg data={faqPageSchema(FAQS, "https://kwlifecareplanning.com/resources/faq")} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

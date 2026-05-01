@@ -1,14 +1,14 @@
 import { useEffect } from "react";
 import type { PageMeta } from "@/types";
 
-const DEFAULT_OG_IMAGE = "https://kwvrs.com/images/hero-office-meeting.jpg";
+const DEFAULT_OG_IMAGE = "https://kwlifecareplanning.com/images/hero-office-meeting.jpg";
 
 export function usePageMeta(meta: PageMeta) {
   useEffect(() => {
     document.title = meta.title;
 
     // Normalize canonical - strip trailing slash except for root
-    const canonical = meta.canonical.endsWith("/") && meta.canonical !== "https://kwvrs.com/"
+    const canonical = meta.canonical.endsWith("/") && meta.canonical !== "https://kwlifecareplanning.com/"
       ? meta.canonical.slice(0, -1)
       : meta.canonical;
 

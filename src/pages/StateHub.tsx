@@ -26,9 +26,9 @@ export default function StateHub() {
   }
 
   usePageMeta({
-    title: `Vocational & Rehabilitation Experts in ${state.name} | KWVRS`,
-    description: `KWVRS provides vocational expert services, life care planning, forensic economics, and expert witness testimony throughout ${state.name}. Jurisdiction-specific expertise for ${state.name} courts and practitioners.`,
-    canonical: `https://kwvrs.com/locations/${state.slug}`,
+    title: `Vocational & Rehabilitation Experts in ${state.name} | KW Life Care Planning`,
+    description: `KW Life Care Planning provides vocational expert services, life care planning, forensic economics, and expert witness testimony throughout ${state.name}. Jurisdiction-specific expertise for ${state.name} courts and practitioners.`,
+    canonical: `https://kwlifecareplanning.com/locations/${state.slug}`,
   });
 
   const coreServices = services.filter(
@@ -46,9 +46,9 @@ export default function StateHub() {
     <>
       <SchemaOrg data={localBusinessSchema(undefined, state.name)} />
       <SchemaOrg data={breadcrumbSchema([
-        { name: "Home", url: "https://kwvrs.com/" },
-        { name: "Locations", url: "https://kwvrs.com/locations" },
-        { name: state.name, url: `https://kwvrs.com/locations/${state.slug}` },
+        { name: "Home", url: "https://kwlifecareplanning.com/" },
+        { name: "Locations", url: "https://kwlifecareplanning.com/locations" },
+        { name: state.name, url: `https://kwlifecareplanning.com/locations/${state.slug}` },
       ])} />
       {/* Hero */}
       <section className="bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
@@ -69,7 +69,7 @@ export default function StateHub() {
               Vocational &amp; Rehabilitation Experts in {state.name}
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">
-              KWVRS provides objective vocational evaluations, life care plans, and forensic economic analyses for {state.name} attorneys. Engagements address {state.name} courts, regulations, and labor market conditions.
+              KW Life Care Planning provides objective vocational evaluations, life care plans, and forensic economic analyses for {state.name} attorneys. Engagements address {state.name} courts, regulations, and labor market conditions.
             </p>
           </div>
         </div>
@@ -114,7 +114,7 @@ export default function StateHub() {
                     Cities We Serve in {state.name}
                   </h2>
                   <p className="text-neutral-600">
-                    KWVRS accepts cases from attorneys across {state.name}. Select a city to explore local labor market data and jurisdiction-specific information.
+                    KW Life Care Planning accepts cases from attorneys across {state.name}. Select a city to explore local labor market data and jurisdiction-specific information.
                   </p>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">

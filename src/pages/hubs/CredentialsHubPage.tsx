@@ -11,7 +11,7 @@ export default function CredentialsHubPage() {
       <Breadcrumbs items={[{ name: "Home", url: "/" }, { name: "Credentials", url: "/credentials" }]} />
       <h1 className="font-serif text-4xl text-navy mb-4">Credentials</h1>
       <p className="text-lg text-neutral-700 mb-8">
-        Professional credentials held by KWVRS experts, with details on scope, requirements, and Daubert admissibility.
+        Professional credentials held by KW Life Care Planning experts, with details on scope, requirements, and Daubert admissibility.
       </p>
       <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {credentials.map((c) => (
@@ -25,8 +25,8 @@ export default function CredentialsHubPage() {
       </ul>
 
       <SchemaOrg data={graphSchema([
-        articleSchema({ title: "Credentials", description: "Professional credentials held by KWVRS experts.", url }),
-        breadcrumbSchema([{ name: "Home", url: "https://kwvrs.com/" }, { name: "Credentials", url }]),
+        articleSchema({ title: "Credentials", description: "Professional credentials held by KW Life Care Planning experts.", url }),
+        breadcrumbSchema([{ name: "Home", url: "https://kwlifecareplanning.com/" }, { name: "Credentials", url }]),
       ])} />
     </div>
   );

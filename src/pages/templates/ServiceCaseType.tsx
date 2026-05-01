@@ -53,9 +53,9 @@ export default function ServiceCaseType() {
         }),
         faqPageSchema(caseType.faqs.slice(0, 4), url),
         breadcrumbSchema([
-          { name: "Home", url: "https://kwvrs.com/" },
-          { name: "Services", url: "https://kwvrs.com/services" },
-          { name: service.name, url: `https://kwvrs.com/services/${service.slug}` },
+          { name: "Home", url: "https://kwlifecareplanning.com/" },
+          { name: "Services", url: "https://kwlifecareplanning.com/services" },
+          { name: service.name, url: `https://kwlifecareplanning.com/services/${service.slug}` },
           { name: caseType.name, url },
         ]),
       ])} />

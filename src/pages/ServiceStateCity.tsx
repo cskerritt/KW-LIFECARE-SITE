@@ -21,13 +21,13 @@ export default function ServiceStateCity() {
   usePageMeta({
     title:
       service && city && state
-        ? `${service.shortName} in ${city.name}, ${state.abbreviation} | KWVRS`
-        : "Service | KWVRS",
+        ? `${service.shortName} in ${city.name}, ${state.abbreviation} | KW Life Care Planning`
+        : "Service | KW Life Care Planning",
     description:
       service && city && state
-        ? `KWVRS provides ${service.name.toLowerCase()} in ${city.name}, ${state.name}. Expert vocational and rehabilitation services for attorneys and insurers in ${city.name}.`
+        ? `KW Life Care Planning provides ${service.name.toLowerCase()} in ${city.name}, ${state.name}. Expert vocational and rehabilitation services for attorneys and insurers in ${city.name}.`
         : "",
-    canonical: `https://kwvrs.com/services/${serviceSlug ?? ""}/${stateSlug ?? ""}/${citySlug ?? ""}`,
+    canonical: `https://kwlifecareplanning.com/services/${serviceSlug ?? ""}/${stateSlug ?? ""}/${citySlug ?? ""}`,
   });
 
   // Redirect up the chain if any segment is unresolvable
@@ -59,7 +59,7 @@ export default function ServiceStateCity() {
             {service.shortName} in {city.name}, {state.abbreviation}
           </h1>
           <p className="text-lg text-neutral-600 max-w-3xl mb-6">
-            KWVRS provides qualified {service.name.toLowerCase()} in {city.name},{" "}
+            KW Life Care Planning provides qualified {service.name.toLowerCase()} in {city.name},{" "}
             {state.name}, supporting attorneys, insurers, and claimants with expert vocational and
             rehabilitation analysis.
           </p>
@@ -96,7 +96,7 @@ export default function ServiceStateCity() {
                 {service.description}
               </p>
               <p className="text-neutral-700 leading-relaxed">
-                KWVRS serves clients throughout {city.name} and the surrounding{" "}
+                KW Life Care Planning serves clients throughout {city.name} and the surrounding{" "}
                 {city.county ? `${city.county} County` : state.name} area. Our experts are familiar
                 with the local labor market, court system, and jurisdiction-specific requirements that
                 affect {service.name.toLowerCase()} engagements in {state.name}.
